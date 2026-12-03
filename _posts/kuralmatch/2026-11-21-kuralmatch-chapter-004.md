@@ -16,7 +16,7 @@ tags: [kuralmatch]
 | [6](#verse-6) | அன்றறிவா மென்னா தறஞ்செய்க மற்றது <br> பொன்றுங்காற் பொன்றாத் துணை | पततां भुक्तिमुक्त्यादिप्रद एको हरिर्ध्रुवं \| <br> **दृष्ट्वा लोकान् म्रियमाणान् सहायं धर्ममाचरेत्** \|\| <br> **धर्म एको व्रजत्येनं** यत्र क्वचन गामिनं \| <br> **श्वः कार्यमद्य कुर्वीत पूर्वाह्णे चापराह्णिकम्** \|\| <br> Agni Purana 159.6,8 |
 | [7](#verse-7) | அறத்தா றிதுவென வேண்டா சிவிகை <br> பொறுத்தானோ டூர்ந்தா னிடை |  |
 | [8](#verse-8) | வீழ்நாள் படாஅமை நன்றாற்றி னஃதொருவன் <br> வாழ்நாள் வழியடைக்குங் கல் |  |
-| [9](#verse-9) | அறத்தான் வருவதே யின்பமற் றெல்லாம் <br> புறத்த புகழு மில |  |
+| [9](#verse-9) | அறத்தான் வருவதே யின்பமற் றெல்லாம் <br> புறத்த புகழு மில | **शुभेन कर्मणा सौख्यं दुःखं पापेन कर्मणा** \| <br> कृतं सर्वत्र लभते नाकृतं भुज्यते क्वचित् \|\| <br> **कृती सर्वत्र लभते प्रतिष्ठां** भाग्यविक्षतः \| <br> **अकृती लभते भ्रष्टः** क्षते क्षारावसेचनम् \|\| <br> Mahabharata, Anushasana Parva 13.6.10–11 (BORI) |
 | [10](#verse-10) | செயற்பால தோரு மறனே யொருவற் <br> குயற்பால தோரும் பழி | **प्रवृत्तं वा निवृत्तं वा कर्तव्यं च न वा प्रभो** \| <br> श्रीवाल्मीकिरुवाच \| <br> **तस्माद्यन्न कृते दोषस्तत्कर्तव्यं मुमुक्षुभिः** \|\| <br> Yoga Vasishtha 6.128.44 |
 
 <!-- Manakkudavar order:  1, 3, 6, 7, 9, 8, 10, 2, 5, 4 -->
@@ -34,10 +34,6 @@ tags: [kuralmatch]
 I propose Kamandakiya Nitisara 2.33 as the primary parallel for this kural. The correspondence is close in both halves: அறத்தினூஉங் காக்க முமில்லை (there is nothing greater than the good arising from dharma) finds its counterpart in स्वर्गानन्त्याय धर्मोऽयं, which presents dharma as the means to heaven and eternal good; அதனை மறத்திலி னூங்கில்லை கேடு (there is no greater evil than neglecting it) closely matches तस्याभावे तु लोकोऽयं सङ्करान् नाशम्, which declares that in its absence the world would perish through disorder. The correspondence is particularly notable in its parallel construction: the supreme good derives from dharma, while its absence brings about destruction.
 
 Manusmriti 8.15 offers a further corroboration of the kural: धर्म एव हतो हन्ति धर्मो रक्षति रक्षितः \| तस्माद्धर्मो न हन्तव्यो मा नो धर्मो हतोऽवधीत् \|\|. (Dharma, when violated, destroys; when protected, it protects. Therefore, one must not violate dharma, lest violated dharma destroy us.) The correspondence with the second half is direct: धर्म एव हतो हन्ति (dharma itself destroys when violated) echoes யதனை மறத்திலி னூங்கில்லை கேடு (there is no greater evil than neglecting it), further reinforced by मा नो धर्मो हतोऽवधीत् (lest violated dharma destroy us). Although not the primary reading, there is also a coincidental resonance with the sense of ஆக்கம் as protection: धर्मो रक्षति (righteousness protects) echoes அறத்தினூஉங் காக்க முமில்லை (there is nothing greater than the protection afforded by righteousness).
-
-
-
-While the emphasis here is on the reciprocal protection afforded by dharma, rather than on the destruction of the world through its absence, it reinforces the kural's warning that neglecting dharma brings the gravest harm.
 
 
 ### Verse 3
@@ -77,6 +73,13 @@ The symbolism of the episode is particularly profound. The dog is an apt embodim
 
 ### Verse 9
 
+I propose Mahabharata, Anushasana Parva 13.6.10–11 (BORI) as the primary parallel for this kural. The correspondence begins with शुभेन कर्मणा सौख्यं (happiness arises from good action), which closely matches அறத்தான் வருவதே யின்பம்; the verse also makes the converse explicit with दुःखं पापेन कर्मणा (sinful action brings suffering), which Valluvar's concise expression leaves implicit. The second verse extends the correspondence to புகழ்: कृती सर्वत्र लभते प्रतिष्ठां (the virtuous person obtains honor and standing everywhere), whereas अकृती लभते भ्रष्टः (the person lacking virtue falls into disgrace), corresponding to மற் றெல்லாம் புகழு மில. The two express the same distinction from opposite directions: Valluvar states the absence of புகழ் among all that is not grounded in அறம், while the Mahabharata contrasts the honor attained by the virtuous with the disgrace of those lacking virtue. Manakkudavar corroborates this reading by making the converse explicit: அறத்தால் வருவது யாதொன்று, அதுவே இன்பமும் புகழுமாம்; அதனாலன்றி வருவனவெல்லாந் துன்பமாம்; புகழுமிலவாம்.
+
+The Mahabharata itself establishes a connection between शुभेन कर्मणा and कृती, showing that कृती denotes one whose conduct is good or virtuous in this context. This reading is supported by V. S. Apte, The Practical Sanskrit-English Dictionary, s.v. कृतिन्, sense 4: “Good, virtuous, pure, pious,” for which he cites Bhartrihari. The usage is attested in Bhartrihari's Shringarashataka 1.22: तावदेव कृतिनामपि स्फुरत्येष निर्मलविवेकदीपकः \| यावदेव न कुरङ्गचक्षुषां ताड्यते चटुललोचनाञ्चलैः \|\|. (The lamp of stainless discernment shines even for the virtuous, but only so long as it is not struck by the restless glances of doe-eyed women.) The verse supports reading कृती in the Mahabharata as persons of virtue, rather than merely those who are capable or active. There is a further resonance in निर्मलविवेक with Valluvar's association of purity of mind with righteousness in another kural of this chapter: மனத்துக்கண் மாசில னாத லனைத்தறன். The Bhartrihari verse thus provides both a lexical attestation of the ethical sense of कृतिन् and a suggestive conceptual echo in its pairing of purity (निर्मल) and discernment (विवेक).
+
+Manusmriti 2.9 offers another tight parallel: श्रुतिस्मृत्युदितं धर्ममनुतिष्ठन्हि मानवः \| इह कीर्तिमवाप्नोति प्रेत्य चानुत्तमं सुखम् \|\|. (A person who practices the dharma taught in Shruti and Smriti obtains fame in this world and unsurpassed happiness after death.) While Manusmriti presents the positive consequences of practicing dharma, Valluvar makes the converse explicit: happiness comes only from அறம், and everything else yields neither happiness nor புகழ். Manusmriti also specifies the temporal distinction implicit in the kural's pairing, locating புகழ் in this life (इह कीर्तिम्) and happiness in the afterlife (प्रेत्य ... सुखम्).
+
+Ramayana 3.9.30 provides a further, partial but pithy corroboration of the first half: धर्मादर्थः प्रभवति धर्मात्प्रभवते सुखम् \| धर्मेण लभ्यते सर्वं धर्मसारमिदं जगत् \|\| (Wealth arises from dharma; happiness arises from dharma. Everything is obtained through dharma; this world has dharma as its essence.) In particular, धर्मात्प्रभवते सुखम् closely echoes அறத்தான் வருவதே யின்பம், affirming dharma as the source of happiness. Valmiki uses सर्वम् as a comprehensive expression for all that is obtained through dharma, whereas Valluvar explicitly calls out புகழ் and denies it to everything outside அறம்: மற் றெல்லாம் புகழு மில. The converse is thus explicit in Valluvar but remains implicit in Valmiki's general affirmation.
 
 
 ### Verse 10 
@@ -269,22 +272,6 @@ The Buddhist text, Karma-vibhanga (70b) poses the question, कतमे कर�
     • Yoga Vasishtha Utpatti-prakarana 3.9.20:
         ◦ तेजः प्रकटयत्याशास्तनोत्यान्ध्यं तमो भवत् । शून्यं सद्व्योमतामेति गिरिः सन् रोधयत्यलम् ॥ Here the mountain is one manifestation among several of the all-pervading reality; the verse says that, as a mountain, it obstructs completely. 
 
-
-| [9](#verse-9) | அறத்தான் வருவதே யின்பமற் றெல்லாம் <br> புறத்த புகழு மில |  |
-
-    • We can take Mahbharata 13.6.10–11  as primary parallel. Manakkudavar corroborates the reading. Manusmriti 2.9 is also a tight parallel; Valluvar makes the converse explicit, while Manusmriti connects Dharma to Shruti and Smriti; it also qualifies pugazh in this life and happiness in the afterlife. Finally Ramayana 3.9.30 offers a  partial but pithy corroboration of  அறத்தான் வருவதே யின்பம
-    • Mahabharata, Anushasana Parva 13.6.10–11 
-        ◦ शुभेन कर्मणा सौख्यं दुःखं पापेन कर्मणा । कृतं सर्वत्र लभते नाकृतं भुज्यते क्वचित् ॥
-        ◦ कृती सर्वत्र लभते प्रतिष्ठां भाग्यविक्षतः । अकृती लभते भ्रष्टः क्षते क्षारावसेचनम् ॥
-        ◦ Good action produces happiness; sinful action produces suffering. A person receives the results of what has been done, never of what has not been done. The active, capable person obtains प्रतिष्ठा, standing or honour; the inactive person suffers disgrace.
-    • மணக்குடவர் உரை: அறத்தால் வருவது யாதொன்று, அதுவே இன்பமும் புகழுமாம்; அதனாலன்றி வருவனவெல்லாந் துன்பமாம்; புகழுமிலவாம்.
-    • Manusmriti 2.9 
-        ◦ श्रुतिस्मृत्युदितं धर्ममनुतिष्ठन्हि मानवः । इह कीर्तिमवाप्नोति प्रेत्य चानुत्तमं सुखम् ॥ ९ ॥
-        ◦ A person who practises the dharma taught in Shruti and Smriti obtains fame in this world and unsurpassed happiness after death.
-        ◦ Tight parallel; Valluvar makes the converse explicit, while Manusmriti connects Dharma to Shruti and Smriti; it also qualifies pugazh in this life and happiness in the afterlife
-    • Ramayana 3.9.30: 
-        ◦ धर्मादर्थः प्रभवति धर्मात्प्रभवते सुखम् । धर्मेण लभ्यते सर्वं धर्मसारमिदं जगत् ॥
-        ◦ Wealth arises from dharma; happiness arises from dharma. Everything is obtained through dharma; this world has dharma as its essence.
 
 
 
