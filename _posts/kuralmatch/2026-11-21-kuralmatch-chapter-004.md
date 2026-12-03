@@ -17,7 +17,7 @@ tags: [kuralmatch]
 | [7](#verse-7) | அறத்தா றிதுவென வேண்டா சிவிகை <br> பொறுத்தானோ டூர்ந்தா னிடை |  |
 | [8](#verse-8) | வீழ்நாள் படாஅமை நன்றாற்றி னஃதொருவன் <br> வாழ்நாள் வழியடைக்குங் கல் |  |
 | [9](#verse-9) | அறத்தான் வருவதே யின்பமற் றெல்லாம் <br> புறத்த புகழு மில |  |
-| [10](#verse-10) | செயற்பால தோரு மறனே யொருவற் <br> குயற்பால தோரும் பழி |  |
+| [10](#verse-10) | செயற்பால தோரு மறனே யொருவற் <br> குயற்பால தோரும் பழி | प्रवृत्तं वा निवृत्तं वा कर्तव्यं च न वा प्रभो \| <br> श्रीवाल्मीकिरुवाच \| <br> तस्माद्यन्न कृते दोषस्तत्कर्तव्यं मुमुक्षुभिः \|\| <br> Yoga Vasishtha 6.128.44 |
 
 <!-- Manakkudavar order:  1, 3, 6, 7, 9, 8, 10, 2, 5, 4 -->
 
@@ -63,7 +63,11 @@ tags: [kuralmatch]
 
 ### Verse 10 
 
+I propose Yoga Vasishtha 6.128.44 as the primary parallel for this kural. The expression यन्न कृते दोषः तत् कर्तव्यम् (that which incurs no fault when performed is what ought to be done) implicitly carries its converse, यत् कृते दोषः तत् न कर्तव्यम् (that which incurs fault when performed ought not to be done). The latter corresponds directly to உயற்பாலது, while यन्न कृते दोषः echoes பழி; செயற்பாலது corresponds to तत् कर्तव्यम्, although Valmiki leaves its identification with virtue implicit in the absence of fault, rather than explicitly characterizing it as அறம். The deliberative ஓரும் is suggested by the preceding question, प्रवृत्तं वा निवृत्तं वा कर्तव्यं च न वा, while मुमुक्षुभिः (those seeking liberation) corresponds to ஒருவற்கு. Structurally, the kural's செயற்பாலது / உயற்பாலது dichotomy is closely mirrored by कर्तव्यम् / न कर्तव्यम्, reinforced by the contrasting प्रवृत्तम् / निवृत्तम्. Despite differences in poetic expression, the two passages convey closely parallel injunctions.
 
+Taittiriya Upanishad 1.11.2-3 provides further corroboration: ... यान्यनवद्यानि कर्माणि तानि सेवितव्यानि \| नो इतराणि \| यान्यस्माकँ सुचरितानि तानि त्वयोपास्यानि \| नो इतराणि \| ... Whatever actions are blameless, those are to be practised, not others; whatever good conduct has been followed by us, that should be followed by you, not otherwise. The injunction यान्यनवद्यानि कर्माणि तानि सेवितव्यानि (blameless actions are to be practised), followed by नो इतराणि (not others), reinforces the kural's distinction between செயற்பாலது and உயற்பாலது, with the notion of blamelessness providing a further correspondence to பழி.
+
+The deliberative dimension of ஓரும் also finds corroboration in Taittiriya Upanishad 1.11.3-4: ... अथ यदि ते कर्मविचिकित्सा वा वृत्तविचिकित्सा वा स्यात् \| ये तत्र ब्राह्मणाः सम्मर्शिनः \| युक्ता आयुक्ताः \| अलूक्षा धर्मकामाः स्युः \| यथा ते तत्र वर्तेरन् \| तथा तत्र वर्तेथाः \| ... If there should be doubt concerning an action or conduct, one should follow the example of those Brahmanas who are deliberative, judicious, and devoted to dharma. The expressions कर्मविचिकित्सा and वृत्तविचिकित्सा (deliberation concerning action and conduct), together with सम्मर्शिनः (those who deliberate), connect with ஓரும், while धर्मकामाः (those devoted to dharma) reinforces the ethical orientation of the kural.
 
 ### Chapter Summary
 
@@ -288,20 +292,7 @@ The Buddhist text, Karma-vibhanga (70b) poses the question, कतमे कर�
         ◦ Wealth arises from dharma; happiness arises from dharma. Everything is obtained through dharma; this world has dharma as its essence.
 
 
-| [10](#verse-10) | செயற்பால தோரு மறனே யொருவற் <br> குயற்பால தோரும் பழி |  |
 
-    • Yoga Vasishtha 6.128.44
-        ◦ प्रवृत्तं वा निवृत्तं वा कर्तव्यं च न वा प्रभो । श्रीवाल्मीकिरुवाच । तस्माद्यन्न कृते दोषस्तत्कर्तव्यं मुमुक्षुभिः ॥
-        ◦ Whether he should act or hold back, or whether he should do it or not, lord. Sri Valmiki said: Therefore, whatever brings no fault when done, that is what seekers of freedom should do. 
-        ◦ The expression यन्न कृते दोषः तत् कर्तव्यम्—that which incurs no fault when performed is what ought to be done—implicitly carries its converse, यत् कृते दोषः तत् न कर्तव्यम्. The तत् न कर्तव्यम् in the converse directly corresponds to உயற்பாலது, while यन्न कृते दोषः closely echoes பழி. செயற்பாலது corresponds to तत् कर्तव्यम्, though, unlike Valluvar's explicit characterization as அறனே, Valmiki leaves its identification with virtue implicit in the absence of fault, यन्न कृते दोषः. The repeated ஓரும், denoting discernment, is suggested by the preceding question, प्रवृत्तं वा निवृत्तं वा कर्तव्यं च न वा, while मुमुक्षुभिः, those who seek liberation, corresponds to ஒருவற்கு. Structurally, the kural's செயற்பாலது / உயற்பாலது dichotomy is closely mirrored by कर्तव्यम् / न कर्तव्यम्, reinforced by the contrasting प्रवृत्तम् / निवृत्तम्. Despite differences in poetic expression, the two passages thus convey closely parallel messages. 
-
-    • Taittiriya Upanishad 1.11.2 
-        ◦ यान्यनवद्यानि कर्माणि तानि सेवितव्यानि । नो इतराणि । यान्यस्माकँ सुचरितानि तानि त्वयोपास्यानि । नो इतराणि ॥
-        ◦ Whatever actions are blameless, those are to be practised, not others. Whatever good conduct has been followed by us, that should be followed by you, not otherwise. 
-        ◦ The injunction to practise blameless actions, यान्यनवद्यानि कर्माणि तानि सेवितव्यानि, and not others, नो इतराणि, reinforces the distinction between what should be undertaken and avoided.
-        ◦ Further corroboration — Taittiriya Upanishad 1.11.4. Its कर्मविचिकित्सा, सम्मर्शिनः, and धर्मकामाः connect the deliberative dimension of ஓரும் with discernment concerning dharma.
-            ▪ अथ यदि ते कर्मविचिकित्सा वा वृत्तविचिकित्सा वा स्यात् । ये तत्र ब्राह्मणाः सम्मर्शिनः । युक्ता आयुक्ताः । अलूक्षा धर्मकामाः स्युः । यथा ते तत्र वर्तेरन् । तथा तत्र वर्तेथाः ॥
-            ▪ When there is doubt concerning an action or conduct, one should follow the example of those Brahmins who are सम्मर्शिनः, deliberative; युक्ताः, judicious or competent; and धर्मकामाः, devoted to dharma. 
 
  -->
 
