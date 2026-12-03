@@ -9,7 +9,7 @@ tags: [kuralmatch]
 |  | [4](#chapter-summary) : அறத்துப்பால் : பாயிரவியல் : அறன்வலியுறுத்தல் |  |
 |--|--|--|
 | [1](#verse-1) | சிறப்பீனுஞ் செல்வமு மீனு மறத்தினூஉங் <br> காக்க மெவனோ வுயிர்க்கு |  |
-| [2](#verse-2) | அறத்தினூஉங் காக்க முமில்லை யதனை <br> மறத்திலி னூங்கில்லை கேடு |  |
+| [2](#verse-2) | அறத்தினூஉங் காக்க முமில்லை யதனை <br> மறத்திலி னூங்கில்லை கேடு | **स्वर्गानन्त्याय धर्मोऽयं सर्वेषां** वर्णिलिङ्गिनाम् \| <br> **तस्याभावे तु लोकोऽयं सङ्करान् नाशम्** आप्नुयात् \|\| <br> Kamandakiya Nitisara 2.33 |
 | [3](#verse-3) | ஒல்லும் வகையா னறவினை யோவாதே <br> செல்லும்வா யெல்லாஞ் செயல் |  |
 | [4](#verse-4) | மனத்துக்கண் மாசில னாத லனைத்தற <br> னாகுல நீர பிற |  |
 | [5](#verse-5) | அழுக்கா றவாவெகுளி யின்னாச்சொன் னான்கு <br> மிழுக்கா வியன்ற தறம் |  |
@@ -31,6 +31,13 @@ tags: [kuralmatch]
 
 ### Verse 2
 
+I propose Kamandakiya Nitisara 2.33 as the primary parallel for this kural. The correspondence is close in both halves: அறத்தினூஉங் காக்க முமில்லை (there is nothing greater than the good arising from dharma) finds its counterpart in स्वर्गानन्त्याय धर्मोऽयं, which presents dharma as the means to heaven and eternal good; அதனை மறத்திலி னூங்கில்லை கேடு (there is no greater evil than neglecting it) closely matches तस्याभावे तु लोकोऽयं सङ्करान् नाशम्, which declares that in its absence the world would perish through disorder. The correspondence is particularly notable in its parallel construction: the supreme good derives from dharma, while its absence brings about destruction.
+
+Manusmriti 8.15 offers a further corroboration of the kural: धर्म एव हतो हन्ति धर्मो रक्षति रक्षितः \| तस्माद्धर्मो न हन्तव्यो मा नो धर्मो हतोऽवधीत् \|\|. (Dharma, when violated, destroys; when protected, it protects. Therefore, one must not violate dharma, lest violated dharma destroy us.) The correspondence with the second half is direct: धर्म एव हतो हन्ति (dharma itself destroys when violated) echoes யதனை மறத்திலி னூங்கில்லை கேடு (there is no greater evil than neglecting it), further reinforced by मा नो धर्मो हतोऽवधीत् (lest violated dharma destroy us). Although not the primary reading, there is also a coincidental resonance with the sense of ஆக்கம் as protection: धर्मो रक्षति (righteousness protects) echoes அறத்தினூஉங் காக்க முமில்லை (there is nothing greater than the protection afforded by righteousness).
+
+
+
+While the emphasis here is on the reciprocal protection afforded by dharma, rather than on the destruction of the world through its absence, it reinforces the kural's warning that neglecting dharma brings the gravest harm.
 
 
 ### Verse 3
@@ -108,15 +115,6 @@ The verses in Manakkudavar order are: 1, 3, 6, 7, 9, 8, 10, 2, 5, 4
         ◦ Wealth arises from dharma; happiness arises from dharma. Everything is obtained through dharma; this world has dharma as its essence.
 
 
-| [2](#verse-2) | அறத்தினூஉங் காக்க முமில்லை யதனை <br> மறத்திலி னூங்கில்லை கேடு |  |
-
-    • Kamandakiya Nitisara 2.4.33
-        ◦ स्वर्गानन्त्याय धर्मोऽयं सर्वेषां वर्णिलिङ्गिनाम् । तस्याभावे तु लोकोऽयं सङ्करान् नाशम् आप्नुयात् ॥
-        ◦ This dharma is for the attainment of heaven and the eternal good of all those belonging to the various social orders and stages of life. In its absence, this world would meet destruction through disorder.
-        ◦ யதனை மறத்திலி னூங்கில்லை கேடு closely matches तस्याभावे तु लोकोऽयं सङ्करान् नाशम् and स्वर्गानन्त्याय धर्मोऽयं matches அறத்தினூஉங் காக்க முமில்லை closely.
-    • Manusmṛti 8.15:
-        ◦ धर्म एव हतो हन्ति धर्मो रक्षति रक्षितः । तस्माद्धर्मो न हन्तव्यो मा नो धर्मो हतोऽवधीत् ॥
-        ◦ Dharma, when violated, destroys; when protected, it protects. Therefore, one must not violate dharma, lest violated dharma destroy us.
 
 | [3](#verse-3) | ஒல்லும் வகையா னறவினை யோவாதே <br> செல்லும்வா யெல்லாஞ் செயல் |  |
 
