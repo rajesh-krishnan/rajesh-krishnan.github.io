@@ -13,11 +13,11 @@ tags: [kuralmatch]
 | [3](#verse-3) | ஒல்லும் வகையா னறவினை யோவாதே <br> செல்லும்வா யெல்லாஞ் செயல் |  |
 | [4](#verse-4) | மனத்துக்கண் மாசில னாத லனைத்தற <br> னாகுல நீர பிற |  |
 | [5](#verse-5) | அழுக்கா றவாவெகுளி யின்னாச்சொன் னான்கு <br> மிழுக்கா வியன்ற தறம் |  |
-| [6](#verse-6) | அன்றறிவா மென்னா தறஞ்செய்க மற்றது <br> பொன்றுங்காற் பொன்றாத் துணை |  |
+| [6](#verse-6) | அன்றறிவா மென்னா தறஞ்செய்க மற்றது <br> பொன்றுங்காற் பொன்றாத் துணை | पततां भुक्तिमुक्त्यादिप्रद एको हरिर्ध्रुवं \| <br> **दृष्ट्वा लोकान् म्रियमाणान् सहायं धर्ममाचरेत्** \|\| <br> **धर्म एको व्रजत्येनं** यत्र क्वचन गामिनं \| <br> **श्वः कार्यमद्य कुर्वीत पूर्वाह्णे चापराह्णिकम्** \|\| <br> Agni Purana 159.6,8 |
 | [7](#verse-7) | அறத்தா றிதுவென வேண்டா சிவிகை <br> பொறுத்தானோ டூர்ந்தா னிடை |  |
 | [8](#verse-8) | வீழ்நாள் படாஅமை நன்றாற்றி னஃதொருவன் <br> வாழ்நாள் வழியடைக்குங் கல் |  |
 | [9](#verse-9) | அறத்தான் வருவதே யின்பமற் றெல்லாம் <br> புறத்த புகழு மில |  |
-| [10](#verse-10) | செயற்பால தோரு மறனே யொருவற் <br> குயற்பால தோரும் பழி | प्रवृत्तं वा निवृत्तं वा कर्तव्यं च न वा प्रभो \| <br> श्रीवाल्मीकिरुवाच \| <br> तस्माद्यन्न कृते दोषस्तत्कर्तव्यं मुमुक्षुभिः \|\| <br> Yoga Vasishtha 6.128.44 |
+| [10](#verse-10) | செயற்பால தோரு மறனே யொருவற் <br> குயற்பால தோரும் பழி | **प्रवृत्तं वा निवृत्तं वा कर्तव्यं च न वा प्रभो** \| <br> श्रीवाल्मीकिरुवाच \| <br> **तस्माद्यन्न कृते दोषस्तत्कर्तव्यं मुमुक्षुभिः** \|\| <br> Yoga Vasishtha 6.128.44 |
 
 <!-- Manakkudavar order:  1, 3, 6, 7, 9, 8, 10, 2, 5, 4 -->
 
@@ -47,6 +47,17 @@ tags: [kuralmatch]
 
 ### Verse 6
 
+I propose Agni Purana 159.6 and 159.8 as the primary parallel for this kural. In the first verse, धर्ममाचरेत् corresponds to அறஞ்செய்க, and म्रियमाणान् सहायं to பொன்றுங்காற் துணை: Dharma is the companion when one is dying. The injunction दृष्ट्वा लोकान्म्रियमाणान् सहायं धर्ममाचरेत् (seeing people dying, one should practice Dharma, the companion) closely echoes the kural's association of righteous action with the final passage. In the second verse, the injunction श्वः कार्यमद्य कुर्वीत (what is intended for tomorrow should be done today), along with the further injunction पूर्वाह्णे चापराह्णिकम् (do in the forenoon what is intended for the afternoon), makes explicit the urgency implicit in அன்றறிவா மென்னா தறஞ்செய்க. The declaration धर्म एको व्रजत्येनं further reinforces பொன்றாத் துணை, establishing Dharma as the unfailing companion of the departing person. Thus, the Purana parallels both the injunction to perform Dharma without delay and the assurance that Dharma alone remains one's companion at death.
+
+The intervening verses further corroborate the message of the kural. Agni Purana 159.7 elaborates the companionship aspect of துணை: मृतोऽपि बान्धवः शक्तो नानुगन्तुं नरं मृतम् \| जायावर्जं हि सर्वस्य याम्यः पन्था विभिद्यते \|\| Even a relative cannot accompany a person who has died; the path to Yama diverges for everyone, except for the wife. The tradition makes an exception for the pativrata wife, as exemplified by Savitri, who follows Yama to reclaim Satyavan's life (Mahabharata, Vana Parva, Savitri Upakhyana). Agni Purana 159.9 supplies the rationale for the urgency: न हि प्रतीक्षते मृत्युः कृतो वास्य न वा कृतम् \| क्षेत्रापणगृहासक्तमन्यत्रगतमानसम \|\|. Death does not wait to see whether the deed has been done or not; it takes the person attached to fields, shops, and home, whose mind is elsewhere. The verse reinforces Valluvar's admonition against postponing righteous action: death arrives irrespective of whether one's intended deeds have been accomplished.
+
+#### Narrative Corroboration in the Mahabharata
+
+A striking narrative corroboration occurs in the Mahabharata, Mahaprasthanika Parva. As Yudhishthira undertakes his final journey towards heaven, Draupadi and his brothers fall away one after another, while the dog that has followed him throughout remains by his side. The account of Sahadeva's fall in Mahabharata 17.2.11 (BORI): इत्युक्त्वा तं समुत्सृज्य सहदेवं ययौ तदा \| भ्रातृभिः सह कौन्तेयः शुना चैव युधिष्ठिरः \|\|. Having said this, he left Sahadeva behind and proceeded, the son of Kunti accompanied by his brothers and the dog. The successive falls of Draupadi and the brothers evoke மற்றது பொன்றுங்காற், while the dog that remains with Yudhishthira illustrates பொன்றாத் துணை.
+
+When Indra offers Yudhishthira entry into heaven, he refuses to abandon the dog, declaring in Mahabharata 17.3.7 (BORI): अयं श्वा भूतभव्येश भक्तो मां नित्यमेव ह \| स गच्छेत् मया सार्धमानृशंस्या हि मे मतिः \|\|. This dog, O lord of all that was and will be, has always been devoted to me; he must come with me, for such is my resolve, born of compassion. The companionship expressed in துணை is thus reciprocal: just as the dog steadfastly follows Yudhishthira, he refuses to forsake the dog, even when offered entry into heaven. The dog then reveals himself as Dharma in Mahabharata 17.3.16 (BORI): तद्धर्मराजस्य वचो निशम्य धर्मस्वरूपी भगवानुवाच \| युधिष्ठिरं प्रीतियुक्तो नरेन्द्रं श्लक्ष्णैर्वाक्यैः संस्तवसंप्रयुक्तैः \|\|. Having heard the words of Dharmaraja, the Lord, whose very form was Dharma, addressed Yudhishthira, the king, with pleasing words of praise. Dharma then commends Yudhishthira for refusing to abandon the dog, even at the cost of the celestial chariot, in 17.3.20 (BORI): अयं श्वा भक्त इत्येव त्यक्तो देवरथस्त्वया \| तस्मात्स्वर्गे न ते तुल्यः कश्चिदस्ति नराधिप \|\|. Thinking, ‘This dog is devoted to me,’ you gave up the celestial chariot; therefore, O king, there is none in heaven equal to you.” The revelation that the dog is Dharma himself completes the correspondence with அறம்: by refusing to abandon his faithful companion, Yudhishthira demonstrates that he will not abandon Dharma.
+
+The symbolism of the episode is particularly profound. The dog is an apt embodiment of a faithful companion: steadfast in its attachment, it does not forsake Yudhishthira on his final journey when all others fall away. Yet the symbolism goes deeper: the dog is Dharma himself, thus embodying Dharma as the unfailing companion of the departing soul. The reciprocity is equally significant: Yudhishthira refuses to abandon the dog even when offered entry into heaven. By refusing to forsake Dharma in the form of his faithful companion, Yudhishthira demonstrates his own steadfast adherence to Dharma. The episode thus brings together both dimensions of the kural: while all other companions fall away at life's final passage, Dharma alone remains as the unfailing companion; and the one who steadfastly adheres to Dharma is never forsaken by it.
 
 
 ### Verse 7
@@ -212,21 +223,7 @@ It has sarva, dharma, and a list of things that fall under dharma. It says all t
         ◦ However Manusmriti 8.175 instead pairs the two as separate forces to be subdued:
             ▪ कामक्रोधौ तु संयम्य योऽर्थान् धर्मेण पश्यति । प्रजास्तमनुवर्तन्ते समुद्रमिव सिन्धवः ॥ 
 
-| [6](#verse-6) | அன்றறிவா மென்னா தறஞ்செய்க மற்றது <br> பொன்றுங்காற் பொன்றாத் துணை |  |
-    • Agni Purana 159.7,9:
-        ◦ दृष्ट्वा लोकान् म्रियमाणान् सहायं धर्ममाचरेत् । मृतोऽपि बान्धवः शक्तो नानुगन्तुं नरं मृतम् ॥
-        ◦ श्वः कार्यमद्य कुर्वीत पूर्वाह्णे चापराह्णिकम् । न हि प्रतीक्षते मृत्युः कृतो वास्य न वा कृतम् ॥
-        ◦ Correspondence:
-            ▪ Directly धर्ममाचरेत् = அறஞ்செய்க ; म्रियमाणान् सहायं = பொன்றுங்காற் துணை
-            ▪ मृतोऽपि बान्धवः शक्तो नानुगन्तुं नरं मृतम् = implies பொன்றாத், as relatives, and other people can die (whereas Dharma does not). The intervening verse 139.8 जायावर्जं हि सर्वस्य याम्यः पन्था विभिद्यते । धर्म एको व्रजत्येनं यत्र क्वचन गामिनम् ॥ further explains அறஞ் … பொன்றாத் துணை, where the companionship aspect of துணை is explored. Even one's relatives cannot accompany the deceased, while only Dharma can.
-            ▪ With அன்றறிவா மென்னா அறஞ்செய்க, Valluvar says that we should act Dharmically without thinking we will know the day (of reckoning). The implication is that we should act now. The Sanskrit makes this implicit reasoning behind அன்றறிவா மென்னா explicit: न हि प्रतीक्षते मृत्युः कृतो वास्य न वा कृतम् — death does not wait, whether the deed has been done or not.  While அறஞ்செய்க is कार्यम् ... कुर्वीत,  the injunction, श्वः कार्यमद्य कुर्वीत, to do today what is intended for tomorrow, reinforces the urgency implicit in அன்றறிவா மென்னா,  while पूर्वाह्णे चापराह्णिकम् extends it to doing in the forenoon what might otherwise be left until the afternoon. Valluvar compresses this entire admonition into அன்றறிவா மென்னா ... அறஞ்செய்க. 
-    • There is an episode in the Mahabharata Mahaprasthanika Parva that offers a striking narrative corroboration to அறம் மற்றது பொன்றுங்காற் பொன்றாத் துணை. 
-        ◦ As Yudhishthira undertakes his final journey towards heaven, Draupadi and his brothers fall one after another, but the dog that has followed him throughout remains by his side. The contrast is captured in the account of Sahadeva's fall (MBh 17.2.26):  इत्युक्त्वा तं समुत्सृज्य सहदेवं ययौ तदा । भ्रातृभिः सह कौन्तेयः शुना चैव युधिष्ठिरः ॥ The others, namely Draupadi and his brothers, who fall away during the journey, represent மற்றது பொன்றுங்காற்; Dharma, embodied as the dog, does not fall away and remains Yudhishṭhira's companion, illustrating பொன்றாத் துணை. 
-        ◦ When Indra offers Yudhiṣṭhira entry into heaven, he refuses to abandon the dog, declaring (MBh 17.3.7): अयं श्वा भूतभव्येश भक्तो मां नित्यमेव ह । स गच्छेत् मया सार्धमानृशंस्या हि मे मतिः ॥ The துணை is reciprocal: just as the dog steadfastly follows Yudhishthira, he refuses to abandon the dog, even when offered heaven.  
-        ◦ Indra then reveals that the dog is Dharma himself and commends Yudhiṣṭhira for refusing to abandon him even at the cost of the celestial chariot (MBh 17.3.20): अयं श्वा भक्त इत्येव त्यक्तो देवरथस्त्वया । तस्मात्स्वर्गे न ते तुल्यः कश्चिदस्ति नराधिप ॥ The revelation that the dog is Dharma himself completes the correspondence with அறம்.  In Mahabharata 4.27.3, Bhishma says: युधिष्ठिरे समासक्तां धर्मज्ञे धर्मसंश्रिताम्. Bhishma speaks of Yudhishthira as धर्मज्ञ, one who knows dharma, and  धर्मसंश्रिताम् — one who is established in, or takes refuge in, dharma. Yudhishtira’s steadfastness in the path of Dharma exemplifies அன்றறிவா மென்னா தறஞ்செய்க; his righteous action is not limited to his final passage.
-        ◦ The symbolism of the episode is profound: 
-            ▪ Dog as companion vs. Dharma as companion: Dharma takes the form of a dog, a faithful companion that does not forsake Yudhishthira in the final passage when all others fall away 
-            ▪ Dog not forsaken vs. Dharma not forsaken: Yudhisthira reciprocally not forsaking the dog even when offered heaven symbolizes that he does not forsake Dharma either literally or figuratively; abandoning the dog, his faithful companion, would mean abandoning Dharma itself. 
+
 
  
 | [7](#verse-7) | அறத்தா றிதுவென வேண்டா சிவிகை <br> பொறுத்தானோ டூர்ந்தா னிடை |  |
