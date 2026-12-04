@@ -8,7 +8,7 @@ tags: [kuralmatch]
 
 |  | [4](#chapter-summary) : அறத்துப்பால் : பாயிரவியல் : அறன்வலியுறுத்தல் |  |
 |--|--|--|
-| [1](#verse-1) | சிறப்பீனுஞ் செல்வமு மீனு மறத்தினூஉங் <br> காக்க மெவனோ வுயிர்க்கு |  |
+| [1](#verse-1) | சிறப்பீனுஞ் செல்வமு மீனு மறத்தினூஉங் <br> காக்க மெவனோ வுயிர்க்கு | **प्रभवार्थाय भूतानां धर्मप्रवचनं कृतम्** \| <br> **यः स्यात्प्रभवसंयुक्तः स धर्म इति निश्चयः** \|\| <br>  Mahabharata Shanti Parva 12.109.10 (Gita Press) |
 | [2](#verse-2) | அறத்தினூஉங் காக்க முமில்லை யதனை <br> மறத்திலி னூங்கில்லை கேடு | **स्वर्गानन्त्याय धर्मोऽयं सर्वेषां** वर्णिलिङ्गिनाम् \| <br> **तस्याभावे तु लोकोऽयं सङ्करान् नाशम्** आप्नुयात् \|\| <br> Kamandakiya Nitisara 2.33 |
 | [3](#verse-3) | ஒல்லும் வகையா னறவினை யோவாதே <br> செல்லும்வா யெல்லாஞ் செயல் |  |
 | [4](#verse-4) | மனத்துக்கண் மாசில னாத லனைத்தற <br> னாகுல நீர பிற |  |
@@ -27,7 +27,45 @@ tags: [kuralmatch]
 
 ### Verse 1
 
+I propose Mahabharata, Shanti Parva 12.109.10 as the primary parallel for this kural. The verse states that the teaching of dharma was established for the prosperity of beings; whatever is conducive to such prosperity is indeed dharma. The expression प्रभवार्थाय brings together prabhava (prosperity, elevation, well-being) and artha (wealth, means, purpose, objective), corresponding to சிறப்பீனுஞ் செல்வமு மீனும். भूतानाम् corresponds to உயிர்க்கு, and धर्म to அறம். Valluvar emphatically declares that there is nothing greater than dharma, using the superlative ஊங்கில்லை; the Mahabharata employs a different but equally emphatic formulation: यः स्यात्प्रभवसंयुक्तः स धर्म इति निश्चयः (whatever is endowed with prosperity is indeed dharma). Though expressed differently, both connect the distinction and wealth conferred by dharma with its preeminence. Further, स धर्म इति निश्चयः (this indeed is dharma), is particularly apt for the chapter's theme, அறன்வலியுறுத்தல்.
 
+Nilakantha's commentary on this Mahabharata verse explains प्रभव as अभ्युदयः (prosperity, elevation, well-being) through अहिंसा (non-injury), अपीडनं (non-oppression), धारणं (sustenance), and संरक्षणं (protection). These qualities bring out the beneficial and protective dimensions of dharma and anticipate virtues elaborated in the ensuing verses of the Mahabharata. They also reinforce the kural's association of அறம் with the well-being of உயிர். 
+
+*Note: There is a textual variation worth noting: the BORI Critical Edition numbers this passage as Mahabharata 12.110.10 and reads प्रभावार्थाय भूतानां धर्मप्रवचनं कृतम् \| यत्स्यादहिंसासंयुक्तं स धर्म इति निश्चयः \|\|. The latter reading explicitly identifies dharma with that which is accompanied by non-injury, rather than with that which is conducive to prosperity.*
+
+<!--
+Kamandakiya Nitisara 1.1.65 offers another parallel to the first half of the kural: “जितेन्द्रियस्य नृपतेर् नीतिमार्गानुसारिणः । भवन्ति ज्वलिता लक्ष्म्यः कीर्तयश् च नभःस्पृशः ॥” (For the king who has conquered his senses and follows the path of good policy, brilliant prosperity and fame reaching the heavens arise). The correspondence lies in the promise of लक्ष्म्यः and कीर्तयः, prosperity and fame, which resonates with *சிறப்பீனுஞ் செல்வமு மீனும்*. This verse, however, makes the attainment of these benefits conditional upon self-mastery and adherence to sound policy.
+
+Kamandakiya Nitisara 2.4.33 extends the correspondence to the protective and sustaining role of dharma: “स्वर्गानन्त्याय धर्मोऽयं सर्वेषां वर्णलिङ्गिनाम् । तस्याभावे तु लोकोऽयं सङ्करान् नाशम् आप्नुयात् ॥” (This dharma is for the attainment of heaven and the eternal good of all those belonging to the various social orders and stages of life. In its absence, this world would meet destruction through disorder). The expression स्वर्गानन्त्याय धर्मोऽयं सर्वेषाम् reinforces the kural's association of அறம் with the well-being of living beings, while the consequence of its absence underscores its indispensable role in sustaining the world.
+
+Ramayana 3.9.30 provides a particularly direct corroboration: “धर्मादर्थः प्रभवति धर्मात्प्रभवते सुखम् । धर्मेण लभ्यते सर्वं धर्मसारमिदं जगत् ॥” (Wealth arises from dharma; happiness arises from dharma. Everything is obtained through dharma; this world has dharma as its essence). The explicit association of धर्म with अर्थः and सुखम्, and the assertion that everything is obtained through dharma, reinforce the kural's declaration that dharma yields prosperity and is indispensable to life.
+-->
+
+
+<!--
+| [1](#verse-1) | சிறப்பீனுஞ் செல்வமு மீனு மறத்தினூஉங் <br> காக்க மெவனோ வுயிர்க்கு |  |
+
+    • Mahabharata Shanti Parva 12.109.10 (Gita Press and Nilakantha commentary):
+        ◦ प्रभवार्थाय भूतानां धर्मप्रवचनं कृतम् । यः स्यात्प्रभवसंयुक्तः स धर्म इति निश्चयः ॥ १० ॥
+
+        ◦ Nilakantha commentary: प्रभवोऽभ्युदयः अहिंसा अपीडनं धारणं संरक्षणं एतत् त्रयं येन सत्येनामृतेन वा मृदुना तीक्ष्णेन वा । यतो भवति स धर्म इत्याह त्रिभिः–प्रभवेति ॥ 
+        ◦ Note: BORI has a numbering and text variation: Mahabaharata Shanti Parva 12.110.10 (BORI): प्रभावार्थाय भूतानां धर्मप्रवचनं कृतम् । यत्स्यादहिंसासंयुक्तं स धर्म इति निश्चयः
+        ◦ अभ्युदयः means Rise, prosperity, good fortune, elevation, success; and also beginning, commencement ; so prabhava can be taken to match ஆக்கம். Also அறம் : धर्म; உயிர்க்கு : भूतानाम्
+        ◦ the kural’s rhetorical question is affirmed by sermon instead; prabhava and artha also evoke the kural’s chirappu and chelvam; 
+        ◦ स धर्म इति निश्चयः remains valuable: the verse concludes with an emphatic affirmation of dharma, entirely consonant with the chapter's title, அறன்வலியுறுத்தல். 
+    • Kamandakiya Nitisara 1.1.65
+        ◦ जितेन्द्रियस्य नृपतेर् नीतिमार्गानुसारिणः । भवन्ति ज्वलिता लक्ष्म्यः कीर्तयश् च नभःस्पृशः ॥
+        ◦ For the king who has conquered his senses and follows the path of good policy, brilliant prosperity and fame reaching the heavens arise.
+        ◦ resonates with சிறப்பீனுஞ் செல்வமு மீனு ம்
+    • Kamandakiya Nitisara 2.4.33
+        ◦ स्वर्गानन्त्याय धर्मोऽयं सर्वेषां वर्णलिङ्गिनाम् । तस्याभावे तु लोकोऽयं सङ्करान् नाशम् आप्नुयात् ॥
+        ◦ This dharma is for the attainment of heaven and the eternal good of all those belonging to the various social orders and stages of life. In its absence, this world would meet destruction through disorder.
+        ◦ स्वर्गानन्त्याय धर्मोऽयं सर्वेषां resonates with அறத்தினூஉங் காக்க மெவனோ வுயிர்க்கு
+    • Ramayana 3.9.30: 
+        ◦ धर्मादर्थः प्रभवति धर्मात्प्रभवते सुखम् । धर्मेण लभ्यते सर्वं धर्मसारमिदं जगत् ॥
+        ◦ Wealth arises from dharma; happiness arises from dharma. Everything is obtained through dharma; this world has dharma as its essence.
+
+-->
 
 ### Verse 2
 
@@ -96,26 +134,6 @@ The deliberative dimension of ஓரும் also finds corroboration in Taitti
 
 The verses in Manakkudavar order are: 1, 3, 6, 7, 9, 8, 10, 2, 5, 4
 
-| [1](#verse-1) | சிறப்பீனுஞ் செல்வமு மீனு மறத்தினூஉங் <br> காக்க மெவனோ வுயிர்க்கு |  |
-
-    • Mahabharata Shanti Parva 12.109.10 (Gita Press and Nilakantha commentary):
-        ◦ प्रभवार्थाय भूतानां धर्मप्रवचनं कृतम् । यः स्यात्प्रभवसंयुक्तः स धर्म इति निश्चयः ॥ १० ॥
-        ◦ Nilakantha commentary: प्रभवोऽभ्युदयः अहिंसा अपीडनं धारणं संरक्षणं एतत् त्रयं येन सत्येनामृतेन वा मृदुना तीक्ष्णेन वा । यतो भवति स धर्म इत्याह त्रिभिः–प्रभवेति ॥ 
-        ◦ Note: BORI has a numbering and text variation: Mahabaharata Shanti Parva 12.110.10 (BORI): प्रभावार्थाय भूतानां धर्मप्रवचनं कृतम् । यत्स्यादहिंसासंयुक्तं स धर्म इति निश्चयः
-        ◦ अभ्युदयः means Rise, prosperity, good fortune, elevation, success; and also beginning, commencement ; so prabhava can be taken to match ஆக்கம். Also அறம் : धर्म; உயிர்க்கு : भूतानाम्
-        ◦ the kural’s rhetorical question is affirmed by sermon instead; prabhava and artha also evoke the kural’s chirappu and chelvam; 
-        ◦ स धर्म इति निश्चयः remains valuable: the verse concludes with an emphatic affirmation of dharma, entirely consonant with the chapter's title, அறன்வலியுறுத்தல். 
-    • Kamandakiya Nitisara 1.1.65
-        ◦ जितेन्द्रियस्य नृपतेर् नीतिमार्गानुसारिणः । भवन्ति ज्वलिता लक्ष्म्यः कीर्तयश् च नभःस्पृशः ॥
-        ◦ For the king who has conquered his senses and follows the path of good policy, brilliant prosperity and fame reaching the heavens arise.
-        ◦ resonates with சிறப்பீனுஞ் செல்வமு மீனு ம்
-    • Kamandakiya Nitisara 2.4.33
-        ◦ स्वर्गानन्त्याय धर्मोऽयं सर्वेषां वर्णलिङ्गिनाम् । तस्याभावे तु लोकोऽयं सङ्करान् नाशम् आप्नुयात् ॥
-        ◦ This dharma is for the attainment of heaven and the eternal good of all those belonging to the various social orders and stages of life. In its absence, this world would meet destruction through disorder.
-        ◦ स्वर्गानन्त्याय धर्मोऽयं सर्वेषां resonates with அறத்தினூஉங் காக்க மெவனோ வுயிர்க்கு
-    • Ramayana 3.9.30: 
-        ◦ धर्मादर्थः प्रभवति धर्मात्प्रभवते सुखम् । धर्मेण लभ्यते सर्वं धर्मसारमिदं जगत् ॥
-        ◦ Wealth arises from dharma; happiness arises from dharma. Everything is obtained through dharma; this world has dharma as its essence.
 
 
 
