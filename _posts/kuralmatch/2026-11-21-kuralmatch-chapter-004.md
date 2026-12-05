@@ -15,7 +15,7 @@ tags: [kuralmatch]
 | [5](#verse-5) | அழுக்கா றவாவெகுளி யின்னாச்சொன் னான்கு <br> மிழுக்கா வியன்ற தறம் |  |
 | [6](#verse-6) | அன்றறிவா மென்னா தறஞ்செய்க மற்றது <br> பொன்றுங்காற் பொன்றாத் துணை | पततां भुक्तिमुक्त्यादिप्रद एको हरिर्ध्रुवं \| <br> **दृष्ट्वा लोकान् म्रियमाणान् सहायं धर्ममाचरेत्** \|\| <br> **धर्म एको व्रजत्येनं** यत्र क्वचन गामिनं \| <br> **श्वः कार्यमद्य कुर्वीत पूर्वाह्णे चापराह्णिकम्** \|\| <br> Agni Purana 159.6,8 |
 | [7](#verse-7) | அறத்தா றிதுவென வேண்டா சிவிகை <br> பொறுத்தானோ டூர்ந்தா னிடை | सर्वस्यैव हि भूपाल जन्तोः सर्वत्र कारणम् \| <br> **धर्माधर्मौ यतः कस्मात्कारणं पृच्छ्यते त्वया** \|\| <br> **त्वं राजा शिबिका चेयमिमे वाहाः पुराःसुराः** \| <br> अयञ्च भवतो लोको न सदेतन्नृपोच्यते \|\| <br> Vishnu Purana 2.13.82, 92  |
-| [8](#verse-8) | வீழ்நாள் படாஅமை நன்றாற்றி னஃதொருவன் <br> வாழ்நாள் வழியடைக்குங் கல் |  |
+| [8](#verse-8) | வீழ்நாள் படாஅமை நன்றாற்றி னஃதொருவன் <br> வாழ்நாள் வழியடைக்குங் கல் | **न धर्मकालः पुरुषस्य निश्चितो न चापि मृत्युः पुरुषं प्रतीक्षते** \| <br> **क्रिया हि धर्मस्य सदैव शोभना यदा नरो मृत्युमुखेऽभिवर्तते** \|\| <br> Mahabharata, Shanti Parva 12.287.17 (BORI) |
 | [9](#verse-9) | அறத்தான் வருவதே யின்பமற் றெல்லாம் <br> புறத்த புகழு மில | **शुभेन कर्मणा सौख्यं दुःखं पापेन कर्मणा** \| <br> कृतं सर्वत्र लभते नाकृतं भुज्यते क्वचित् \|\| <br> **कृती सर्वत्र लभते प्रतिष्ठां** भाग्यविक्षतः \| <br> **अकृती लभते भ्रष्टः** क्षते क्षारावसेचनम् \|\| <br> Mahabharata, Anushasana Parva 13.6.10–11 (BORI) |
 | [10](#verse-10) | செயற்பால தோரு மறனே யொருவற் <br> குயற்பால தோரும் பழி | **प्रवृत्तं वा निवृत्तं वा कर्तव्यं च न वा प्रभो** \| <br> श्रीवाल्मीकिरुवाच \| <br> **तस्माद्यन्न कृते दोषस्तत्कर्तव्यं मुमुक्षुभिः** \|\| <br> Yoga Vasishtha 6.128.44 |
 
@@ -96,6 +96,15 @@ Together, these Puranic and Buddhist references corroborate the kural's associat
  
 ### Verse 8
 
+I propose Mahabharata, Shanti Parva 12.287.17 (BORI) as the primary parallel for this kural. The injunction வீழ்நாள் படாஅமை நன்றாற்றி, to perform righteous acts without letting a day go to waste, finds its closest expression in क्रिया हि धर्मस्य सदैव शोभना. The preceding न धर्मकालः पुरुषस्य निश्चितो न चापि मृत्युः पुरुषं प्रतीक्षते explains the urgency: there is no fixed time for the practice of dharma, and death does not wait for anyone. The individual expressed by அஃதொருவன் is represented by पुरुषस्य and पुरुषं, and reinforced by नरो; धर्मकालः and मृत्युः also evoke the temporal wordplay of வீழ்நாள் and வாழ்நாள், although Valluvar and Vyasa deploy these terms differently. The Mahabharata verse does not, however, contain Valluvar's distinctive metaphor of a stone blocking the path. The following verse, 12.287.18, offers a further corroboration of the underlying cycle of birth and death: मरणं जन्मनि प्रोक्तं जन्म वै मरणाश्रितम् \| अविद्वान्मोक्षधर्मेषु बद्धो भ्रमति चक्रवत् \|\|. Death is inherent in birth, and birth is dependent on death; the ignorant person, bound in the concerns of liberation, revolves like a wheel.
+
+A partial corroboration of the urgency to use one's lifetime well occurs in Yoga Vasishtha, Nirvana-prakarana, Uttarardha 7.175.78: आयुषः क्षण एकोऽपि सर्वरत्नैर्न लभ्यते \| नीयते तद्वृथा येन प्रमादः सुमहानहो \|\|. Not even one moment of life can be obtained in exchange for all the world's jewels; to spend it in vain is indeed great heedlessness. The expression आयुषः क्षण and the warning against वृथा evoke the contrast between வாழ்நாள் and வீழ்நாள், but the verse does not extend to the remainder of the kural. Moreover, रत्न denotes a gem stone, not the stone that obstructs a path in Valluvar's metaphor.
+
+### Non-Parallels with the imagery of a stone blocking the way
+
+The imagery of a stone closing a passage finds more direct narrative witnesses elsewhere. In Valmiki Ramayana 4.9.19, Sugriva explains how, believing Vali to have been killed, he closed the entrance of the cavern with a rock as large as a mountain: अहं त्ववगतो बुद्ध्या चिह्नैस्तैर्भ्रातरं हतम् \| पिधाय च बिलद्वारं शिलया गिरिमात्रया \| शोकार्तश्चोदकं कृत्वा किष्किन्धामागतः सखे \|\|. Similarly, in Bhagavata Purana 10.37.29, the demon Vyoma throws the cowherd boys into a mountain cave and blocks its entrance with a stone: गिरिदर्यां विनिक्षिप्य नीतं नीतं महासुरः \| शिलया पिदधे द्वारं चतुःपञ्चावशेषिताः \|\|. These episodes provide narrative witnesses to the image of a stone sealing an entrance, although neither establishes the specific philosophical significance of Valluvar's metaphor.
+
+A further, more figurative use of the obstruction imagery occurs in Yoga Vasishtha, Utpatti-prakarana 3.9.20: तेजः प्रकटयत्याशास्तनोत्यान्ध्यं तमो भवत् \| शून्यं सद्व्योमतामेति गिरिः सन् रोधयत्यलम् \|\|. Here, the mountain is described as one manifestation of the all-pervading reality, and, in that manifestation, it obstructs completely. This offers another instance of a mountain functioning as an obstruction, though its philosophical context differs from the kural.
 
 
 ### Verse 9
@@ -230,39 +239,6 @@ It has sarva, dharma, and a list of things that fall under dharma. It says all t
         ◦ Read with Manusmriti 7.48, we get all 18 (including Valluvar’s four) from just कामः
         ◦ However Manusmriti 8.175 instead pairs the two as separate forces to be subdued:
             ▪ कामक्रोधौ तु संयम्य योऽर्थान् धर्मेण पश्यति । प्रजास्तमनुवर्तन्ते समुद्रमिव सिन्धवः ॥ 
-
-
-
- 
-
-
-| [8](#verse-8) | வீழ்நாள் படாஅமை நன்றாற்றி னஃதொருவன் <br> வாழ்நாள் வழியடைக்குங் கல் |  |
-
-    • Mahabharata is the primary parallel. We can present the yoga vasishtha 7.175.78 as secondary partial corroboration, and the Valmiki Sugriva blocking the cave and Bhagavata Vyoma blocking the cave with a stone and Yoga Vasishtha mountain as obstruction as witnesses for the stone blocking way imagery.
-    •  Mahabharata, Shanti Parva 12.287.17
-        ◦ न धर्मकालः पुरुषस्य निश्चितो; न चापि मृत्युः पुरुषं प्रतीक्षते । क्रिया हि धर्मस्य सदैव शोभना; यदा नरो मृत्युमुखेऽभिवर्तते ॥
-        ◦ The  verse says that the proper time for dharma is never assured, nor does death wait for a person.
-        ◦ Correspondence:
-            ▪ வீழ்நாள் படாஅமை நன்றாற்றி — without wasting a day, perform righteous acts — finds its closest expression in क्रिया हि धर्मस्य सदैव शोभना. The preceding न धर्मकालः पुरुषस्य निश्चितो न चापि मृत्युः पुरुषं प्रतीक्षते further explains the urgency: there is no fixed time for practising dharma, and death does not wait.
-            ▪ அஃதொருவன் is represented by पुरुषस्य/पुरुषं and reinforced by नरो
-            ▪ धर्मकालः / मृत्युः evokes the வீழ்நாள் / வாழ்நாள் word-play, though Valluvar and Vyasa deploy the temporal terms differently
-            ▪ The primary verse does not contain Valluvar’s distinctive metaphor of a stone blocking the path to rebirth. The following verse, 12.287.18,  corroborates the underlying cycle of birth and death: मरणं जन्मनि प्रोक्तं जन्म वै मरणाश्रितम् । अविद्वान्मोक्षधर्मेषु बद्धो भ्रमति चक्रवत् ॥ Death is inherent in birth, and birth is dependent on death; the ignorant person, bound in the matters of liberation, revolves like a wheel.
-    • Yoga Vasishtha Nirvana-prakarana, Uttarardha 7.175.78
-        ◦ आयुषः क्षण एकोऽपि सर्वरत्नैर्न लभ्यते । नीयते तद्वृथा येन प्रमादः सुमहानहो ॥
-        ◦ Not even one moment of life can be obtained in exchange for all the world's jewels; to spend it in vain is indeed great heedlessness.
-        ◦ आयुषः क्षण +वृथा --  evokes vazhnal/vizhnal,, but the rest of the kural is not matched
-        ◦ रत्न is a kal, not a rock obstructing the way, but a precious stone
-    • Valmiki Ramayana 4.9.19 — शिलया गिरिमात्रया
-        ◦ अहं त्ववगतो बुद्ध्या चिह्नैस्तैर्भ्रातरं हतम् । पिधाय च बिलद्वारं शिलया गिरिमात्रया ।शोकार्तश्चोदकं कृत्वा किष्किन्धामागतः सखे ॥ १९ ॥
-        ◦ Sugriva explains that, believing Vali to have been killed, he closed the entrance of the cavern with a rock as large as a mountain. 
-    • Bhagavata Purana 10.37.29
-        ◦ गिरिदर्यां विनिक्षिप्य नीतं नीतं महासुरः । शिलया पिदधे द्वारं चतुःपञ्चावशेषिताः ॥ The demon Vyoma throws the cowherd boys into a mountain cave and blocks its entrance with a stone.
-    • Yoga Vasishtha Utpatti-prakarana 3.9.20:
-        ◦ तेजः प्रकटयत्याशास्तनोत्यान्ध्यं तमो भवत् । शून्यं सद्व्योमतामेति गिरिः सन् रोधयत्यलम् ॥ Here the mountain is one manifestation among several of the all-pervading reality; the verse says that, as a mountain, it obstructs completely. 
-
-
-
-
 
  -->
 
