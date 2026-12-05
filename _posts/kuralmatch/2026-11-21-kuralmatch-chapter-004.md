@@ -10,8 +10,8 @@ tags: [kuralmatch]
 |--|--|--|
 | [1](#verse-1) | சிறப்பீனுஞ் செல்வமு மீனு மறத்தினூஉங் <br> காக்க மெவனோ வுயிர்க்கு | **प्रभवार्थाय भूतानां धर्मप्रवचनं कृतम्** \| <br> **यः स्यात्प्रभवसंयुक्तः स धर्म इति निश्चयः** \|\| <br>  Mahabharata Shanti Parva 12.109.10 (Gita Press) |
 | [2](#verse-2) | அறத்தினூஉங் காக்க முமில்லை யதனை <br> மறத்திலி னூங்கில்லை கேடு | **स्वर्गानन्त्याय धर्मोऽयं सर्वेषां** वर्णिलिङ्गिनाम् \| <br> **तस्याभावे तु लोकोऽयं सङ्करान् नाशम्** आप्नुयात् \|\| <br> Kamandakiya Nitisara 2.33 |
-| [3](#verse-3) | ஒல்லும் வகையா னறவினை யோவாதே <br> செல்லும்வா யெல்லாஞ் செயல் |  |
-| [4](#verse-4) | மனத்துக்கண் மாசில னாத லனைத்தற <br> னாகுல நீர பிற |  |
+| [3](#verse-3) | ஒல்லும் வகையா னறவினை யோவாதே <br> செல்லும்வா யெல்லாஞ் செயல் | **वेदोदितं स्वकं कर्म नित्यं कुर्यादतन्द्रितः** \| **तद् हि कुर्वन् यथाशक्ति प्राप्नोति** परमां गतिम् \|\| <br> Manusmriti 4.14 |
+| [4](#verse-4) | மனத்துக்கண் மாசில னாத லனைத்தற <br> னாகுல நீர பிற | त्रिदण्डधारणं मौनं जटाभारोऽथ मुण्डनम् \| <br> वल्कलाजिनसंवेष्टं व्रतचर्याऽभिषेचनम् \|\| <br> अग्निहोत्रं वने वासः शरीरपरिशोषणम् \| **सर्वाण्येतानि मिथ्या स्युर्यदि भावो न निर्मलः** \|\| <br>  Mahabharata, Vana Parva 3.203.96–97 (BORI) |
 | [5](#verse-5) | அழுக்கா றவாவெகுளி யின்னாச்சொன் னான்கு <br> மிழுக்கா வியன்ற தறம் |  |
 | [6](#verse-6) | அன்றறிவா மென்னா தறஞ்செய்க மற்றது <br> பொன்றுங்காற் பொன்றாத் துணை | पततां भुक्तिमुक्त्यादिप्रद एको हरिर्ध्रुवं \| <br> **दृष्ट्वा लोकान् म्रियमाणान् सहायं धर्ममाचरेत्** \|\| <br> **धर्म एको व्रजत्येनं** यत्र क्वचन गामिनं \| <br> **श्वः कार्यमद्य कुर्वीत पूर्वाह्णे चापराह्णिकम्** \|\| <br> Agni Purana 159.6,8 |
 | [7](#verse-7) | அறத்தா றிதுவென வேண்டா சிவிகை <br> பொறுத்தானோ டூர்ந்தா னிடை | सर्वस्यैव हि भूपाल जन्तोः सर्वत्र कारणम् \| <br> **धर्माधर्मौ यतः कस्मात्कारणं पृच्छ्यते त्वया** \|\| <br> **त्वं राजा शिबिका चेयमिमे वाहाः पुराःसुराः** \| <br> अयञ्च भवतो लोको न सदेतन्नृपोच्यते \|\| <br> Vishnu Purana 2.13.82, 92  |
@@ -48,10 +48,76 @@ Manusmriti 8.15 offers a further corroboration of the kural: धर्म एव
 
 ### Verse 3
 
+I propose Manusmriti 4.14 as the primary parallel for this kural. The expression वेदोदितं स्वकं कर्म, one's own duty prescribed by the Veda, corresponds to ஒல்லும் வகையா னறவினை, the righteous action appropriate to one's prescribed duty; नित्यं कुर्यादतन्द्रितः, performing it constantly and without sloth, corresponds to யோவாதே செயல்; and यथाशक्ति, according to one's capacity, corresponds to செல்லும்வா யெல்லாஞ். The correspondence is particularly apt because the kural's wording accommodates both the duty appropriate to the individual and its performance to the extent of one's ability.
+
+The interpretive richness of the kural arises from the range of its individual words. ஒல்லும் can mean இயலும், what is possible or practicable, as well as இணங்கும்,  what is suitable or consonant with something. செல்லும் can signify இயலும், what one is capable of doing; செய்யத்தகும், what ought to be done; or எய்தும், the destination one reaches. Likewise, அறவினை can denote dharma-karya, svadharma, svakarma, yajna, or dana. The word வாய் can indicate இடம், a place or situation, or simply serve a locative function; வாக்கு or சொல், speech or words; the opening through which something is received; விதம், a mode or manner; or மெய், truth. Finally, வகை need not qualify only the action: it can also refer to the person performing it, or to the purpose, recipient, or circumstances in which it is performed. It is not practical to corroborate the kural against every possible combination of these meanings. I therefore focus on ஒல்லும் வகையா னறவினை as the duty appropriate to one's prescribed order or circumstances, in the sense of वेदोदितं स्वकं कर्म, and examine two traditional classifications that illuminate this reading.
+
+#### The threefold classification of Dharma in Chandogya Upanishad
+
+A threefold classification of Dharma occurs in Chandogya Upanishad 2.23.1: त्रयो धर्मस्कन्धा यज्ञोऽध्ययनं दानमिति प्रथमस्तप एव द्वितीयो ब्रह्मचार्याचार्यकुलवासी तृतीयोऽत्यन्तमात्मानमाचार्यकुलेऽवसादयन्सर्व एते पुण्यलोका भवन्ति ब्रह्मसꣳस्थोऽमृतत्वमेति \|\|. It identifies three divisions of dharma: the first comprises yajna, study, and dana; the second, austerity; and the third, the life of a brahmacharin residing with the teacher. The verse concludes by distinguishing those who follow these three divisions and attain the worlds of merit from one established in Brahman, who attains immortality. This classification allows வகையான் அறவினை to encompass not only one's prescribed duties but also particular religious acts, especially yajna and dana. 
+
+#### The fivefold classifications of Dharma in the Puranas
+
+The Bhavishya Purana, Brahma Parva 1.181.7, provides one way of elaborating the idea of वेदोदितं स्वकं कर्म. It explicitly describes dharma as fivefold: धर्मः क्रियात्मकः निर्दिष्टः श्रेयोऽश्रेयोद्वयलक्षणः \| स च पञ्चविधः प्रोक्तो वेदमूलः सनातनः \|\|. The classification that follows distinguishes duties according to varna, ashrama, the combination of varna and ashrama, qualifications (guna), and particular occasions or circumstances (naimittika). Thus, வகையான் அறவினை can be understood as the dharma appropriate to the individual's varṇa or ashrama, the combination of the two, the individual's qualifications, or the particular circumstances calling for an action. This makes the kural's வகை especially capacious: it can qualify both the person whose duty is being performed and the circumstances that determine the appropriate duty.
+
+A related fivefold classification occurs in Agni Purana 166.1: वेदस्मार्तं प्रवक्ष्यामि धर्मं वै पञ्चधा स्मृतं \| वर्णत्वमेकमाश्रित्य योऽधिकारः प्रवर्तते \|\|, although its categories explained in the subsequent verses differ somewhat from those of the Bhavishya Purana. Both recognize varna-dharma and ashrama-dharma, but the Agni Purana subsumes duties arising from both grounds under naimittika-dharma, whereas the Bhavishya Purana identifies varnashrama-dharma separately. Further, where the Bhavishya Purana distinguishes guna-dharma, the Agni Purana distinguishes practical (दृष्टार्थ) and metaphysical (अदृष्टार्थ) dharma, the latter encompassing mantra and yajna.
+
+#### Additional thematic correspondences
+
+Manusmriti 4.21 provides a particularly useful example of the first classification of dharma, while also illustrating the threefold Chandogya classification: ऋषियज्ञं देवयज्ञं भूतयज्ञं च सर्वदा \| नृयज्ञं पितृयज्ञं च यथाशक्ति न हापयेत् \|\|. The five sacrifices—to the sages, gods, beings, humans, and ancestors—are to be maintained without fail, according to one's capacity. Here அறவினை corresponds to यज्ञं; the fivefold enumeration gives a concrete sense to வகையான்; and यथाशक्ति corresponds to ஒல்லும் in the sense of இயலு, what is practicable or within one's capacity. The alternative sense of ஒல்லு as இணங்கு also applies: the particular sacrifice must be appropriate to the recipient or context, whether the sages, gods, beings, humans, or ancestors. யோவாதே corresponds to सर्वदा, and செயல் to न हापयेत्, the injunction not to neglect. The verse thus brings together the ideas of suitability, capacity, and uninterrupted performance. These five sacrifices belong to the yajna category of the Chandogya taxonomy and can also be understood as duties arising in particular circumstances under the naimittika classification.
+
+A particularly close parallel occurs in Mahabharata, Anushasana Parva 13.129.9 (BORI): नित्यस्वाध्यायता धर्मो धर्मो यज्ञः सनातनः \| दानं प्रशस्यते चास्य यथाशक्ति यथाविधि \|\|. The verse identifies regular self-study and yajna as dharma and commends dana according to one's capacity and in accordance with the prescribed manner. The expression दानं प्रशस्यते चास्य यथाशक्ति यथाविधि closely resonates with the kural's injunction to perform அறவினை in the manner and measure that one can.
+
+Mahabharata, Udyoga Parva, Vidura Niti, 5.33.21 (BORI) offers a broader correspondence with the kural's construction: यथाशक्ति चिकीर्षन्ति यथाशक्ति च कुर्वते \| न किंचिदवमन्यन्ते पण्डिता भरतर्षभ \|\|. The wise undertake according to their capacity and perform according to their capacity, despising nothing. The repeated यथाशक्ति चिकीर्षन्ति यथाशक्ति च कुर्वते resonates with the progression of ஒல்லும் ... செல்லும் ... செயல்: what one is able to undertake, what one is able to accomplish, and the actual performance. This is not a parallel to the kural, but corroboration the wisdom of performing action within one's capacity.
+
+
+#### Summary of the corroborating verses  
+
+| Corroborating verse	| ஒல்லும் வகையான்	அறவினை	| யோவாதே	| செல்லும்வாய்	| 
+|--|--|--|--|
+| Manusmriti 4.14	| *இணங்கும்:* वेदोदितं स्वकं कर्म — duty or action prescribed by the Veda and one's own | नित्यं ... अतन्द्रितः — constantly, without sloth	| *இயலும்:* यथाशक्ति — **according to one's capacity**	| 
+| Chandogya Upanishad 2.23.1	| *இணங்கும்:* त्रयो धर्मस्कन्धाः — the three divisions of dharma  | —	| *செய்யத்தகும்/எய்தும்:* यज्ञोऽध्ययनं दानम् ... तप ... ब्रह्मचार्याचार्यकुलवासी — yajna, study, dana; tapas; and brahmacharya — **as applicable** | 
+| Bhavishya Purana 181.10–15	| *இணங்கும்:* धर्मः ... पञ्चविधः प्रोक्तो वेदमूलः — Dharma is declared to be fivefold, rooted in the Veda | सनातनः — eternal	| *செய்யத்தகும்/எய்தும்:* वर्णधर्मः ... आश्रमाणाम् ... वर्णाश्रमः ... नैमित्तिकः ... गुणधर्मः — dharma according to varna, ashrama, both, occasion and qualification, **as applicable** | 
+| Agni Purana 166.1–6	| *இணங்கும்:* धर्मं वै पञ्चधा स्मृतम् — dharma is recognized as fivefold |  —	| *செய்யத்தகும்/எய்தும்:* वर्णधर्मः ... आश्रमधर्मः ... नैमित्तिकः ... दृष्टार्थः ... अदृष्टार्थः — dharma classified by social order, life-stage, occasion, and visible or unseen purpose, **as applicable**	; मन्त्रयागादि ...	व्यवहारः ... दण्डधारणम् — mantra, sacrifice and related observances, practical conduct and judicial conduct, **as applicable** | 
+| Manusmriti 4.21	| *இணங்கும்:* ऋषियज्ञं देवयज्ञं भूतयज्ञं नृयज्ञं पितृयज्ञं — offerings to sages, gods, beings, humans and ancestors	| सर्वदा — always	| *இயலும்:* यथाशक्ति — **according to one's capacity**	|
+| Mahabharata, Anushasana Parva 13.129.9	| *இணங்கும்:* धर्मः ... यथाविधि — dharma according to the prescribed manner	स्वाध्यायता, यज्ञः, दानम् — study of the Veda, sacrifice and charity	| नित्य ... सनातनः — constant and eternal	| *இயலும்:* यथाशक्ति — **according to one's capacity**	|
+
+Although ஒல்லும் can also denote capability (இயலும்), all the correspondences identified here are in the sense of conformity to what is prescribed (இணங்கும்). செல்லும், on the other hand, is matched in the senses of capability (இயலும்), suitability (செய்யத்தகும்), and/or destined purpose (எய்தும்). The correspondences illustrate several senses of the kinds of righteous action (வகையான் அறவினை), once again demonstrating the breadth and depth of the kural's concise expression.
 
 
 ### Verse 4
 
+I propose Mahabharata, Vana Parva 3.203.96–97 (BORI) as the primary parallel for this kural. The verses state that the carrying of the triple staff, observance of silence, wearing matted hair or shaving the head, wearing bark and deerskin, practising vows and ritual bathing, performing Agnihotra, dwelling in the forest and mortifying the body—all these are false if one's inner disposition is not pure. The expression यदि भावो न निर्मलः, if one's inner disposition is not pure, directly corresponds to மனத்துக்கண் மாசிலன் ஆதல். सर्वाण्येतानि, which refers to the preceding list of external religious observances, corresponds to அனைத்தறன். 
+
+Valluvar's expression ஆகுல நீர பிற captures both the inner disquiet and the outward ostentation of observances performed without purity of mind; the Mahabharata conveys their hollowness in the absence of inner purity through सर्वाण्येतानि मिथ्या. Note: the words in the expression are glossed as follows: ஆகுல - ஆரவாரம், ஆடம்பரம், இரைச்சல், வெளிப்பகட்டு; நீர-தன்மையுடையன; பிற-மற்றவை. The आकुलत्व is implied by the यदि भावो न निर्मलः. Manakkudavar makes the same distinction explicit: ஒருவன் தன்மனத்தின்கட் குற்றமிலனாதலே எல்லாவறமுமாம்; அதில் அழுக்குண்டாயின் மேற்செய்வன வெல்லாம் ஆரவார நீர்மைய—purity of mind itself constitutes all virtue; when the mind is impure, all the outward practices are mere display. 
+
+#### Principal Corroboration from the Vamana Purana, Saro-mahatmya 43.75, 79–81, 86
+
+The Vamana Purana's narrative comes remarkably close to Valluvar's reasoning and offers particularly striking lexical correspondences. 
+
+```text
+अहो मुग्धा यदा यूयं क्रोधेन कलुषीकृताः । 
+न धर्मस्य क्रिया काचिज्ज्ञायते मूढबुद्धयः । 
+श्रूयतां धर्मसर्वस्वं तापसाः क्रूरचेष्टिताः ॥ ७५ ॥ 
+ततः कर्मवशाद् भुङ्क्ते सम्भोगान् स्वर्गनारकान् । 
+तन्मनः शोधयेद् धीमान् ज्ञानयोगाद्युपक्रमैः ॥ ७९ ॥ 
+तस्मिन् शुद्धे ह्यन्तरात्मा स्वयमेव निराकुलः । 
+न शरीरस्य सङ्क्लेशैरपि निर्दहनात्मकैः ॥ ८० ॥ 
+शुद्धिमाप्नोति पुरुषः संशुद्धं यस्य नो मनः । 
+क्रिया हि नियमार्थाय पातकेभ्यः प्रकीर्तिताः ॥ ८१ ॥ 
+यत्क्रोधनो यजति यच्च ददाति नित्यं यद्वा तपस्तपति यच्च जुहोति तस्य । 
+प्राप्नोति नैव किमपीह फलं हि लोके मोघं फलं भवति तस्य हि क्रोधनस्य ॥ ८६ ॥
+```
+
+The sages, though engaged in religious observances, become overcome by anger. Brahma rebukes them for failing to understand धर्मसर्वस्वम्, the essence of dharma, and directs them to purify the mind: तन्मनः शोधयेद् धीमान् ज्ञानयोगाद्युपक्रमैः (43.79), the wise should purify the mind through knowledge, yoga and related disciplines. When the mind is purified, तस्मिन् शुद्धे ह्यन्तरात्मा स्वयमेव निराकुलः (43.80), the inner self is itself free from agitation; such purity is not attained through bodily afflictions, even those involving severe mortification. The following verse declares that religious observances are prescribed as disciplines for restraining sinful conduct: क्रिया हि नियमार्थाय पातकेभ्यः प्रकीर्तिताः (43.81). Their ineffectiveness when performed by an anger-afflicted person is illustrated explicitly in verse 43.86: यत्क्रोधनो यजति यच्च ददाति नित्यं यद्वा तपस्तपति यच्च जुहोति तस्य \| प्राप्नोति नैव किमपीह फलं हि लोके मोघं फलं भवति तस्य हि क्रोधनस्य \|\|. Whether the angry person performs sacrifices, gives charity, practises austerities or offers oblations, he obtains no fruit from them; the fruit of such acts is rendered futile by his anger.
+
+The correspondences are especially close. तन्मनः शोधयेत्, reinforced by तस्मिन् शुद्धे and संशुद्धं, expresses the purification of mind, மனத்துக்கண் மாசிலன் ஆதல். धर्मसर्वस्वम्, the essence of dharma, echoes அனைத்தறன். The expression क्रिया हि नियमार्थाय पातकेभ्यः, which describes religious observances as disciplines intended to restrain sinful conduct, gives substance to Valluvar's compact பிற.  Their fruitlessness when performed in anger indicates the absence of संशुद्धं and, consequently, of the निराकुलः state. Therefore, without mental purity, all of these Dharmic observances, धर्मसर्वस्वम् … क्रिया that correspond to அனைத்தறன் … பிற are associated with आकुलत्व, that is, ஆகுல நீர. The striking phonetic correspondence between निराकुल (निर् + आकुल) and ஆகுல நீர is noteworthy, with their constituent sounds appearing in reverse order and used in opposite senses; this may, of course, be coincidental. 
+
+#### Other correspondences
+
+The Kamandakiya Nitisara 2.4.31 provides a concise corroboration in its description of the renunciant's dharma: सर्वेन्द्रियसमाहारो धारणा ध्यानयुक्तता \| भावसंशुद्धिरित्येष परिव्राड्धर्म उच्यते \|\|. Restraint of all the senses, concentration, meditation and purity of disposition constitute the dharma of the renunciant. In particular, भावसंशुद्धिरित्येष परिव्राड्धर्म उच्यते, identifying purity of disposition as an essential constituent of the renunciant's dharma, reinforces மனத்துக்கண் மாசிலன் ஆதல் அனைத்தறன்.
+
+The Bhagavata Purana 11.23.46 — Bhikshu Gita offers a further perspective on the relationship between religious observances and the mind: दानं स्वधर्मो नियमो यमश्च श्रुतं च कर्माणि च सद्व्रतानि \| सर्वे मनोनिग्रहलक्षणान्ताः परो हि योगो मनसः समाधिः \|\|. Charity, one's prescribed duty, restraints and observances, scriptural study, religious acts and virtuous vows—all these are characterized by the restraint of the mind, for the highest yoga is the collectedness of the mind. The verse brings together a broad range of practices under सर्वे, all of which have मनोनिग्रह, restraint of the mind, as their defining characteristic. This complements the Vamana Purana's explanation that religious observances are disciplines intended to restrain sinful conduct. Read alongside the kural, the implication is that these practices, when divorced from the inner discipline they are meant to cultivate, remain merely external observances lacking internal stillness—the ஆகுல நீர பிற of Valluvar.
 
 
 ### Verse 5
@@ -133,80 +199,6 @@ The deliberative dimension of ஓரும் also finds corroboration in Taitti
 The verses in Manakkudavar order are: 1, 3, 6, 7, 9, 8, 10, 2, 5, 4
 
 
-
-
-| [3](#verse-3) | ஒல்லும் வகையா னறவினை யோவாதே <br> செல்லும்வா யெல்லாஞ் செயல் |  |
-
-    • Take Manusmṛti 4.14 as the primary parallel: वेदोदितं स्वकं कर्म नित्यं कुर्यादतन्द्रितः ... यथाशक्ति. First explain the semantic range of the Kural, especially the several possible senses of வகை, and how these allow more than one reading of வகையான் அறவினை. Develop two readings alongside वेदोदितं स्वकं कर्म: (1) the fivefold classification of dharma in Bhaviṣya Purāṇa 181.10–15, particularly its connection with वेदधर्मः, with Agni Purāṇa 166 mentioned briefly as a related attestation; and (2) the alternative classification in Chāndogya Upaniṣad 2.23.1, त्रयो धर्मस्कन्धाः. It is not practical to corroborate the kural against all possible readings of vakai,  we give selected examples: Manu 4.21 for yajna and a closer Sanskrit parallel, if one can be found, for dāna. BG 17.20 remains a fallback rather than a settled choice.
-    • Manusmriti 4.14
-        ◦ वेदोदितं स्वकं कर्म नित्यं कुर्यादतन्द्रितः । तद् हि कुर्वन् यथाशक्ति प्राप्नोति परमां गतिम् ॥ One should perform, without sloth, one's own duty prescribed by the Veda, constantly and according to one's capacity. 
-        ◦ Correspondence:
-            ▪ वेदोदितं स्वकं कर्म corresponds to ஒல்லும் வகையா னறவினை, the karma suitable to one’s kind as per the Vedas
-            ▪ नित्यं कुर्यादतन्द्रितः corresponds to யோவாதே செயல்
-            ▪ यथाशक्ति corresponds to செல்லும்வா யெல்லாஞ், in all ways one is able to
-    • The kural admits several layered interpretaions due to versatile word choices and we should do a matrix and find matches for multiple interpretations.
-        ◦ ஒல்லு can mean இயலு (be possible, practicable) as well as இணங்கு (agree, suit) 
-        ◦ செல்லும் can mean இயலும் (what’s one is capable of), செய்யத்தகும் (what should be done), எய்தும் (where one goes)
-        ◦ அறவினை can mean dharma-karya, svadharma, svakarma, yajna, or dana
-        ◦ வாய் means இடம் (a place, a situation, or merely signify the locative case); வாக்கு/சொல் (speech/words); the opening of something that suggests reception, i.e., where something goes), விதம் (mode, manner), and மெய் (truth) 
-        ◦ வகை can apply to the அறவினை, but also to the person doing it, the target or context of the action.
-        ◦ We will focus on ஒல்லும் வகையா னறவினை as read in the sense of वेदोदितं स्वकं कर्म, and provide two ramifications of this reading
-
-    • Chandogya Upanishad 2.23.1
-        ◦ त्रयो धर्मस्कन्धा यज्ञोऽध्ययनं दानमिति प्रथमस्तप एव द्वितीयो ब्रह्मचार्याचार्यकुलवासी तृतीयोऽत्यन्तमात्मानमाचार्यकुलेऽवसादयन्सर्व एते पुण्यलोका भवन्ति ब्रह्मसंस्थोऽमृतत्वमेति ॥ There are three divisions of dharma: The first comprises sacrifices, study, and charity; the second consists of austerities; and the third is the life of celibacy and living with the teacher in his house till death. People devoted to these three divisions of religion go to heaven after death. But one who is devoted to Brahman attains immortality.
-    • Bhavishya Purana Brahma-parva 181.10 allows us to read dharma as being five kinds
-        ◦ वर्णधर्मः स्मृतस्त्वेक आश्रमाणामतः परम् । वर्णाश्रमस्तृतीयस्तु गौणो नैमित्तिकस्तथा ॥
-        ◦ So we can see वेदोदितं स्वकं कर्म as including:
-            ▪ 1. वर्णधर्म — duties according to varṇa;
-            ▪ 2. आश्रमधर्म — duties according to ashrama;
-            ▪ 3. वर्णाश्रमधर्म — duties according to both;
-            ▪ 4. नैमित्तिकधर्म — occasional or occasion-specific duties;
-            ▪ 5. गुणधर्म — duties according to qualifications.
-        ◦ A similar attestation, with minor differences, is also seen in Agni Purana 166.1-5
-    • Manusmriti 4.21
-        ◦ ऋषियज्ञं देवयज्ञं भूतयज्ञं च सर्वदा । नृयज्ञं पितृयज्ञं च यथाशक्ति न हापयेत् ॥
-        ◦ The offerings/sacrifices to the sages, gods, beings, humans and ancestors should never be neglected, according to one's capacity.
-        ◦ அறவினை corresponds to यज्ञं
-        ◦ The five kinds of yajna specified correspond to வகையான்; வகையான் can also be read as one’s varna
-        ◦ ஒல்லு can mean இயலு (be possible, practicable) corresponds to यथाशक्ति ; it can also mean இணங்கு (agree, suit) suggesting that the அறவினை should suit the  one’s வகை (dharma) or the வகை of the purpose/context/recipient (here the rishis. pitrs, etc.)
-        ◦ யோவாதே corresponds to सर्वदा
-        ◦ செயல் corresponds to  न हापयेत्
-        ◦ செல்லும் can mean இயலும், செய்யத்தகும், எய்தும், so செல்லும்வா யெல்லாஞ் also resonates with यथाशक्ति + सर्वदा
-        ◦ This matches yajna in the chandogya taxonomy and Naimittika dharma in the Bhavishya Purana taxonomy
-
-    • Mahbharata Vidura Niti 35.45 (get BORI number)
-        ◦ अष्टौ गुणाः पुरुषं दीपयन्ति प्रज्ञा च कौल्यं च दमः श्रुतं च । पराक्रमश्चाबहु भाषिता च दानं यथाशक्ति कृतज्ञता च ॥
-        ◦ Eight qualities illumine a person: wisdom, noble birth, self-restraint, learning, valour, restraint in speech, giving according to one's capacity, and gratitude.
-        ◦ Given the Chandogya’s identification of danam with dharma the दानं यथाशक्ति resonates with the kural.
-
-    • Mahabharata Vidura Niti 33.21 (get BORI number)
-        ◦ यथाशक्ति चिकीर्षन्ति यथाशक्ति च कुर्वते । न किं चिदवमन्यन्ते पण्डिता भरतर्षभ ॥
-        ◦ The wise undertake according to their capacity and perform according to their capacity; they do not despise anything 
-        ◦ As a broad reading of the kural, यथाशक्ति चिकीर्षन्ति यथाशक्ति च कुर्वते resonates with its ஒல்லும் ... செல்லும் ... செயல் construction.
-
-
-| [4](#verse-4) | மனத்துக்கண் மாசில னாத லனைத்தற <br> னாகுல நீர பிற |  |
-
-    • Mahabharata, Vana Parva 3.203.96–97
-        ◦ त्रिदण्डधारणं मौनं जटाभारोऽथ मुण्डनम् । वल्कलाजिनसंवेष्टं व्रतचर्याऽभिषेचनम् ॥ अग्निहोत्रं वने वासः शरीरपरिशोषणम् । सर्वाण्येतानि मिथ्या स्युर्यदि भावो न निर्मलः ॥
-        ◦ Carrying the triple staff, observing silence, wearing matted hair or shaving the head, wearing bark and deerskin, practising vows and ritual bathing; performing Agnihotra, dwelling in the forest and mortifying the body—all these are false if one's inner disposition is not pure.
-        ◦ Manakkudavar: ஒருவன் தன்மனத்தின்கட் குற்றமிலனாதலே எல்லாவறமுமாம்; அதில் அழுக்குண்டாயின் மேற்செய்வன வெல்லாம் ஆரவார நீர்மைய. பிறரறியவேண்டிச் செய்தானாமென்றவாறாயிற்று.
-    • Vamana Purana, Saro-mahatmya 43.75, 79–81, 86 (chapter numbering varies by edition)
-        ◦ अहो मुग्धा यदा यूयं क्रोधेन कलुषीकृताः । न धर्मस्य क्रिया काचिज्ज्ञायते मूढबुद्धयः ।श्रूयतां धर्मसर्वस्वं तापसाः क्रूरचेष्टिताः ॥ ७५ ॥ ततः कर्मवशाद् भुङ्क्ते सम्भोगान् स्वर्गनारकान् । तन्मनः शोधयेद् धीमान् ज्ञानयोगाद्युपक्रमैः ॥ ७९ ॥ तस्मिन् शुद्धे ह्यन्तरात्मा स्वयमेव निराकुलः । न शरीरस्य सङ्क्लेशैरपि निर्दहनात्मकैः ॥ ८० ॥ शुद्धिमाप्नोति पुरुषः संशुद्धं यस्य नो मनः । क्रिया हि नियमार्थाय पातकेभ्यः प्रकीर्तिताः ॥ ८१ ॥ यत्क्रोधनो यजति यच्च ददाति नित्यं यद्वा तपस्तपति यच्च जुहोति तस्य । प्राप्नोति नैव किमपीह फलं हि लोके मोघं फलं भवति तस्य हि क्रोधनस्य ॥ ८६ ॥
-        ◦ The Vamana Purana’s narrative comes remarkably close to Valluvar’s reasoning, and also offers striking lexical correspondences.
-        ◦ The context: The sages, though engaged in religious observances, are overcome by anger. Brahma rebukes them for failing to understand धर्मसर्वस्वम्, the whole of dharma. He directs them to purify the mind, तन्मनः शोधयेत्, and declares that, with the mind purified, the inner self is निराकुलः, free from agitation. The Purana further explains that Dharmic observances क्रिया are prescribed as disciplines to restrain sinful conduct, and when performed by an anger-afflicted person yield no fruit.
-        ◦ The correspondence to the kural:
-            ▪ तन्मनः शोधयेत्, reinforced by तस्मिन् शुद्धे and संशुद्धं, expresses the purification of mind, மனத்துக்கண் மாசிலன் ஆதல்.
-            ▪ धर्मसर्वस्वम्, the whole of dharma, echoes அனைத்தறன், while क्रिया हि नियमार्थाय पातकेभ्यः, the Dharmic observances prescribed as restraints against sin, gives substance to Valluvar’s compact பிற. Their fruitlessness when performed in anger indicates the absence of संशुद्धं and, consequently, of the निराकुलः state. Therefore, without mental purity, all of these Dharmic observances, धर्मसर्वस्वम् … क्रिया that correspond to அனைத்தறன் … பிற are associated with आकुलत्व, that is, ஆகுல நீர.  
-Interestingly, निराकुलः (निर् + आकुल) and ஆகுல நீர exhibit a striking phonetic correspondence, with their constituent sounds appearing in reverse order; this may, of course, be coincidental. Note: the words in the kural are glossed as follows: ஆகுல - ஆரவாரம், ஆடம்பரம், இரைச்சல், வெளிப்பகட்டு; நீர-தன்மையுடையன; பிற-மற்றவை. 
-
-    • Kamandakiya Nitisara 2.4.31 — The ascetic's dharma
-        ◦ सर्वेन्द्रियसमाहारो धारणा ध्यानयुक्तता । भावसंशुद्धिरित्येष परिव्राड्धर्म उच्यते ॥ Restraint of all the senses, concentration, meditation and purity of disposition: these constitute the dharma of the renunciant.
-        ◦ भावसंशुद्धिरित्येष परिव्राड्धर्म उच्यते resonates with  மனத்துக்கண் மாசில னாத லனைத்தறன்
-    • Bhagavata Purana 11.23.46 — Bhikshu Gita
-        ◦ दानं स्वधर्मो नियमो यमश्च श्रुतं च कर्माणि च सद्व्रतानि । सर्वे मनोनिग्रहलक्षणान्ताः परो हि योगो मनसः समाधिः ॥
-        ◦ Charity, the observance of one's prescribed duty, the restraints and observances, scriptural study, religious acts and virtuous vows—all these have the subduing of the mind as their defining end; for the highest yoga is the mind's collectedness.
-It has sarva, dharma, and a list of things that fall under dharma. It says all these are for the purpose of restraining/quieting the mind. So implciitly these are all still aakula (aaravaram/noise). 
 
 
 | [5](#verse-5) | அழுக்கா றவாவெகுளி யின்னாச்சொன் னான்கு <br> மிழுக்கா வியன்ற தறம் |  |
