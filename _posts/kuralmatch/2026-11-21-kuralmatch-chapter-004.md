@@ -91,9 +91,9 @@ I propose Mahabharata, Vana Parva 3.203.96–97 (BORI) as the primary parallel f
 
 Valluvar's expression ஆகுல நீர பிற captures both the inner disquiet and the outward ostentation of observances performed without purity of mind; the Mahabharata conveys their hollowness in the absence of inner purity through सर्वाण्येतानि मिथ्या. Note: the words in the expression are glossed as follows: ஆகுல - ஆரவாரம், ஆடம்பரம், இரைச்சல், வெளிப்பகட்டு; நீர-தன்மையுடையன; பிற-மற்றவை. The आकुलत्व is implied by the यदि भावो न निर्मलः. Manakkudavar makes the same distinction explicit: ஒருவன் தன்மனத்தின்கட் குற்றமிலனாதலே எல்லாவறமுமாம்; அதில் அழுக்குண்டாயின் மேற்செய்வன வெல்லாம் ஆரவார நீர்மைய—purity of mind itself constitutes all virtue; when the mind is impure, all the outward practices are mere display. 
 
-#### Principal Corroboration from the Vamana Purana, Saro-mahatmya 43.75, 79–81, 86
+#### Corroborating Narratuve from the Vamana Purana
 
-The Vamana Purana's narrative comes remarkably close to Valluvar's reasoning and offers particularly striking lexical correspondences. 
+The narrative from Vamana Purana, Saro-mahatmya 43.75,79–81,86 comes remarkably close to Valluvar's reasoning and offers particularly striking lexical correspondences. 
 
 ```text
 अहो मुग्धा यदा यूयं क्रोधेन कलुषीकृताः । 
