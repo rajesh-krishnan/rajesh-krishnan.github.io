@@ -132,6 +132,8 @@ It further describes his envy as तस्यासूया नु महती
 The Narada Purana's account brings together the four faults named by Valluvar: அழுக்காறு (असूया, envy), அவா (काम, desire), வெகுளி (लोकविरोधिनी, hostility toward the world, evoking the sense of dislike or hatred attested for வெகுளி), and இன்னாச்சொல் (परुषोक्ति and निष्ठुरभाषिणता, harsh or cruel speech), in the context of அறம் (धर्म). 
 The narrative is particularly significant in that it traces the emergence of these faults from envy, connecting it successively with desire, hostility, and harsh speech. This progression lends weight to the reading that Valluvar's unusual choice of envy as the first fault is deliberate, encoding a sequence in which the other vices emerge from it. Bahu, initially presented as a righteous king devoted to dharma, becomes a negative example when he succumbs to these faults. His decline illustrates the force of இழுக்கா இயன்றது: the capacity to uphold dharma lies in not yielding to these vices.
 
+While King Bahu (and in some cases his son Sagara too) is mentioned in several texts such as the Vishnu Purana, Bhagavata Purana, Vayu Purana, and the Mahabharata, I have not found another narrative that attests the Narada Purana's attribution of the loss of throne to his ahamkara (ego) leading to asuya (envy) and other defects.
+
 
 ### Collation of ethical classifications
 
