@@ -135,8 +135,7 @@ The narrative is particularly significant in that it traces the emergence of the
 
 While King Bahu (and in some cases his son Sagara too) is mentioned in several texts such as the Vishnu Purana, Bhagavata Purana, Vayu Purana, and the Mahabharata, I have not found another narrative that attests the Narada Purana's attribution of the loss of throne to his ahamkara (ego) leading to asuya (envy) and other defects.
 
-
-### Collation of other ethical classifications
+#### Other ethical classifications not parallel to the kural
 
 | Source | Verse | Remarks | Number and list of vices |
 |---|---|---|---|
