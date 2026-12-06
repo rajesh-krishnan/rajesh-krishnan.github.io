@@ -228,9 +228,6 @@ The deliberative dimension of ஓரும் also finds corroboration in Taitti
 
 The verses in Manakkudavar order are: 1, 3, 6, 7, 9, 8, 10, 2, 5, 4
 
-
-
-
  -->
 
 
