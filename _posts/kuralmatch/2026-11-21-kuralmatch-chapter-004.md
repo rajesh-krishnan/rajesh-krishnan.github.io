@@ -194,7 +194,7 @@ I propose Mahabharata, Shanti Parva 12.287.17 (BORI) as the primary parallel for
 
 A partial corroboration of the urgency to use one's lifetime well occurs in Yoga Vasishtha, Nirvana-prakarana, Uttarardha 7.175.78: आयुषः क्षण एकोऽपि सर्वरत्नैर्न लभ्यते \| नीयते तद्वृथा येन प्रमादः सुमहानहो \|\|. Not even one moment of life can be obtained in exchange for all the world's jewels; to spend it in vain is indeed great heedlessness. The expression आयुषः क्षण and the warning against वृथा evoke the contrast between வாழ்நாள் and வீழ்நாள், but the verse does not extend to the remainder of the kural. Moreover, रत्न denotes a gem stone, not the stone that obstructs a path in Valluvar's metaphor.
 
-### Non-Parallels with the imagery of a stone blocking the way
+#### Non-Parallels with the imagery of a stone blocking the way
 
 The imagery of a stone closing a passage finds more direct narrative witnesses elsewhere. In Valmiki Ramayana 4.9.19, Sugriva explains how, believing Vali to have been killed, he closed the entrance of the cavern with a rock as large as a mountain: अहं त्ववगतो बुद्ध्या चिह्नैस्तैर्भ्रातरं हतम् \| पिधाय च बिलद्वारं शिलया गिरिमात्रया \|\|. Similarly, in Bhagavata Purana 10.37.30, the demon Vyoma throws the cowherd boys into a mountain cave and blocks its entrance with a stone: गिरिदर्यां विनिक्षिप्य नीतं नीतं महासुरः \| शिलया पिदधे द्वारं चतुःपञ्चावशेषिताः \|\|. These episodes provide narrative witnesses to the image of a stone sealing an entrance, although neither establishes the specific philosophical significance of Valluvar's metaphor.
 
