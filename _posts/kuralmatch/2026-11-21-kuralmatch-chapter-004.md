@@ -123,40 +123,32 @@ The Bhagavata Purana 11.23.46 — Bhikshu Gita offers a further perspective on t
 
 ### Verse 5
 
-<!--
+The four faults in this kural need not be understood as an exhaustive or normative enumeration of vices, nor as an attempt to construct a parsimonious framework of moral psychology. In this respect, the formulation differs from the Bhagavad Gita's account, in which anger and its subsequent consequences arise from desire, and from the Manusmriti's enumerations of ten and eight vices associated with kama and krodha. Sanskrit literature contains several other, non-congruent enumerations of faults, such as the arishadvarga (for example, in the Devi Bhagavata Purana) and the twelve human faults described by Sanatsujata in the Mahabharata, Udyoga Parva 5.45.1–2. The order in which Valluvar places the four is particularly noteworthy: envy precedes desire and anger, whereas many traditional enumerations begin with kama and krodha. This unusual ordering may be deliberate, suggesting that the kural is concerned not merely with identifying independent faults or tracing their ultimate roots, but with a particular progression of moral and interpersonal deterioration that begins with envy.
 
-| [5](#verse-5) | அழுக்கா றவாவெகுளி யின்னாச்சொன் னான்கு <br> மிழுக்கா வியன்ற தறம் |  |
+As the primary parallel, I propose the Narada Purana, Purvabhaga 1.7. Its account of King Bahu illustrates the causal relationship between envy and the other faults and offers a narrative progression closely resonant with the order in which Valluvar presents them. The episode is framed by dharma. Sanaka introduces Bahu as a king who ruled the earth righteously and was devoted to dharma: आसीद्रविकुले जातो बाहुर्नाम वृकात्मजः \| बुभुजे पृथिवीं सर्वां धर्मतो धर्मतत्परः \|\| (1.7.3)—“There was a king named Bahu, born in the lineage of the Sun, son of Vrka. He ruled the entire earth righteously, devoted to dharma.” The king's conceit gives rise to envy toward others, as stated in अजेयोऽव्याहतैश्वर्यो मत्तः कोऽन्योऽधिको भुवि \| अहंकारपरस्यैवं जातासूया परेष्वपि \|\| (1.7.13)—“I am invincible, my sovereignty unobstructed; who on earth is greater than I? Thus, in one devoted to egotism, envy arose toward others.” The Purana then makes the next connection explicit: असूयातोऽभवत्कामस्तस्य राज्ञो मुनीश्वर \| एषु स्थितेषु तु नरो विनाशं यात्यसंशयम् \|\| (1.7.14)—“From envy arose desire in that king, O great sage. When these faults take hold of a man, he undoubtedly goes to ruin.”
 
-    • Let us go with the Sushruta Samhita as the primary parallel. Explain the correspondence is partial (not exactly the list of four and also set in a limted and specfic context of a royal physician). Then say while there are many lists of vices, we are yet to find a parallel to Valluvar’s unique list. Then present the laundry list as a survey (as a bulleted list).
-   
-    • Sushruta Samhita. Kalpasthana 1.8–9
-        ◦ कुलीनं धार्मिकं स्निग्धं सुभृतं संततोत्थितम् । अलुब्धमशठं भक्तं कृतज्ञं प्रियदर्शनम् ॥ क्रोधपारुष्यमात्सर्यमायालस्यविवर्जितम् । जितेन्द्रियं क्षमावन्तं शुचिं शीलदयान्वितम् ॥
-            ▪ The passage describes the qualifications of the royal physician. He actually has five explicitly excluded faults in the compound: क्रोध-पारुष्य-मात्सर्य-माया-आलस्य-विवर्जितम्। And the passage begins by describing the physician as धार्मिकम्.
-        ◦ list of five which includes three in the intersection: envy, anger, harsh-speech, and arguably the remival of desire is expressed in जितेन्द्रियं.
-    • The Ariṣaḍvarga (Six Enemies) tradition:
-        ◦ कामक्रोधलोभमोहमदमात्सर्य 
-        ◦ list of 6 that includes 3 of Valluvar’s list
-        ◦ அழுக்காறு though it means envy/jealousy, read as  அழுக்கு + ஆறு means the six dirts, but then Valluvar lists two that are part of the six, so that is not defensible.
-        ◦ Devi Bhagavata Purana 7.35.3: तत्प्रत्यूहाः षडाख्याताः योगविघ्नकराणघ । कामक्रोधौ लोभमोहौ मदमात्सर्यसंज्ञकौ ॥ This is a particularly clear attestation of precisely the familiar six, explicitly identified as six impediments to yoga.
-    • Bhagavad Gita 16.21:
-        ◦ त्रिविधं नरकस्येदं द्वारं नाशनमात्मन: । काम: क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥
-        ◦ There are three gates leading to the hell of self-destruction for the soul—lust, anger, and greed. Therefore, one should abandon all three.
-        ◦ List of 3 which include two in the intersection.
-    • Manusmriti 7.45, 46, 48:
-        ◦ दश कामसमुत्थानि तथाष्टौ क्रोधजानि च । व्यसनानि दुरन्तानि प्रयत्नेन विवर्जयेत् ॥
-        ◦ Ten vices arise from kāma and eight from krodha; these destructive vices must be carefully avoided.
-        ◦ कामजेषु प्रसक्तो हि व्यसनेषु महीपतिः । वियुज्यतेऽर्थधर्माभ्यां क्रोधजेष्वात्मनैव तु ॥
-        ◦ The king attached to the kama-born vices becomes separated from artha and dharma; when attached to the krodha-born vices, he loses himself.
-        ◦ पैशुन्यं साहसं द्रोह ईर्ष्यासूयार्थदूषणम् । वाग्दण्डजं च पारुष्यं क्रोधजोऽपि गणोऽष्टकः ॥
-        ◦ The eight anger-born vices include ईर्ष्या, असूया, वाग्दण्ड, and पारुष्य. 
-        ◦ List of 18 + 2 that includes all of Valluvar’s list.
-    • Bhagavad Gita 2.62: 
-        ◦ ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते । सङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते ॥ 
-        ◦ कामात् क्रोधोऽभिजायते — anger arises from desire. 
-        ◦ Read with Manusmriti 7.48, we get all 18 (including Valluvar’s four) from just कामः
-        ◦ However Manusmriti 8.175 instead pairs the two as separate forces to be subdued:
-            ▪ कामक्रोधौ तु संयम्य योऽर्थान् धर्मेण पश्यति । प्रजास्तमनुवर्तन्ते समुद्रमिव सिन्धवः ॥ 
--->
+It further describes his envy as तस्यासूया नु महती जाता लोकविरोधिनी \| स्वदेहनाशिनी विप्र सर्वसम्पद्विनाशिनी \|\| (1.7.16)—“His great envy arose, hostile to the world, O Brahmana, destructive of his own body and of all his prosperity.” This hostility resonates with the broader semantic range of வெகுளி, which denotes not only anger and wrath but also dislike and hatred. The Purana then associates an envy-afflicted mind with harsh speech: असूयोपेतमनसां दम्भाचारवतां तथा \| परुषोक्तिरतानां च सुखं नेह परत्र च \|\| (1.7.18)—“There is no happiness, here or hereafter, for those whose minds are possessed by envy, whose conduct is marked by hypocrisy, and who delight in harsh speech.” The following verse makes the interpersonal consequences even more explicit: असूयाविष्टचित्तानां सदा निष्ठुरभाषिणाम् \| प्रिया वा तनया वापि बान्धवा अप्यरातयः \|\| (1.7.19)—“To those whose minds are possessed by envy and who constantly speak harshly, even their beloved wives, children, and relatives become enemies.” Thus, the passage brings envy into direct connection with desire, hostility, and harsh speech, offering a narrative framework that may illuminate Valluvar's deliberate selection and ordering of these four faults.
+
+The Narada Purana's account brings together the four faults named by Valluvar: அழுக்காறு (असूया, envy), அவா (काम, desire), வெகுளி (लोकविरोधिनी, hostility toward the world, evoking the sense of dislike or hatred attested for வெகுளி), and இன்னாச்சொல் (परुषोक्ति and निष्ठुरभाषिणता, harsh or cruel speech), in the context of அறம் (धर्म). 
+The narrative is particularly significant in that it traces the emergence of these faults from envy, connecting it successively with desire, hostility, and harsh speech. This progression lends weight to the reading that Valluvar's unusual choice of envy as the first fault is deliberate, encoding a sequence in which the other vices emerge from it. Bahu, initially presented as a righteous king devoted to dharma, becomes a negative example when he succumbs to these faults. His decline illustrates the force of இழுக்கா இயன்றது: the capacity to uphold dharma lies in not yielding to these vices.
+
+
+### Collation of ethical classifications
+
+| Source | Verse | Remarks | Number and list of vices |
+|---|---|---|---|
+| Bhagavad Gita 2.62 | ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते \| सङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते \|\| | A causal progression: contemplation of sense objects gives rise to attachment; attachment gives rise to desire; and desire, when frustrated, gives rise to anger. | 2 principal vices: desire (kama) and anger (krodha), preceded by attachment (sanga). |
+| Manusmriti 7.45–49 | दश कामसमुत्थानि तथाष्टौ क्रोधजानि च \| व्यसनानि दुरन्तानि प्रयत्नेन विवर्जयेत् \|\| कामजेषु प्रसक्तो हि व्यसनेषु महीपतिः \| वियुज्यतेऽर्थधर्माभ्यां क्रोधजेष्वात्मनैव तु \|\| मृगयाक्षो दिवास्वप्नः परिवादः स्त्रियो मदः \| तौर्यत्रिकं वृथाट्या च कामजो दशको गणः \|\| पैशुन्यं साहसं द्रोह ईर्ष्यासूयार्थदूषणम् \| वाग्दण्डजं च पारुष्यं क्रोधजोऽपि गणोऽष्टकः \|\| द्वयोरप्येतयोर्मूलं यं सर्वे कवयो विदुः \| तं यत्नेन जयेल्लोभं तज्जावेतावुभौ गणौ \|\| | A classification of royal vices into ten arising from desire and eight arising from anger. Verse 7.46 connects these directly to the king's welfare and dharma: indulgence in desire-born vices separates him from wealth and dharma, while anger-born vices are self-destructive. Particularly significant for our discussion, 7.48 places envy (irshya), malice (asuya), and harsh speech (parushya) in the group arising from anger. Verse 7.49 further identifies greed (lobha) as the root of both groups. | 18 vices: 10 desire-born: hunting, gambling, daytime sleep, slander, sexual indulgence, intoxication, singing, instrumental music, dancing, and aimless wandering. 8 anger-born: backbiting, violence, treachery, envy, malice, misappropriation or damage of wealth, harsh speech, and harsh punishment. |
+| Devi Bhagavata Purana 7.35.3 | तत्प्रत्यूहाः षडाख्याता योगविघ्नकरानघ \| कामक्रोधौ लोभमोहौ मदमात्सर्यसञ्ज्ञकौ \|\| | The six are identified as impediments to yoga. This is the familiar arishadvarga classification, presented here specifically in the context of obstacles to yogic attainment. | 6: desire (kama), anger (krodha), greed (lobha), delusion (moha), pride (mada), and envy (matsarya). |
+| Bhagavad Gita 16.21 | त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः \| कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् \|\| | These three are described as the triple gateway to hell and destructive of the self. The injunction is to abandon all three. | 3: desire (kama), anger (krodha), and greed (lobha). |
+| Sushruta Samhita, Kalpasthana 1.8–9 | कुलीनं धार्मिकं स्निग्धमकृशं सततोत्थितम् \| अलुब्धमशठं भक्तं कृतज्ञं प्रियदर्शनम् \|\| क्रोधपारुष्यमात्सर्यमायालस्यविवर्जितम् \| जितेन्द्रियं क्षमावन्तं शुचिं शीलदयाऽन्वितम् \|\| | These are the qualifications prescribed for the physician appointed to supervise the royal kitchen. He must be free from greed, deceit, anger, harshness, envy, and laziness, and possess self-control, forbearance, purity, good conduct, and compassion. This is a professional and institutional code of conduct, not a general enumeration of the constituents of dharma. | 6 distinct disqualifying traits: greed, deceit (expressed through two terms), anger, harshness, envy, and laziness. |
+| Mahabharata, Udyoga Parva, Sanatsujata 5.45.1–2 | शोकः क्रोधश्च लोभश्च कामो मानः परासुता \| ईर्ष्या मोहो विवित्सा च कृपाऽसूया जुगुप्सुता \|\| द्वादशैते महादोषा मनुष्यप्राणनाशनाः \| एकैकमेते राजेन्द्र मनुष्यान्पर्युपासते \| यैराविष्टो नरः पापं मूढसंज्ञो व्यवस्यति \|\| | Sanatsujata describes twelve great faults that beset human beings and destroy their lives. Each of these can take hold of a person and lead to sinful conduct. | 12 maha doshas: grief, anger, greed, desire, pride, excessive sleep, envy, delusion, craving, lack of compassion, malice or fault-finding, and aversion or censure. |
+
+### Concluding observation
+
+These classifications demonstrate that Sanskrit literature does not prescribe one exhaustive or universally normative list of vices. The enumerations vary according to their purpose and context: the Bhagavad Gita explains the psychological progression from attachment to desire and anger; the Manusmriti classifies the king's ten desire-born and eight anger-born vices and connects them to the loss of dharma; the Devi Bhagavata identifies six impediments to yoga; the Bhagavad Gita identifies three destructive gateways; the Sushruta Samhita prescribes the ethical qualifications of a physician serving the royal household; and Sanatsujata enumerates twelve major human faults.
+
+Given that Valluvar devotes entire chapters to the avoidance of most, if not all, of these faults, as well as several others, the four named in this kural should not be understood as an exhaustive definition of dharma/அறன் or as implying that it consists solely in avoiding these four. Rather, I believe that Valluvar's deliberate selection and, especially, the unusual ordering of these four encode a specific message. The Narada Purana's account of King Bahu offers a possible narrative corroboration: it traces the progression from envy to desire, hostility, and harsh speech, thereby illustrating how the failure to restrain these faults leads to a loss of dharma.
 
 ### Verse 6
 
