@@ -123,7 +123,40 @@ The Bhagavata Purana 11.23.46 — Bhikshu Gita offers a further perspective on t
 
 ### Verse 5
 
+<!--
 
+| [5](#verse-5) | அழுக்கா றவாவெகுளி யின்னாச்சொன் னான்கு <br> மிழுக்கா வியன்ற தறம் |  |
+
+    • Let us go with the Sushruta Samhita as the primary parallel. Explain the correspondence is partial (not exactly the list of four and also set in a limted and specfic context of a royal physician). Then say while there are many lists of vices, we are yet to find a parallel to Valluvar’s unique list. Then present the laundry list as a survey (as a bulleted list).
+   
+    • Sushruta Samhita. Kalpasthana 1.8–9
+        ◦ कुलीनं धार्मिकं स्निग्धं सुभृतं संततोत्थितम् । अलुब्धमशठं भक्तं कृतज्ञं प्रियदर्शनम् ॥ क्रोधपारुष्यमात्सर्यमायालस्यविवर्जितम् । जितेन्द्रियं क्षमावन्तं शुचिं शीलदयान्वितम् ॥
+            ▪ The passage describes the qualifications of the royal physician. He actually has five explicitly excluded faults in the compound: क्रोध-पारुष्य-मात्सर्य-माया-आलस्य-विवर्जितम्। And the passage begins by describing the physician as धार्मिकम्.
+        ◦ list of five which includes three in the intersection: envy, anger, harsh-speech, and arguably the remival of desire is expressed in जितेन्द्रियं.
+    • The Ariṣaḍvarga (Six Enemies) tradition:
+        ◦ कामक्रोधलोभमोहमदमात्सर्य 
+        ◦ list of 6 that includes 3 of Valluvar’s list
+        ◦ அழுக்காறு though it means envy/jealousy, read as  அழுக்கு + ஆறு means the six dirts, but then Valluvar lists two that are part of the six, so that is not defensible.
+        ◦ Devi Bhagavata Purana 7.35.3: तत्प्रत्यूहाः षडाख्याताः योगविघ्नकराणघ । कामक्रोधौ लोभमोहौ मदमात्सर्यसंज्ञकौ ॥ This is a particularly clear attestation of precisely the familiar six, explicitly identified as six impediments to yoga.
+    • Bhagavad Gita 16.21:
+        ◦ त्रिविधं नरकस्येदं द्वारं नाशनमात्मन: । काम: क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥
+        ◦ There are three gates leading to the hell of self-destruction for the soul—lust, anger, and greed. Therefore, one should abandon all three.
+        ◦ List of 3 which include two in the intersection.
+    • Manusmriti 7.45, 46, 48:
+        ◦ दश कामसमुत्थानि तथाष्टौ क्रोधजानि च । व्यसनानि दुरन्तानि प्रयत्नेन विवर्जयेत् ॥
+        ◦ Ten vices arise from kāma and eight from krodha; these destructive vices must be carefully avoided.
+        ◦ कामजेषु प्रसक्तो हि व्यसनेषु महीपतिः । वियुज्यतेऽर्थधर्माभ्यां क्रोधजेष्वात्मनैव तु ॥
+        ◦ The king attached to the kama-born vices becomes separated from artha and dharma; when attached to the krodha-born vices, he loses himself.
+        ◦ पैशुन्यं साहसं द्रोह ईर्ष्यासूयार्थदूषणम् । वाग्दण्डजं च पारुष्यं क्रोधजोऽपि गणोऽष्टकः ॥
+        ◦ The eight anger-born vices include ईर्ष्या, असूया, वाग्दण्ड, and पारुष्य. 
+        ◦ List of 18 + 2 that includes all of Valluvar’s list.
+    • Bhagavad Gita 2.62: 
+        ◦ ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते । सङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते ॥ 
+        ◦ कामात् क्रोधोऽभिजायते — anger arises from desire. 
+        ◦ Read with Manusmriti 7.48, we get all 18 (including Valluvar’s four) from just कामः
+        ◦ However Manusmriti 8.175 instead pairs the two as separate forces to be subdued:
+            ▪ कामक्रोधौ तु संयम्य योऽर्थान् धर्मेण पश्यति । प्रजास्तमनुवर्तन्ते समुद्रमिव सिन्धवः ॥ 
+-->
 
 ### Verse 6
 
@@ -201,37 +234,6 @@ The verses in Manakkudavar order are: 1, 3, 6, 7, 9, 8, 10, 2, 5, 4
 
 
 
-
-| [5](#verse-5) | அழுக்கா றவாவெகுளி யின்னாச்சொன் னான்கு <br> மிழுக்கா வியன்ற தறம் |  |
-
-    • Let us go with the Sushruta Samhita as the primary parallel. Explain the correspondence is partial (not exactly the list of four and also set in a limted and specfic context of a royal physician). Then say while there are many lists of vices, we are yet to find a parallel to Valluvar’s unique list. Then present the laundry list as a survey.
-    • The Ariṣaḍvarga (Six Enemies) tradition:
-        ◦ कामक्रोधलोभमोहमदमात्सर्य 
-        ◦ list of 6 that includes 3 of Valluvar’s list
-        ◦ அழுக்காறு though it means envy/jealousy, read as  அழுக்கு + ஆறு means the six dirts, but then Valluvar lists two that are part of the six, so that is not defensible.
-        ◦ Devi Bhagavata Purana 7.35.3: तत्प्रत्यूहाः षडाख्याताः योगविघ्नकराणघ । कामक्रोधौ लोभमोहौ मदमात्सर्यसंज्ञकौ ॥ This is a particularly clear attestation of precisely the familiar six, explicitly identified as six impediments to yoga.
-    • Sushruta Samhita. Kalpasthana 1.8–9
-        ◦ कुलीनं धार्मिकं स्निग्धं सुभृतं संततोत्थितम् । अलुब्धमशठं भक्तं कृतज्ञं प्रियदर्शनम् ॥ क्रोधपारुष्यमात्सर्यमायालस्यविवर्जितम् । जितेन्द्रियं क्षमावन्तं शुचिं शीलदयान्वितम् ॥
-            ▪ The passage describes the qualifications of the royal physician. He actually has five explicitly excluded faults in the compound: क्रोध-पारुष्य-मात्सर्य-माया-आलस्य-विवर्जितम्। And the passage begins by describing the physician as धार्मिकम्.
-        ◦ list of five which includes three in the intersection: envy, anger, harsh-speech, and arguably the remival of desire is expressed in जितेन्द्रियं.
-    • Bhagavad Gita 16.21:
-        ◦ त्रिविधं नरकस्येदं द्वारं नाशनमात्मन: । काम: क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥
-        ◦ There are three gates leading to the hell of self-destruction for the soul—lust, anger, and greed. Therefore, one should abandon all three.
-        ◦ List of 3 which include two in the intersection.
-    • Manusmriti 7.45, 46, 48:
-        ◦ दश कामसमुत्थानि तथाष्टौ क्रोधजानि च । व्यसनानि दुरन्तानि प्रयत्नेन विवर्जयेत् ॥
-        ◦ Ten vices arise from kāma and eight from krodha; these destructive vices must be carefully avoided.
-        ◦ कामजेषु प्रसक्तो हि व्यसनेषु महीपतिः । वियुज्यतेऽर्थधर्माभ्यां क्रोधजेष्वात्मनैव तु ॥
-        ◦ The king attached to the kama-born vices becomes separated from artha and dharma; when attached to the krodha-born vices, he loses himself.
-        ◦ पैशुन्यं साहसं द्रोह ईर्ष्यासूयार्थदूषणम् । वाग्दण्डजं च पारुष्यं क्रोधजोऽपि गणोऽष्टकः ॥
-        ◦ The eight anger-born vices include ईर्ष्या, असूया, वाग्दण्ड, and पारुष्य. 
-        ◦ List of 18 + 2 that includes all of Valluvar’s list.
-    • Bhagavad Gita 2.62: 
-        ◦ ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते । सङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते ॥ 
-        ◦ कामात् क्रोधोऽभिजायते — anger arises from desire. 
-        ◦ Read with Manusmriti 7.48, we get all 18 (including Valluvar’s four) from just कामः
-        ◦ However Manusmriti 8.175 instead pairs the two as separate forces to be subdued:
-            ▪ कामक्रोधौ तु संयम्य योऽर्थान् धर्मेण पश्यति । प्रजास्तमनुवर्तन्ते समुद्रमिव सिन्धवः ॥ 
 
  -->
 
