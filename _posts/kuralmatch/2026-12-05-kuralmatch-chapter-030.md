@@ -69,4 +69,196 @@ It has been considered that, in that situation, speaking what is untrue may be p
 
 ### Chapter Summary
 
+<!--
 
+ Manakkudavar order:  3, 10, 1, 2, 4, 5, 6, 7, 8, 9 
+
+
+The chapter presents truthfulness as more than the avoidance of deliberate falsehood: it is speech that causes no harm, and even an untrue statement may be justified when it produces wholly unblemished good. Truthfulness begins with fidelity to one's own conscience, for a lie ultimately torments the person who utters it. One who is inwardly free from falsehood earns a place in the hearts of others, and truthful speech with sincerity surpasses the merit of austerities and charity. Truthfulness is itself a comprehensive virtue, capable of yielding all other forms of righteousness, and its steadfast practice can make the separate pursuit of other virtues unnecessary. Whereas water cleanses the exterior, truthfulness reveals and establishes inner purity. For the wise, it is the supreme illumination, and among all things discerned to be true, nothing surpasses it.
+
+Some cross-cutting themes for the chapter summary:
+    • supremacy of, and praise for, truth over other virtues – both in the mundane and higher spiritual senses of satyam
+        ◦ special case where truth is the supreme illumination over darkness
+    • connection of truth and heart in the Brihadaranyaka and Chandogya Upanishads and Kṛtyakalpataru – the Adhyatmika/Vedanta view
+    • truth connected not just with non-falsehood, but also strongly with non-harming in thought, speech, and action in the Shandilya Upanishad and Agni Purana – the Dharma/Niti view
+        ◦ a special case in which even falsehood is acceptable only provided it produces beneficence unconditionally
+    • connection of truth to inner purity (shuddhi)
+        ◦ in one case, likened to external cleaning with water, but more broadly repeatedly found in conjunction with heart in many of the corroborating verses in nearby context
+          
+The chapter's movement between truth as speech, truth as inward disposition, and truth as the foundation of dharma may itself be significant. 
+
+
+| [1](#verse-1) | வாய்மை யெனப்படுவ தியாதெனின் யாதொன்றுந் <br> தீமை யிலாத சொலல் |  |
+
+    • Shandilya Upanishad 1.1
+        ◦ सत्यं नाम मनोवाक्कायकर्मभिर्भूतहितयथार्थाभिभाषणम् । 
+            ▪ The definition makes the welfare of living beings a criterion of truthfulness. भूतहितयथार्थाभिभाषणम् is a close conceptual correspondence to Valluvar's negative formulation, யாதொன்றும் தீமையிலாத சொலல்.  हित provides a positive formulation of what Valluvar expresses negatively as தீமையிலாத. The emphasis in both cases is on speech that does not cause any evil/harm or equivalently serves the welfare of beings, rather than merely speech that avoids falsehood. 
+            ▪ सत्यं मनोवाक्कायकर्मभिः यथार्थाभिभाषणम्  and மனத்தொடு வாய்மைமொழியிற்: This is particularly significant as it anticipates another kural. The Upaniṣad explicitly brings मनस् and वाक् together in its definition of satya.  Valluvar's formulation likewise joins மனம் and வாய்மை. Also மொழி closely resonates with bhashanam.
+    • Agni Purana 372.7 corroborates this message with making भूतहितमत्यन्तं as a defining characteristic of truth
+        ◦ सुखापह्नुतिः संरोधो वधो दशविधा च सा । यद्भूतहितमत्यन्तं वचः सत्यस्य लक्षणम् ॥ ३७२.७ ॥ 
+
+    • Agni Purana 372.8 (also Manusmriti 4.138) offers a secondary corroboration
+        ◦ सत्यं ब्रूयात्प्रियं ब्रूयान्न ब्रूयात्सत्यमप्रियम् । प्रियं च नानृतं ब्रूयादेष धर्मः सनातनः ॥
+        ◦ One should speak truth and what is agreeable; one should not speak an unpleasant truth, nor an agreeable falsehood. This is the eternal dharma.
+        ◦ தீமை here encompasses unpleasant truth as well as pleasant falsehood  
+    • Thus Agni Purana gives us two readings: truth seen as benevolence to all beings, as well as non-harming ispeech n terms of either truths delivered unpleasantly or untruths delivered pleasantly.
+
+
+| [2](#verse-2) | பொய்மையும் வாய்மை யிடத்த புரைதீர்ந்த <br> நன்மை பயக்கு மெனின் |  |
+
+    • Mahabharata, Shanti Parva 12.110.24
+        ◦ श्रेयस्तत्रानृतं वक्तुं सत्यादिति विचारितम् । यः पापैः सह संबन्धान्मुच्यते शपथादिति ॥ १५ ॥ It has been considered preferable in such circumstances to speak an untruth rather than the truth, when doing so releases one from association with wrongdoing.
+        ◦ Establish the correspondence to kural fragments
+        ◦ Then explain the context. The passage opens with Yudhishthira asking a fundamental question:
+            ▪ सत्यं चैवानृतं चोभे लोकानावृत्य तिष्ठतः । तयोः किमाचरेद्राजन्पुरुषो धर्मनिश्चितः ॥ किं स्वित्सत्यं किमनृतं किं स्विद्धर्म्यं सनातनम् । कस्मिन्काले वदेत्सत्यं कस्मिन्कालेऽनृतं वदेत् ॥ Both truth and untruth prevail in the world. What should a person established in dharma practice? What is truth, what is untruth, and when should one speak the truth or an untruth?
+            ▪ Bhishma's answer is particularly significant: भवेत्सत्यं न वक्तव्यं वक्तव्यमनृतं भवेत् ।यत्रानृतं भवेत्सत्यं सत्यं वाप्यनृतं भवेत् ॥ There are circumstances in which what is true should not be spoken, and what is untrue should be spoken; where untruth becomes truth and truth becomes untruth.
+
+
+| [3](#verse-3) | தன்னெஞ் சறிவது பொய்யற்க பொய்த்தபின் <br> றன்னெஞ்சே தன்னைச் சுடும் |  |
+
+    • Mahabharata, Ādi Parva 1.68.26–27
+        ◦ अत्र ते हृदयं वेद सत्यस्यैवानृतस्य च । कल्याणं वद साक्ष्येण माऽऽत्मानमवमन्यथाः ॥ २६ ॥ योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते । किं तेन न कृतं पापं चोरेणात्मापहारिणा ॥ २७ ॥
+        ◦ The first verse says that the heart knows what is true and what is false, and exhorts the person to speak truth with the heart as witness. The next condemns one who misrepresents oneself as a thief who robs his own self.
+  
+
+
+| [4](#verse-4) | உள்ளத்தாற் பொய்யா தொழுகி னுலகத்தா <br> ருள்ளத்து ளெல்லா முளன் |  |
+
+    • Basically three interpretations: a direct literal/ethical one, a deeper Vedanta/Jnana sense of truth as ultimate reality, and a devotional one in which the Lord resides in the hearts of the truthful ones of the world
+        ◦ Udyoga Parva 5.149.18–19  as the primary parallel. 
+        ◦ Brihadaranyaka 3.5.23 हृदयेन हि सत्यं जानाति । हृदये ह्य् एव सत्यं प्रतिष्ठितं भवतीति । + 4.1.7 हृदये ह्येव सम्राट् सर्वाणि भूतानि प्रतिष्ठितानि भवन्ति । हृदयं वै सम्राट् परमं ब्रह्म ॥ to provide the kural a Vedantic interpretation  . Chandogya 8.3.4-4 स वा एष आत्मा हृदि । तस्यैतद् एव निरुक्तं हृद्य् अयम् इति + तस्य ह वा एतस्य ब्रह्मणो नाम सत्यम् इति ॥ nicely corroborates the same Vedantic message. 
+        ◦ Devotional interpretation that the lord resides in the heart of those who are of a truthful nature with the Lakshminarayana Samhita 2.197.25, 30.
+          
+    • Mahabharata, Udyoga Parva 5.149.18–19
+        ◦ देवापिस्तु महातेजास्त्वग्दोषी राजसत्तमः । धार्मिकः सत्यवादी च पितुः शुश्रूषणे रतः ॥ १८ ॥
+        ◦ पौरजानपदानां च संमतः साधुसत्कृतः । सर्वेषां बालवृद्धानां देवापिर्हृदयङ्गमः ॥ १९ ॥
+        ◦ The passage describes Devapi, the eldest son of King Pratipa: Devapi, possessed of great splendor, was righteous and a speaker of truth, devoted to serving his father. He was approved by the citizens of the towns and countryside and honored by the virtuous; he was dear to the hearts of all, young and old. 
+        ◦ Verse 5.149.20: वदान्यः सत्यसन्धश्च सर्वभूतहिते रतः । वर्तमानः पितुः शास्त्रे ब्राह्मणानां तथैव च ॥ २० ॥ He was generous, steadfast in truth, devoted to the welfare of all beings, and conducted himself in accordance with his father's instructions and those of the Brahmanas.
+            ▪ Further corroborates the truthfulness, but connects to first kural with सर्वभूतहिते
+    • Brihadaranyaka Upanishad 3.5.23
+        ◦ किंदेवतो ऽस्याम् उदीच्यां दिश्य् असीति । सोमदेवत इति । स सोमः कस्मिन् प्रतिष्ठित इति । दीक्षायाम् इति । कस्मिन् नु दिक्षा प्रतिष्ठितेति । सत्य इति । तस्माद् अपि दीक्षितम् आहुः सत्यं वदेति । सत्ये ह्य् एव दीक्षा प्रतिष्ठितेति । कस्मिन् नु सत्यं प्रतिष्ठितम् इति । हृदय इति होवाच ।  हृदयेन हि सत्यं जानाति । हृदये ह्य् एव सत्यं प्रतिष्ठितं भवतीति । एवम् एवैतद् याज्ञवल्क्य ॥
+        ◦ Combine with Bṛhadāraṇyaka Upaniṣad 4.1.7 हृदयं वै सम्राट् सर्वेषां भूतानामायतनम् । हृदयं वै सम्राट् सर्वेषां भूतानां प्रतिष्ठा । हृदये ह्येव सम्राट् सर्वाणि भूतानि प्रतिष्ठितानि भवन्ति । हृदयं वै सम्राट् परमं ब्रह्म ॥ The heart, O King, is the abode of all beings; the heart is their foundation. All beings are established in the heart. The heart is indeed the Supreme Brahman
+
+    • Chāndogya 8.3.3-4
+        ◦ स वा एष आत्मा हृदि । तस्यैतद् एव निरुक्तं हृद्य् अयम् इति तस्माद् धृद् अयम् । अहर् अहर् वा एवंवित् स्वर्गं लोकम् एति ॥
+        ◦ That Self abides in the heart. And this is the etymological explanation. The heart is called hridayam, instead of hridy-ayam, i. e. He who is in the heart. He who knows this, that He is in the heart, goes day by day (when in sushupti, deep sleep) into heaven (svarga), i.e. into the Brahman of the heart.
+        ◦ अथ य एष संप्रसादोऽस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसंपद्य स्वेन रूपेनाभिनिष्पद्यत एष आत्मेति होवाच । एतद् अमृतम् अभयम् एतद् ब्रह्मेति । तस्य ह वा एतस्य ब्रह्मणो नाम सत्यम् इति ॥ Now that serene being which, after having risen from out this earthly body, and having reached the highest light (self-knowledge), appears in its true form, that is the Self, thus he spoke (when asked by his pupils). This is the immortal, the fearless, this is Brahman. And of that Brahman the name is the True, Satyam,
+
+    • Lakshminarayana Samhita 2.197.25, 30 
+        ◦ सत्यवाक् शीलसम्पन्नः सत्रपो ब्रह्मसंस्मरः । सन्तुष्टः सत्यव्रतवान् मल्लोके गन्तुमर्हति ॥ २५ ॥
+        ◦ व्यवहारेण शुद्धेन हृदये संवसाम्यहम् । उभाभ्यां सन्निधौ तस्य चागत्य गोचरो यथा ॥ ३० ॥
+ 
+
+| [5](#verse-5) | மனத்தொடு வாய்மை மொழியிற் றவத்தொடு <br> தானஞ் செய்வாரிற் றலை  |  |
+
+    • Narada Smriti 1.195-196 is the primary parallel corroborating the entire kural. Mahabharata Anushasana parva and Agni Purana cooroborate the part placing satya over dana and tapa. Upansihads give testimony connecting truth to manas and hridaya. Ashramavasika Parva connects manas, tapa and dana, but gives a different reading with dharana of manas (optional).
+    • Narada Smriti 1.195-196
+        ◦ सत्यम् एव परं दानं सत्यम् एव परं तपः । सत्यम् एव परो धर्मो लोकानाम् इति नः श्रुतम् ॥ “Truth itself is the highest gift; truth itself is the highest austerity; truth itself is the highest dharma of the people.” 
+        ◦ सत्यं देवाः समासेन मनुष्यास् त्व् अनृतं स्मृतम् । इहैव तस्य देवत्वं यस्य सत्ये स्थिता मतिः ॥ “The gods, in brief, are truth; human beings are associated with untruth. Even here on earth, divinity belongs to the one whose mind is established in truth.”
+        ◦ Gives us both halves of the kural placign satya over dana and tapa, and also connecting mind and truth
+          
+    • Mahābhārata, Anuśāsana Parva 13.145  corroborates the same message placing satya over dana and tapa
+        ◦ सत्यं स्वर्गस्य सोपानं पारावारस्य नौरिव । नास्ति सत्यात् परं दानं नास्ति सत्यात् परं तपः ॥ “Truth is the stairway to heaven, like a boat across the ocean. There is no charity higher than truth; there is no austerity higher than truth.”
+            ▪ Clearly places truth over dana and tapas 
+    • Agni Purana 29.110 corrobroates the same message  placing jnana (read as ultimate truth)  over dana and tapa
+            ▪ दानाच्छ्रेयांस्तथा यज्ञो यज्ञाच्छ्रेयस्तथा तपः। संन्यासस्तपसः श्रेयांस्तस्माज्ज्ञानं गुरुः स्मृतम् ।। २९.११० ।। This establishes jnana is the greatest among dana, tapas and the rest. We can see jnana as knowledge of Ultimate Truth.
+    • Upanishadic connections of truth to manas, hridaya (manam can be glossed as nenjam also). 
+        ◦ Shandilya Upanishad 1.1
+            ▪ सत्यं नाम मनोवाक्कायकर्मभिर्भूतहितयथार्थाभिभाषणम् । 
+            ▪ सत्यं मनोवाक्कायकर्मभिः यथार्थाभिभाषणम्  and மனத்தொடு வாய்மைமொழியிற்: This is particularly significant. The Upaniṣad explicitly brings मनस् and वाक् together in its definition of satya. Also மொழி closely resonates with भाषणम्. Valluvar's formulation likewise joins மனம் and வாய்மை. The Upaniṣad includes काय as well, so its scope is broader, but the mind–speech correspondence is unmistakable.
+        ◦ Brihadaranyaka मन्त्र २३[III.ix.23]
+            ▪ किन्देवतोऽस्यामुदीच्यां दिश्यसीति । सोमदेवत इति । स सोमः कस्मिन्प्रतिष्ठित इति । दीक्षायामिति । कस्मिन्नु दीक्षा प्रतिष्ठितेति सत्य इति तस्मादपि दीक्षितमाहुः सत्यं वदेति सत्ये ह्येव दीक्षा प्रतिष्ठितेति कस्मिन्नु सत्यं प्रतिष्ठितमिति हृदय इति होवाच हृदयेन हि सत्यं जानाति हृदये ह्येव सत्यं प्रतिष्ठितं भवतीत्येवमेवैतद् याज्ञवल्क्य ॥ २३॥
+    • Mahābhārata, Āśramavāsika Parva 15.30.16–17
+        ◦ भ्राता तव महाराज देवदेवः सनातनः । धारणान्मनसा ध्यानाद्यं धर्मं कवयो विदुः ॥१६॥सत्येन संवर्धयति यो दमेन शमेन च । अहिंसया च दानेन तपसा च सनातनः ॥१७॥
+        ◦ Places satya, dana, tapa together, but also connects to manas.
+
+
+
+| [6](#verse-6) | பொய்யாமை யன்ன புகழில்லை யெய்யாமை <br> யெல்லா வறமுந் தரும் |  |
+
+    • Mahabharata, Shanti Parva 12.156.25
+        ◦ नान्तः शक्यो गुणानां हि वक्तुं सत्यस्य भारत । अतः सत्यं प्रशंसन्ति विप्राः सपितृदेवताः ॥२३॥ The qualities of truthfulness cannot be fully enumerated; therefore, the wise praise it.
+        ◦ उपैति सत्याद्दानं हि तथा यज्ञाः सदक्षिणाः । व्रताग्निहोत्रं वेदाश्च ये चान्ये धर्मनिश्चयाः ॥२५॥ From truth come charity, sacrifices, vows, Agnihotra, the Vedas and the other established forms of dharma.
+        ◦ Correspondence:
+            ▪ नान्तः शक्यो गुणानां हि वक्तुं सत्यस्य + अतः सत्यं प्रशंसन्ति = பொய்யாமை யன்ன புகழில்லை
+            ▪ उपैति सत्याद्दानं हि तथा … चान्ये धर्मनिश्चयाः = யெய்யாமை யெல்லா வறமுந் தரும்
+            ▪ Valluvar’s rhyming யெய்யாமை (which can mean without knowledge or without effort) is suggested, but not specifically emphasized, in उपैति, to come from. Note the Sanskrit says these dharmas come, suggestive of easeful rather than effortful.
+
+    • Aitareya Brāhmaṇa 
+        ◦ ओमिति सत्यं नेत्यनृतं तदेतत्पुष्पं फलं वाचः । यत्सत्यं स हीश्वरः यशस्वी कल्याणकीर्तिर्भवति । पुष्पं हि फलं वाचः सत्यं वदति । अथैतन्मूलं वाचो यदनृतम् । तद् यथा वृक्ष आविर्मूलः शुष्यति स उद्वर्तत एवमेवानृतं वदन्नाविर्मूलमात्मानं करोति स शुष्यति स उद्वर्तते । तस्मादनृतं न वदेत् ॥
+        ◦ "Om is truth; 'no' is untruth. This is the flower and fruit of speech. He who speaks truth becomes powerful, renowned, and possessed of auspicious fame. Truth is indeed the flower and fruit of speech. Untruth is the root of speech. Just as a tree whose roots are exposed dries up and perishes, so too the person who speaks untruth exposes his own roots, dries up, and perishes. Therefore one should not speak untruth." 
+        ◦ Correspondence
+            ▪ यत्सत्यं स हीश्वरः यशस्वी कल्याणकीर्तिर्भवति = பொய்யாமை யன்ன புகழில்லை
+            ▪ Here the truth is the Higher Truth, Om.
+        ◦ Manakkudavar:பொய்யாமையை யுடையன் என்பதனோடு ஒத்த புகழ் வேறொன்றில்லை;  
+
+
+| [7](#verse-7) | பொய்யாமை பொய்யாமை யாற்றி னறம்பிற <br> செய்யாமை செய்யாமை நன்று |  |
+
+    • First the kural needs some explanation
+        ◦ மணக்குடவர் உரை:   பொய்யாமையைப் பொய்யாமல் செலுத்துவனாயின் பிற அறங்களைச் செய்தல் நன்றாம்; அல்லது தீதாம். 
+        ◦ The idea is that if one is steadfast (poyyamai #2) in truth (poyyamai #1), avoidance (cheyyamai #2) of other things that ough to be avoided (pira cheyyamai #1, cheyyatthakatha mattravai) nandru (good, will bear fruit).  Corrollarily: 1.  avoidance of other vices bears no fruit, if not steadfast in truth. 2. covnersely, the performance of virtues bears no fruit, if not steadfast in truth.
+    • Mahanrivana Tantra 4.4.74
+        ◦ सत्यधर्मं समाश्रित्य यत् कर्म कुरुते नरः । तदेव सफलं कर्म सत्यं जानीहि सुव्रते ॥ “Whatever action a person performs by taking refuge in truthful dharma—that alone is fruitful action.”
+            ▪ सत्यधर्मं समाश्रित्य = பொய்யாமை பொய்யாமை யாற்றி 
+            ▪ यत् कर्म कुरुते नरः तदेव सफलं कर्म = பிற செய்யாமை செய்யாமை நன்று 
+            ▪ While Valluvar frames it as non-doing of actions that must not be done, the Tantra frames it as धर्मं समाश्रित्य यत् कर्म suggestive of Dharmic actions, that implicitly entail the non-doing of actions that must not be done.
+            ▪ நன்று is read as bears fruit or succees (सफलं); 
+            ▪ The सत्य … सत्य and कर्म ... कर्म repetitions resonate with the kural’s repetition of பொய்யாமை பொய்யாமை and செய்யாமை செய்யாமை
+        ◦ Verse 4.4.76 makes the converse implicit in Valluvar’s concise expression, but made explicit by Manakkudavar’s commentary.  
+            ▪ सत्यहीना वृथा पूजा सत्यहीनो वृथा जपः । सत्यहीनं तपो व्यर्थमुपवासं व्रतं तथा ॥ “Worship without truth is futile; japa without truth is futile; austerity without truth is fruitless, as are fasting and vows.”
+    • Mārkaṇḍeya Purāṇa, Chapter 8, verse 21.
+        ◦ सप्ताश्वमेधानाहृत्य राजसूयं च पार्थिवः । कृतिर्नाम च्युतः स्वर्गादसत्यवचनात् सकृत् ॥ ८.२१ ॥ “King Kṛti, having performed seven Aśvamedha sacrifices and a Rājasūya, fell from heaven because of a single false utterance.”
+        ◦ Example of someone who fails பொய்யாமை பொய்யாமை யாற்றி ன with a single lie
+        ◦ All the other virtuous acts that send him to heaven become fruitless and he falls, corroborating Manakkudavar’s reading of Valluvar’s செய்யாமை செய்யாமை நன்று being conditional on truthfulness
+        ◦ Mārkaṇḍeya Purāṇa 8.19: further reinforces the message
+            ▪ अग्निहोत्रमधीतं वा दानाद्याश्चाखिलाः क्रियाः । भजन्ते तस्य वैफल्यं यस्य वाक्यमकारणम् ॥ “The Agnihotra, Vedic study, charity, and all other rites become fruitless for the person whose word is without substance.”
+          
+    • Lakṣmīdhara's Kṛtyakalpataru, Gṛhasthakāṇḍa, in the section on the yamas and niyamas.
+        ◦ Lakṣmīdhara's Kṛtyakalpataru, Gṛhasthakāṇḍa, section 18, अथ यमनियमाः, under the heading [३०८] यमः. 
+        ◦ आदित्यचन्द्राव् अनलानिलौ च द्यौर् भूमिर् आपो हृदयं यमश् च । पश्यन्ति नित्यं पुरुषस्य वृत्तं तस्मान् न वाच्यं त्व् अनृतं कदाचित् ॥ यस्य वाङ्मनसी शुद्धे सम्यग् युक्ते च सर्वदा । तपो वेदाः स्मृतिस् त्यागः स तेभ्यः सर्वम् अश्नुते ॥
+        ◦ The Sun and Moon, Fire and Wind, Heaven and Earth, the Waters, the heart, and Yama constantly observe a person's conduct. Therefore, one must never speak untruth. For the person whose speech and mind are pure and properly disciplined at all times, austerity, Vedic learning, sacred tradition, and renunciation yield their full fruit.
+        ◦ न वाच्यं त्व् अनृतं कदाचित् presents பொய்யாமை பொய்யாமை யாற்றி ன as an injunction 
+        ◦ यस्य वाङ्मनसी … स तेभ्यः सर्वम् अश्नुते resoantes with பிற செய்யாமை செய்யாமை நன்று
+        ◦ The conditional is implicit in the juxtaposition of the verses.
+        ◦ The மனத்தொடு and in other kurals  finds resonance in the हृदयं in the first verse and वाङ्मनसी शुद्धे in the second; உள்ளத்தாற் பொய்யா தொழுகி and  தன்னெஞ் சறிவது பொய்யற்க
+
+
+| [8](#verse-8) | புறந்தூய்மை நீரா னமையு மகந்தூய்மை <br> வாய்மையாற் காணப் படும் |  |
+
+    • Manusmriti 5.109:
+        ◦ अद्भिर्गात्राणि शुध्यन्ति मनः सत्येन शुध्यति । विद्यतपोभ्यां भूतात्मा बुद्धिर्ज्ञानेन शुध्यति ॥ The limbs are purified by water; the mind by truth; the inner self by knowledge and austerity; the intellect by wisdom.
+        ◦ Correspondence:
+            ▪ புறந்தூய்மை    | गात्राणि शुध्यन्ति
+            ▪ நீரான் அமையும் | अद्भिः
+            ▪ அகந்தூய்மை     | मनः शुध्यति 
+            ▪ வாய்மையால்     | सत्येन 
+        ◦ The correspondence is nearly word for word in its underlying structure: external bodily cleanliness is achieved through water, while internal purity is achieved through truth.
+
+
+| [9](#verse-9) | எல்லா விளக்கும் விளக்கல்ல சான்றோர்க்குப் <br> பொய்யா விளக்கே விளக்கு |  |
+
+    • This Mundaka correspondence gives us the primary parallel. Parimelazhakar corroborates our reading strongly with உலகத்தார் விளக்காவன: ஞாயிறு,திங்கள், தீ என்பன.. Dharmasamuccaya gives us another strong parallel from a different tradition that connects the superlative lamp/light metaphor with truth.
+
+    • Muṇḍaka Upaniṣad 2.2.9-10
+        ◦ हिरण्मये परे कोशे विरजं ब्रह्म निष्कलम् । तच्छुभ्रं ज्योतिषां ज्योतिस्तद्यदात्मविदो विदुः ॥ न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः । तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति ॥ “There the sun does not shine, nor the moon and stars; these lightnings do not shine there, much less this fire. Everything shines after that shining One; by Its light all this is illumined.”
+        ◦ Correspondence:
+            ▪ எல்லா விளக்கும் விளக்கல்ல न तत्र सूर्यो भाति ... कुतोऽयमग्निः ; சான்றோர்க்கு आत्मविदः ; பொய்யா விளக்கே விளக்கு तच्छुभ्रं ज्योतिषां ज्योतिः + तमेव भान्तम्
+            ▪ The unfailing light that illuminates all, तस्य भासा सर्वमिदं विभाति, furhter reinforces poyya vilakku
+        ◦ பரிமேலழகர் உரை: எல்லா விளக்கும் விளக்கு அல்ல - புறத்து இருள் கடியும் உலகத்தார் விளக்குகள் எல்லாம் விளக்கு ஆகா, சான்றோர்க்கு விளக்கு பொய்யா விளக்கே - துறவான் அமைந்தார்க்கு விளக்காவது மனத்து இருள் கடியும் பொய்யாமை ஆகிய விளக்கே (உலகத்தார் விளக்காவன: ஞாயிறு,திங்கள், தீ என்பன. இவற்றிற்குப் போகாத இருள் போகலின் 'பொய்யா விளக்கே விளக்கு' என்றார். அவ்விருளாவது அறியாமை. 'பொய்யாத விளக்கு' என்பது குறைந்து நின்றது. பொய் கூறாமையாகிய விளக்கு என்றவாறு. இனி இதற்குக் 'கல்வி முதலியவற்றான் வரும் விளக்கம் அல்ல: அமைந்தார்க்கு விளக்கமாவது பொய்யாமையான் வரும் விளக்கமே', என்று உரைப்பாரும் உளர்.)
+    • Dharmasamuccaya 12.34:
+        ◦ दीपानां च परो दीपः सत्यं बुद्धेन देशितम् । औषधानां परं तच्च सदा दुःखनिषूदनम् ॥
+        ◦ “Truth, taught by the Buddha, is the supreme lamp among lamps; it is also the supreme medicine, constantly removing suffering.”
+            ▪ Buddha already gives us chandror, satyam gives us poyaa , दीपानां च परो दीपः resonates with ella vilakkum vilakkalla
+        ◦ Also Dharmasamuccaya 12.11: प्रदीपः सर्वधर्माणां साधूनां रत्नवत् प्रियम् । स्वर्गस्य च परं वर्त्म सत्यमुक्तं गतज्वरैः ॥ १२.११ ॥ Truth, declared by those free from affliction, is the lamp of all dharmas, dear to the virtuous like a jewel, and the supreme path to heaven.
+        ◦ Dharmasamuccaya 12.9:  न वदेदनृतं धीरः कष्टा ह्यनृतवादिता । पूतिगन्ध्यसुखी चापि पश्चात्तापेन तप्यते ॥ “The wise person should not speak untruth; for speaking untruth is grievous.” Here we have अनृतम् and धीरः together.
+
+| [10](#verse-10) | யாமெய்யாக் கண்டவற்று ளில்லை யெனைத்தொன்றும் <br> வாய்மையி னல்ல பிற |  |
+
+    • Markandeya Purana 8.18
+        ◦ नातः परतरं धर्मं वदन्ति पुरुषस्य तु । यादृशं पुरुषव्याघ्र स्वसत्यपरिपालनम् ॥
+        ◦ “They declare that there is no higher dharma for a man than the preservation of his own truth.”
+        ◦ I propose Markandeya Purana 8.18 as the primary parallel for this kural. The Purana declares that there is no higher dharma for a man than स्वसत्यपरिपालनम्, corresponding to வாய்மையின் (மெய்ம்மையின்), while नातः परतरं धर्मं corresponds to இல்லை எனைத்துஒன்றும் நல்ல பிற: nothing else is superior. The construction वदन्ति पुरुषस्य तु (“they declare that for a man”) differs from Valluvar's more active யாம் மெய்யாக் கண்டவற்றுள் (“among those we have observed to be true”), but both express the same principle.  Parimelazhakar glosses the latter as யாம் மெய்ந்நூல்களாகக் கண்ட நூல்களுள், which also brings धर्मं into correspondence with மெய்யா, understood as the authoritative truths of the sacred texts. At a lexical level, யாம் மெய்யாக் கண்டவற்றுள் also resonates with यादृशं, whose root conveys seeing (and the related द्रष्टुः means a Seer of Truth), although its usage here means “of that kind as.”
+
+
+-->
