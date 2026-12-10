@@ -8,8 +8,8 @@ tags: [kuralmatch]
 
 |  | [30](#chapter-summary) : அறத்துப்பால் : துறவறவியல் : வாய்மை|  |
 |--|--|--|
-| [1](#verse-1) | வாய்மை யெனப்படுவ தியாதெனின் யாதொன்றுந் <br> தீமை யிலாத சொலல் |  |
-| [2](#verse-2) | பொய்மையும் வாய்மை யிடத்த புரைதீர்ந்த <br> நன்மை பயக்கு மெனின் |  |
+| [1](#verse-1) | வாய்மை யெனப்படுவ தியாதெனின் யாதொன்றுந் <br> தீமை யிலாத சொலல் | **सत्यं नाम मनोवाक्कायकर्मभिर्भूतहितयथार्थाभिभाषणम्** \| <br>  Shandilya Upanishad 1.1 |
+| [2](#verse-2) | பொய்மையும் வாய்மை யிடத்த புரைதீர்ந்த <br> நன்மை பயக்கு மெனின் | **श्रेयस्तत्रानृतं वक्तुं सत्यादिति विचारितम्** \| **यः पापैः सह संबन्धान्मुच्यते शपथादिति** \|\| <br> Mahabharata, Shanti Parva 12.110.15 (BORI) |
 | [3](#verse-3) | தன்னெஞ் சறிவது பொய்யற்க பொய்த்தபின் <br> றன்னெஞ்சே தன்னைச் சுடும் |  |
 | [4](#verse-4) | உள்ளத்தாற் பொய்யா தொழுகி னுலகத்தா <br> ருள்ளத்து ளெல்லா முளன் |  |
 | [5](#verse-5) | மனத்தொடு வாய்மை மொழியிற் றவத்தொடு <br> தானஞ் செய்வாரிற் றலை  |  |
@@ -26,14 +26,19 @@ tags: [kuralmatch]
 
 ### Verse 1
 
+I propose Shandilya Upanishad 1.1 as the primary parallel for this kural. The Upanishad defines सत्यं as मनोवाक्कायकर्मभिर्भूतहित यथार्थाभिभाषणम्, making the welfare of living beings (भूतहित) a criterion of truthful speech. This closely corresponds to Valluvar's negative formulation, யாதொன்றும் தீமையிலாத சொலல்: what the Upanishad expresses positively as speech serving the welfare of beings, Valluvar expresses as speech devoid of anything harmful. The correspondence is significant because it concerns not merely the avoidance of falsehood, but the benevolent consequence of truthful speech. The Upanishad's definition also brings together मनस् and वाक् in सत्यं मनोवाक्कायकर्मभिः, anticipating the connection between மனம் and வாய்மை in kural 5.
+
+Agni Purana 372.7 corroborates this understanding by making the welfare of living beings an explicit defining characteristic of truth: सुखापह्नुतिः संरोधो वधो दशविधा च सा \| यद्भूतहितमत्यन्तं वचः सत्यस्य लक्षणम् \|\|. Here, भूतहितमत्यन्तम् (the utmost welfare of beings) is identified as the very लक्षणम् of सत्य, reinforcing the correspondence between भूतहित and தீமையிலாத சொலல்.
+
+Agni Purana 372.8, which is also found in Manusmriti 4.138, offers a secondary dimension of corroboration: सत्यं ब्रूयात्प्रियं ब्रूयान्न ब्रूयात्सत्यमप्रियम् \| प्रियं च नानृतं ब्रूयादेष धर्मः सनातनः \|\|. One should speak the truth and what is agreeable; one should not speak an unpleasant truth, nor an agreeable falsehood. This injunction extends the scope of தீமையிலாத சொலல் to encompass both an unpleasant truth that causes harm and a pleasant falsehood that may likewise cause harm. Thus, the Agni Purana offers two complementary perspectives of தீமையிலாத சொலல்: truthfulness as speech directed toward the welfare of all beings, and non-harming as a criterion governing both the truth and the manner in which it is spoken.
 
 
 ### Verse 2
 
-<!--
-Mahabharata Shanti Parva 12.110.15 (BORI): श्रेयस्तत्रानृतं वक्तुं सत्यादिति विचारितम् \| यः पापैः सह संबन्धान्मुच्यते शपथादिति \|\|
-It has been considered that, in that situation, speaking what is untrue may be preferable to speaking the truth—when by such an oath one is released from association with wrongdoing.
--->
+I propose Mahabharata, Shanti Parva 12.110.15 (BORI) as the primary parallel for this kural. The expression श्रेयस्तत्रानृतं वक्तुं सत्यात् (speaking an untruth is preferable to speaking the truth in those circumstances) closely corresponds to பொய்மையும் வாய்மை யிடத்த. The qualification पापैः सह संबन्धान्मुच्यते (being released from association with wrongdoing) closely corresponds to புரைதீர்ந்த நன்மை பயக்கு மெனின்: the good that results from the removal (mukti) of புரை (papa), or release from wrongdoing. Valluvar thus makes explicit the beneficial outcome (நன்மை) implicit in the Mahabharata's expression of liberation from papa. Thus, both passages establish that an untruth may assume the place of truth when it is free from the taint of wrongdoing.
+
+The context makes this correspondence particularly significant. The passage opens with Yudhishthira posing a fundamental question to Bhishma in Mahabharata Shanti Parva 12.110.2-3 (BORI): सत्यं चैवानृतं चोभे लोकानावृत्य तिष्ठतः \| तयोः किमाचरेद्राजन्पुरुषो धर्मनिश्चितः \|\| किं स्वित्सत्यं किमनृतं किं स्विद्धर्म्यं सनातनम् \| कस्मिन्काले वदेत्सत्यं कस्मिन्कालेऽनृतं वदेत् \|\|. Both truth and untruth prevail in the world; what should a person established in dharma practice? What is truth, what is untruth, and under what circumstances should one speak either? Bhishma's answer directly addresses this dilemma in 12.110.5 (BORI): भवेत्सत्यं न वक्तव्यं वक्तव्यमनृतं भवेत् \| यत्रानृतं भवेत्सत्यं सत्यं वाप्यनृतं भवेत् \|\|. There are circumstances in which what is true should not be spoken and what is untrue should be spoken; circumstances in which untruth becomes truth and truth becomes untruth. The ensuing discussion thus provides the ethical framework for the principle expressed by Valluvar: the moral value of an utterance is not determined by its literal truth alone, but also by the good or harm that it produces.
+
 
 ### Verse 3
 
@@ -88,30 +93,9 @@ Some cross-cutting themes for the chapter summary:
 The chapter's movement between truth as speech, truth as inward disposition, and truth as the foundation of dharma may itself be significant. 
 
 
-| [1](#verse-1) | வாய்மை யெனப்படுவ தியாதெனின் யாதொன்றுந் <br> தீமை யிலாத சொலல் |  |
-
-    • Shandilya Upanishad 1.1
-        ◦ सत्यं नाम मनोवाक्कायकर्मभिर्भूतहितयथार्थाभिभाषणम् । 
-            ▪ The definition makes the welfare of living beings a criterion of truthfulness. भूतहितयथार्थाभिभाषणम् is a close conceptual correspondence to Valluvar's negative formulation, யாதொன்றும் தீமையிலாத சொலல்.  हित provides a positive formulation of what Valluvar expresses negatively as தீமையிலாத. The emphasis in both cases is on speech that does not cause any evil/harm or equivalently serves the welfare of beings, rather than merely speech that avoids falsehood. 
-            ▪ सत्यं मनोवाक्कायकर्मभिः यथार्थाभिभाषणम्  and மனத்தொடு வாய்மைமொழியிற்: This is particularly significant as it anticipates another kural. The Upaniṣad explicitly brings मनस् and वाक् together in its definition of satya.  Valluvar's formulation likewise joins மனம் and வாய்மை. Also மொழி closely resonates with bhashanam.
-    • Agni Purana 372.7 corroborates this message with making भूतहितमत्यन्तं as a defining characteristic of truth
-        ◦ सुखापह्नुतिः संरोधो वधो दशविधा च सा । यद्भूतहितमत्यन्तं वचः सत्यस्य लक्षणम् ॥ ३७२.७ ॥ 
-
-    • Agni Purana 372.8 (also Manusmriti 4.138) offers a secondary corroboration
-        ◦ सत्यं ब्रूयात्प्रियं ब्रूयान्न ब्रूयात्सत्यमप्रियम् । प्रियं च नानृतं ब्रूयादेष धर्मः सनातनः ॥
-        ◦ One should speak truth and what is agreeable; one should not speak an unpleasant truth, nor an agreeable falsehood. This is the eternal dharma.
-        ◦ தீமை here encompasses unpleasant truth as well as pleasant falsehood  
-    • Thus Agni Purana gives us two readings: truth seen as benevolence to all beings, as well as non-harming ispeech n terms of either truths delivered unpleasantly or untruths delivered pleasantly.
 
 
-| [2](#verse-2) | பொய்மையும் வாய்மை யிடத்த புரைதீர்ந்த <br> நன்மை பயக்கு மெனின் |  |
 
-    • Mahabharata, Shanti Parva 12.110.24
-        ◦ श्रेयस्तत्रानृतं वक्तुं सत्यादिति विचारितम् । यः पापैः सह संबन्धान्मुच्यते शपथादिति ॥ १५ ॥ It has been considered preferable in such circumstances to speak an untruth rather than the truth, when doing so releases one from association with wrongdoing.
-        ◦ Establish the correspondence to kural fragments
-        ◦ Then explain the context. The passage opens with Yudhishthira asking a fundamental question:
-            ▪ सत्यं चैवानृतं चोभे लोकानावृत्य तिष्ठतः । तयोः किमाचरेद्राजन्पुरुषो धर्मनिश्चितः ॥ किं स्वित्सत्यं किमनृतं किं स्विद्धर्म्यं सनातनम् । कस्मिन्काले वदेत्सत्यं कस्मिन्कालेऽनृतं वदेत् ॥ Both truth and untruth prevail in the world. What should a person established in dharma practice? What is truth, what is untruth, and when should one speak the truth or an untruth?
-            ▪ Bhishma's answer is particularly significant: भवेत्सत्यं न वक्तव्यं वक्तव्यमनृतं भवेत् ।यत्रानृतं भवेत्सत्यं सत्यं वाप्यनृतं भवेत् ॥ There are circumstances in which what is true should not be spoken, and what is untrue should be spoken; where untruth becomes truth and truth becomes untruth.
 
 
 | [3](#verse-3) | தன்னெஞ் சறிவது பொய்யற்க பொய்த்தபின் <br> றன்னெஞ்சே தன்னைச் சுடும் |  |
