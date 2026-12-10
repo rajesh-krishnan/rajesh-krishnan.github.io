@@ -93,11 +93,6 @@ Some cross-cutting themes for the chapter summary:
 The chapter's movement between truth as speech, truth as inward disposition, and truth as the foundation of dharma may itself be significant. 
 
 
-
-
-
-
-
 | [3](#verse-3) | தன்னெஞ் சறிவது பொய்யற்க பொய்த்தபின் <br> றன்னெஞ்சே தன்னைச் சுடும் |  |
 
     • Mahabharata, Ādi Parva 1.68.26–27
