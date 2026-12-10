@@ -10,7 +10,7 @@ tags: [kuralmatch]
 |--|--|--|
 | [1](#verse-1) | வாய்மை யெனப்படுவ தியாதெனின் யாதொன்றுந் <br> தீமை யிலாத சொலல் | **सत्यं नाम मनोवाक्कायकर्मभिर्भूतहितयथार्थाभिभाषणम्** \| <br>  Shandilya Upanishad 1.1 |
 | [2](#verse-2) | பொய்மையும் வாய்மை யிடத்த புரைதீர்ந்த <br> நன்மை பயக்கு மெனின் | **श्रेयस्तत्रानृतं वक्तुं सत्यादिति विचारितम्** \| <br> **यः पापैः सह संबन्धान्मुच्यते शपथादिति** \|\| <br> Mahabharata, Shanti Parva 12.110.15 (BORI) |
-| [3](#verse-3) | தன்னெஞ் சறிவது பொய்யற்க பொய்த்தபின் <br> றன்னெஞ்சே தன்னைச் சுடும் |  |
+| [3](#verse-3) | தன்னெஞ் சறிவது பொய்யற்க பொய்த்தபின் <br> றன்னெஞ்சே தன்னைச் சுடும் | अत्र ते हृदयं वेद सत्यस्यैवानृतस्य च \| <br> कल्याण बत साक्षी त्वं मात्मानमवमन्यथाः \|\| <br> योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते \| किं तेन न कृतं पापं चोरेणात्मापहारिणा \|\| <br> Mahabharata, Adi Parva 1.68.25–26 (BORI) |
 | [4](#verse-4) | உள்ளத்தாற் பொய்யா தொழுகி னுலகத்தா <br> ருள்ளத்து ளெல்லா முளன் |  |
 | [5](#verse-5) | மனத்தொடு வாய்மை மொழியிற் றவத்தொடு <br> தானஞ் செய்வாரிற் றலை  |  |
 | [6](#verse-6) | பொய்யாமை யன்ன புகழில்லை யெய்யாமை <br> யெல்லா வறமுந் தரும் |  |
@@ -42,24 +42,9 @@ The context makes this correspondence particularly significant. The passage open
 
 ### Verse 3
 
-I propose Mahabharata, Adi Parva 1.68.26–27 as the primary parallel for this kural. The first verse, अत्र ते हृदयं वेद सत्यस्यैवानृतस्य च, declares that one's heart knows what is true and what is false, corresponding to தன்னெஞ் சறிவது. It then exhorts the person to speak auspiciously with the heart as witness (कल्याणं वद साक्ष्येण), reinforcing the injunction பொய்யற்க. The following verse condemns one who misrepresents oneself (अन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते), likening such a person to a thief who robs his own self (चोरेणात्मापहारिणा). This provides a striking parallel to the kural's concluding thought that, once one has lied, one's own heart becomes one's tormentor (தன்னெஞ்சே தன்னைச் சுடும்).
+I propose Mahabharata, Adi Parva 1.68.25–26 (BORI) as the primary parallel for this kural. The first verse, अत्र ते हृदयं वेद सत्यस्यैवानृतस्य च, declares that one's heart knows what is true and what is false, corresponding to தன்னெஞ் சறிவது. It then exhorts the person to speak auspiciously with the heart as witness (कल्याणं वद साक्ष्येण), reinforcing the injunction பொய்யற்க. The following verse condemns one who misrepresents oneself (अन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते), likening such a person to a thief who robs his own self (चोरेणात्मापहारिणा). This provides a striking parallel to the kural's concluding thought that, once one has lied, one's own heart becomes one's tormentor (தன்னெஞ்சே தன்னைச் சுடும்).
 
-The correspondence is particularly close in its treatment of the heart as an inescapable witness to one's own truthfulness. The Mahabharata develops the consequence through the image of self-theft, rather than explicitly describing the heart as burning; the latter is the kural's more immediate and forceful expression of the inner suffering that follows falsehood.
-<!--
-<!-[3](#verse-3) | தன்னெஞ் சறிவது பொய்யற்க பொய்த்தபின் <br> றன்னெஞ்சே தன்னைச் சுடும் |  |
-
-    • Mahabharata, Ādi Parva 1.68.26–27
- अत्र ते हृदयं वेद सत्यस्यैवानृतस्य च । कल्याणं वद साक्ष्येण माऽऽत्मानमवमन्यथाः ॥ २६ ॥ योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते । किं तेन न कृतं पापं चोरेणात्मापहारिणा ॥ २७ ॥
-
-अत्र ते हृदयं वेद सत्यस्यैवानृतस्य च
-कल्याण बत साक्षी त्वं मात्मानमवमन्यथाः
-
- योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते
-01068026c किं तेन न कृतं पापं चोरेणात्मापहारिणा
-
-        ◦ The first verse says that the heart knows what is true and what is false, and exhorts the person to speak truth with the heart as witness. The next condemns one who misreprese
-        nts oneself as a thief who robs his own self.
-  -->
+The correspondence is particularly close in its treatment of the heart as an inescapable witness to one's own truthfulness. The Mahabharata develops the consequence through the image of self-theft, rather than explicitly describing the heart as burning; the latter is the kural's more immediate and forceful expression of the inner suffering that follows falsehood.  
 
 
 ### Verse 4
