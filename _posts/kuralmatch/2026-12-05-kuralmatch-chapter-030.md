@@ -16,7 +16,7 @@ tags: [kuralmatch]
 | [6](#verse-6) | பொய்யாமை யன்ன புகழில்லை யெய்யாமை <br> யெல்லா வறமுந் தரும் |  |
 | [7](#verse-7) | பொய்யாமை பொய்யாமை யாற்றி னறம்பிற <br> செய்யாமை செய்யாமை நன்று |  |
 | [8](#verse-8) | புறந்தூய்மை நீரா னமையு மகந்தூய்மை <br> வாய்மையாற் காணப் படும் | **अद्भिर्गात्राणि शुध्यन्ति मनः सत्येन शुध्यति** \| <br> विद्यतपोभ्यां भूतात्मा बुद्धिर्ज्ञानेन शुध्यति \|\| <br> Manusmriti 5.109 |
-| [9](#verse-9) | எல்லா விளக்கும் விளக்கல்ல சான்றோர்க்குப் <br> பொய்யா விளக்கே விளக்கு |  |
+| [9](#verse-9) | எல்லா விளக்கும் விளக்கல்ல சான்றோர்க்குப் <br> பொய்யா விளக்கே விளக்கு | हिरण्मये परे कोशे विरजं ब्रह्म निष्कलम् \| <br> **तच्छुभ्रं ज्योतिषां ज्योतिस्तद्यदात्मविदो विदुः** \|\| <br> **न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः** \| <br> **तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति** \|\| <br>  Mundaka Upanishad 2.2.9-10 |
 | [10](#verse-10) | யாமெய்யாக் கண்டவற்று ளில்லை யெனைத்தொன்றும் <br> வாய்மையி னல்ல பிற | **नातः परतरं धर्मं वदन्ति** पुरुषस्य तु \| <br> **यादृशं** पुरुषव्याघ्र **स्वसत्यपरिपालनम्** \|\| <br> Markandeya Purana 8.18 |
 
 <!-- Manakkudavar order:  3, 10, 1, 2, 4, 5, 6, 7, 8, 9 -->
@@ -72,6 +72,15 @@ The second line of the verse extends the same scheme of purification: the inner 
 
 ### Verse 9
 
+I propose Mundaka Upanishad 2.2.9–10 as the primary parallel for this kural. The contrast in எல்லா விளக்கும் விளக்கல்ல is expressed through न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः, which successively excludes the sun, moon and stars, lightning, and even fire as the ultimate light. சான்றோர்க்கு corresponds to आत्मविदः, those who know the Self, while பொய்யா விளக்கே விளக்கு finds its counterpart in तच्छुभ्रं ज्योतिषां ज्योतिः, the pure Light of lights, and तमेव भान्तम्, that very shining One. The concluding तस्य भासा सर्वमिदं विभाति reinforces the image of this unfailing light by establishing it as the light through which everything else shines. The correspondence thus moves beyond ordinary illumination to the supreme light that makes all illumination possible.
+
+Parimelazhagar's commentary provides a particularly strong confirmation of this reading. He identifies the ordinary worldly lights (உலகத்தார் விளக்குகள்) as ஞாயிறு, திங்கள், தீ, explaining that these cannot dispel the darkness that lies beyond their reach: இவற்றிற்குப் போகாத இருள் போகலின் 'பொய்யா விளக்கே விளக்கு' என்றார். He further identifies that darkness as அறியாமை and explains பொய்யாமை ஆகிய விளக்கே as the light that dispels the darkness of the mind (மனத்து இருள் கடியும்). Thus, the commentary closely follows the Mundaka distinction between the familiar sources of illumination and the supreme light beyond them. His alternative interpretation, which takes the contrast as one between learning and the illumination arising from non-falsehood, is also worth retaining, though the primary correspondence favors the former reading.
+
+A strong corroboration from a different tradition occurs in Dharmasamuccaya 12.34: दीपानां च परो दीपः सत्यं बुद्धेन देशितम् \| औषधानां परं तच्च सदा दुःखनिषूदनम् \|\| (Truth, taught by the Buddha, is the supreme lamp among lamps; it is also the supreme medicine, constantly removing suffering.) The expression दीपानां च परो दीपः directly resonates with எல்லா விளக்கும் விளக்கல்ல, establishing truth as the supreme lamp among lamps. The Buddha as the teacher of this truth provides a natural correspondence for சான்றோர்க்கு, while सत्यं supplies the dimension of பொய்யா. Unlike the Mundaka passage, which establishes the metaphysical primacy of the supreme light, this passage explicitly identifies truth itself as the supreme lamp.
+
+Dharmasamuccaya 12.11 extends the lamp metaphor further: प्रदीपः सर्वधर्माणां साधूनां रत्नवत् प्रियम् \| स्वर्गस्य च परं वर्त्म सत्यमुक्तं गतज्वरैः \|\| (Truth, declared by those free from affliction, is the lamp of all dharmas, dear to the virtuous like a jewel, and the supreme path to heaven.) Here सत्यं is described as प्रदीपः सर्वधर्माणाम्, the lamp of all dharmas, reinforcing the idea that truth is not merely one light among others but the illuminating principle underlying all dharma.
+
+A further lexical corroboration occurs in Dharmasamuccaya 12.9: न वदेदनृतं धीरः कष्टा ह्यनृतवादिता \| पूतिगन्ध्यसुखी चापि पश्चात्तापेन तप्यते \|\| (The wise person should not speak untruth, for speaking untruth is grievous; even one who enjoys apparent comfort suffers afterward through remorse.) The juxtaposition of अनृतम् and धीरः provides an additional connection between பொய்யாமை and சான்றோர், although this verse does not carry the lamp metaphor.
 
 
 ### Verse 10
@@ -205,24 +214,6 @@ The chapter's movement between truth as speech, truth as inward disposition, and
 
 
 
-
-
-| [9](#verse-9) | எல்லா விளக்கும் விளக்கல்ல சான்றோர்க்குப் <br> பொய்யா விளக்கே விளக்கு |  |
-
-    • This Mundaka correspondence gives us the primary parallel. Parimelazhakar corroborates our reading strongly with உலகத்தார் விளக்காவன: ஞாயிறு,திங்கள், தீ என்பன.. Dharmasamuccaya gives us another strong parallel from a different tradition that connects the superlative lamp/light metaphor with truth.
-
-    • Muṇḍaka Upaniṣad 2.2.9-10
-        ◦ हिरण्मये परे कोशे विरजं ब्रह्म निष्कलम् । तच्छुभ्रं ज्योतिषां ज्योतिस्तद्यदात्मविदो विदुः ॥ न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः । तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति ॥ “There the sun does not shine, nor the moon and stars; these lightnings do not shine there, much less this fire. Everything shines after that shining One; by Its light all this is illumined.”
-        ◦ Correspondence:
-            ▪ எல்லா விளக்கும் விளக்கல்ல न तत्र सूर्यो भाति ... कुतोऽयमग्निः ; சான்றோர்க்கு आत्मविदः ; பொய்யா விளக்கே விளக்கு तच्छुभ्रं ज्योतिषां ज्योतिः + तमेव भान्तम्
-            ▪ The unfailing light that illuminates all, तस्य भासा सर्वमिदं विभाति, furhter reinforces poyya vilakku
-        ◦ பரிமேலழகர் உரை: எல்லா விளக்கும் விளக்கு அல்ல - புறத்து இருள் கடியும் உலகத்தார் விளக்குகள் எல்லாம் விளக்கு ஆகா, சான்றோர்க்கு விளக்கு பொய்யா விளக்கே - துறவான் அமைந்தார்க்கு விளக்காவது மனத்து இருள் கடியும் பொய்யாமை ஆகிய விளக்கே (உலகத்தார் விளக்காவன: ஞாயிறு,திங்கள், தீ என்பன. இவற்றிற்குப் போகாத இருள் போகலின் 'பொய்யா விளக்கே விளக்கு' என்றார். அவ்விருளாவது அறியாமை. 'பொய்யாத விளக்கு' என்பது குறைந்து நின்றது. பொய் கூறாமையாகிய விளக்கு என்றவாறு. இனி இதற்குக் 'கல்வி முதலியவற்றான் வரும் விளக்கம் அல்ல: அமைந்தார்க்கு விளக்கமாவது பொய்யாமையான் வரும் விளக்கமே', என்று உரைப்பாரும் உளர்.)
-    • Dharmasamuccaya 12.34:
-        ◦ दीपानां च परो दीपः सत्यं बुद्धेन देशितम् । औषधानां परं तच्च सदा दुःखनिषूदनम् ॥
-        ◦ “Truth, taught by the Buddha, is the supreme lamp among lamps; it is also the supreme medicine, constantly removing suffering.”
-            ▪ Buddha already gives us chandror, satyam gives us poyaa , दीपानां च परो दीपः resonates with ella vilakkum vilakkalla
-        ◦ Also Dharmasamuccaya 12.11: प्रदीपः सर्वधर्माणां साधूनां रत्नवत् प्रियम् । स्वर्गस्य च परं वर्त्म सत्यमुक्तं गतज्वरैः ॥ १२.११ ॥ Truth, declared by those free from affliction, is the lamp of all dharmas, dear to the virtuous like a jewel, and the supreme path to heaven.
-        ◦ Dharmasamuccaya 12.9:  न वदेदनृतं धीरः कष्टा ह्यनृतवादिता । पूतिगन्ध्यसुखी चापि पश्चात्तापेन तप्यते ॥ “The wise person should not speak untruth; for speaking untruth is grievous.” Here we have अनृतम् and धीरः together.
 
 
 
