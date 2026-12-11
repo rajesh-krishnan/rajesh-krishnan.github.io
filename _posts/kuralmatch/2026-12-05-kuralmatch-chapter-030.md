@@ -15,9 +15,9 @@ tags: [kuralmatch]
 | [5](#verse-5) | மனத்தொடு வாய்மை மொழியிற் றவத்தொடு <br> தானஞ் செய்வாரிற் றலை  |  |
 | [6](#verse-6) | பொய்யாமை யன்ன புகழில்லை யெய்யாமை <br> யெல்லா வறமுந் தரும் |  |
 | [7](#verse-7) | பொய்யாமை பொய்யாமை யாற்றி னறம்பிற <br> செய்யாமை செய்யாமை நன்று |  |
-| [8](#verse-8) | புறந்தூய்மை நீரா னமையு மகந்தூய்மை <br> வாய்மையாற் காணப் படும் |  |
+| [8](#verse-8) | புறந்தூய்மை நீரா னமையு மகந்தூய்மை <br> வாய்மையாற் காணப் படும் | **अद्भिर्गात्राणि शुध्यन्ति मनः सत्येन शुध्यति** \| <br> विद्यतपोभ्यां भूतात्मा बुद्धिर्ज्ञानेन शुध्यति \|\| <br> Manusmriti 5.109 |
 | [9](#verse-9) | எல்லா விளக்கும் விளக்கல்ல சான்றோர்க்குப் <br> பொய்யா விளக்கே விளக்கு |  |
-| [10](#verse-10) | யாமெய்யாக் கண்டவற்று ளில்லை யெனைத்தொன்றும் <br> வாய்மையி னல்ல பிற |  |
+| [10](#verse-10) | யாமெய்யாக் கண்டவற்று ளில்லை யெனைத்தொன்றும் <br> வாய்மையி னல்ல பிற | **नातः परतरं धर्मं वदन्ति** पुरुषस्य तु \| <br> **यादृशं** पुरुषव्याघ्र **स्वसत्यपरिपालनम्** \|\| <br> Markandeya Purana 8.18 |
 
 <!-- Manakkudavar order:  3, 10, 1, 2, 4, 5, 6, 7, 8, 9 -->
 
@@ -65,6 +65,9 @@ The correspondence is particularly close in its treatment of the heart as an ine
 
 ### Verse 8
 
+I propose Manusmriti 5.109 as the primary parallel for this kural. The correspondence is nearly word for word in its underlying structure: புறந்தூய்மை நீரான் அமையும் corresponds to अद्भिर्गात्राणि शुध्यन्ति, while அகந்தூய்மை வாய்மையால் corresponds to मनः सत्येन शुध्यति. Thus, just as the limbs (गात्राणि) are purified (शुध्यन्ति) by water (अद्भिः), the mind (मनः) is purified by truth (सत्येन). The parallel explicitly identifies truth as the means of inner purification, leaving very little semantic distance between the two formulations.
+
+The second line of the verse extends the same scheme of purification: the inner self (भूतात्मा) through learning and austerity (विद्यातपोभ्याम्), and the intellect (बुद्धिः) through knowledge (ज्ञानेन). This fourfold formulation places the kural's distinction between external and internal purity within a broader classification of the means of purification.
 
 
 ### Verse 9
@@ -72,8 +75,8 @@ The correspondence is particularly close in its treatment of the heart as an ine
 
 
 ### Verse 10
-
-
+        
+I propose Markandeya Purana 8.18 as the primary parallel for this kural. The Purana declares that there is no higher dharma for a man than स्वसत्यपरिपालनम्, corresponding to வாய்மையின் (மெய்ம்மையின்), while नातः परतरं धर्मं corresponds to இல்லை எனைத்துஒன்றும் நல்ல பிற: nothing else is superior. The construction वदन्ति पुरुषस्य तु (“they declare that for a man”) differs from Valluvar's more active யாம் மெய்யாக் கண்டவற்றுள் (“among those we have observed to be true”), but both express the same principle. Parimelazhakar glosses the latter as யாம் மெய்ந்நூல்களாகக் கண்ட நூல்களுள், which also brings धर्मं into correspondence with மெய்யா, understood as the authoritative truths of the sacred texts. At a lexical level, யாம் மெய்யாக் கண்டவற்றுள் also resonates with यादृशं, whose root conveys seeing (and the related द्रष्टुः means a Seer of Truth), although its usage here means “of that kind as".
 
 ### Chapter Summary
 
@@ -201,16 +204,7 @@ The chapter's movement between truth as speech, truth as inward disposition, and
         ◦ The மனத்தொடு and in other kurals  finds resonance in the हृदयं in the first verse and वाङ्मनसी शुद्धे in the second; உள்ளத்தாற் பொய்யா தொழுகி and  தன்னெஞ் சறிவது பொய்யற்க
 
 
-| [8](#verse-8) | புறந்தூய்மை நீரா னமையு மகந்தூய்மை <br> வாய்மையாற் காணப் படும் |  |
 
-    • Manusmriti 5.109:
-        ◦ अद्भिर्गात्राणि शुध्यन्ति मनः सत्येन शुध्यति । विद्यतपोभ्यां भूतात्मा बुद्धिर्ज्ञानेन शुध्यति ॥ The limbs are purified by water; the mind by truth; the inner self by knowledge and austerity; the intellect by wisdom.
-        ◦ Correspondence:
-            ▪ புறந்தூய்மை    | गात्राणि शुध्यन्ति
-            ▪ நீரான் அமையும் | अद्भिः
-            ▪ அகந்தூய்மை     | मनः शुध्यति 
-            ▪ வாய்மையால்     | सत्येन 
-        ◦ The correspondence is nearly word for word in its underlying structure: external bodily cleanliness is achieved through water, while internal purity is achieved through truth.
 
 
 | [9](#verse-9) | எல்லா விளக்கும் விளக்கல்ல சான்றோர்க்குப் <br> பொய்யா விளக்கே விளக்கு |  |
@@ -230,12 +224,6 @@ The chapter's movement between truth as speech, truth as inward disposition, and
         ◦ Also Dharmasamuccaya 12.11: प्रदीपः सर्वधर्माणां साधूनां रत्नवत् प्रियम् । स्वर्गस्य च परं वर्त्म सत्यमुक्तं गतज्वरैः ॥ १२.११ ॥ Truth, declared by those free from affliction, is the lamp of all dharmas, dear to the virtuous like a jewel, and the supreme path to heaven.
         ◦ Dharmasamuccaya 12.9:  न वदेदनृतं धीरः कष्टा ह्यनृतवादिता । पूतिगन्ध्यसुखी चापि पश्चात्तापेन तप्यते ॥ “The wise person should not speak untruth; for speaking untruth is grievous.” Here we have अनृतम् and धीरः together.
 
-| [10](#verse-10) | யாமெய்யாக் கண்டவற்று ளில்லை யெனைத்தொன்றும் <br> வாய்மையி னல்ல பிற |  |
-
-    • Markandeya Purana 8.18
-        ◦ नातः परतरं धर्मं वदन्ति पुरुषस्य तु । यादृशं पुरुषव्याघ्र स्वसत्यपरिपालनम् ॥
-        ◦ “They declare that there is no higher dharma for a man than the preservation of his own truth.”
-        ◦ I propose Markandeya Purana 8.18 as the primary parallel for this kural. The Purana declares that there is no higher dharma for a man than स्वसत्यपरिपालनम्, corresponding to வாய்மையின் (மெய்ம்மையின்), while नातः परतरं धर्मं corresponds to இல்லை எனைத்துஒன்றும் நல்ல பிற: nothing else is superior. The construction वदन्ति पुरुषस्य तु (“they declare that for a man”) differs from Valluvar's more active யாம் மெய்யாக் கண்டவற்றுள் (“among those we have observed to be true”), but both express the same principle.  Parimelazhakar glosses the latter as யாம் மெய்ந்நூல்களாகக் கண்ட நூல்களுள், which also brings धर्मं into correspondence with மெய்யா, understood as the authoritative truths of the sacred texts. At a lexical level, யாம் மெய்யாக் கண்டவற்றுள் also resonates with यादृशं, whose root conveys seeing (and the related द्रष्टुः means a Seer of Truth), although its usage here means “of that kind as.”
 
 
 -->
