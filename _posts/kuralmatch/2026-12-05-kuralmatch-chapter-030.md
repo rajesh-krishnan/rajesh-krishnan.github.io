@@ -12,7 +12,8 @@ tags: [kuralmatch]
 | [2](#verse-2) | பொய்மையும் வாய்மை யிடத்த புரைதீர்ந்த <br> நன்மை பயக்கு மெனின் | **श्रेयस्तत्रानृतं वक्तुं सत्यादिति विचारितम्** \| <br> **यः पापैः सह संबन्धान्मुच्यते शपथादिति** \|\| <br> Mahabharata, Shanti Parva 12.110.15 (BORI) |
 | [3](#verse-3) | தன்னெஞ் சறிவது பொய்யற்க பொய்த்தபின் <br> றன்னெஞ்சே தன்னைச் சுடும் | **अत्र ते हृदयं वेद सत्यस्यैवानृतस्य च** \| <br> **कल्याण बत साक्षी** त्वं मात्मानमवमन्यथाः \|\| <br> **योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते** \| <br> **किं तेन न कृतं पापं चोरेणात्मापहारिणा** \|\| <br> Mahabharata, Adi Parva 1.68.25–26 (BORI) |
 | [4](#verse-4) | உள்ளத்தாற் பொய்யா தொழுகி னுலகத்தா <br> ருள்ளத்து ளெல்லா முளன் | **देवापिस्तु** महातेजास्त्वग्दोषी राजसत्तमः \| <br> **धार्मिकः सत्यवादी च** पितुः शुश्रूषणे रतः \|\| <br> **पौरजानपदानां च संमतः साधुसत्कृतः** \| <br> **सर्वेषां बालवृद्धानां देवापिर्हृदयंगम** \|\| <br> Mahabharata, Udyoga Parva 5.149.17–18 (BORI) |
-| [5](#verse-5) | மனத்தொடு வாய்மை மொழியிற் றவத்தொடு <br> தானஞ் செய்வாரிற் றலை  |  |
+| [5](#verse-5) | மனத்தொடு வாய்மை மொழியிற் றவத்தொடு <br> தானஞ் செய்வாரிற் றலை  | 
+**सत्यम् एव परं दानं सत्यम् एव परं तपः** \| <br> **सत्यम् एव परो धर्मो** लोकानाम् इति नः श्रुतम् \|\| <br> सत्यं देवाः समासेन मनुष्यास् त्व् अनृतं स्मृतम् \| <br> इहैव **तस्य देवत्वं यस्य सत्ये स्थिता मतिः** \|\| <br> Narada Smriti 1.195-196 |
 | [6](#verse-6) | பொய்யாமை யன்ன புகழில்லை யெய்யாமை <br> யெல்லா வறமுந் தரும் |  |
 | [7](#verse-7) | பொய்யாமை பொய்யாமை யாற்றி னறம்பிற <br> செய்யாமை செய்யாமை நன்று |  |
 | [8](#verse-8) | புறந்தூய்மை நீரா னமையு மகந்தூய்மை <br> வாய்மையாற் காணப் படும் | **अद्भिर्गात्राणि शुध्यन्ति मनः सत्येन शुध्यति** \| <br> विद्यतपोभ्यां भूतात्मा बुद्धिर्ज्ञानेन शुध्यति \|\| <br> Manusmriti 5.109 |
@@ -68,6 +69,17 @@ The parallels bring out three progressively deeper possibilities in the kural:
 
 ### Verse 5
 
+I propose Narada Smriti 1.195–196 as the primary parallel for this kural. The first verse, सत्यम् एव परं दानं सत्यम् एव परं तपः \| सत्यम् एव परो धर्मो लोकानाम् इति नः श्रुतम् \|\| (1.195), establishes truth itself as superior to dana and tapas, directly corresponding to தவத்தொடு தானஞ் செய்வாரிற் றலை. The following verse, सत्यं देवाः समासेन मनुष्यास् त्व् अनृतं स्मृतम् \| इहैव तस्य देवत्वं यस्य सत्ये स्थिता मतिः \|\| (1.196), declares that divinity belongs even here on earth to one whose mind is established in truth, closely corresponding to மனத்தொடு வாய்மை மொழியின். The expression सत्ये स्थिता मतिः is especially significant: it connects the mind with an unwavering establishment in truth, while the preceding verse establishes truth's superiority over the other two virtues. Together, the verses capture both the ethical and spiritual dimensions of the kural.
+
+Mahabharata, Anushasana Parva 13.145 provides a close corroboration of the first half of this correspondence: सत्यं स्वर्गस्य सोपानं पारावारस्य नौरिव \| नास्ति सत्यात् परं दानं नास्ति सत्यात् परं तपः \|\|. Truth is the stairway to heaven, like a boat across the ocean; there is no gift greater than truth and no austerity greater than truth. The explicit comparison of satya with dana and tapas reinforces the kural's assertion that one who speaks truth with the mind aligned to it stands above those who practice austerity and charity.
+
+Agni Purana 29.110 offers a related hierarchy of spiritual practices: दानाच्छ्रेयांस्तथा यज्ञो यज्ञाच्छ्रेयस्तथा तपः \| संन्यासस्तपसः श्रेयांस्तस्माज्ज्ञानं गुरुः स्मृतम् \|\|. The verse successively places yajna above dana, tapas above yajna, sannyasa above tapas, and jnana above sannyasa. If jnana is understood as knowledge of the ultimate truth, this provides a broader corroboration of the supremacy of truth over ritual giving and austerity, although the correspondence is less direct than the Narada Smriti and Mahabharata passages.
+
+The connection between மனம் and வாய்மை receives particularly strong support from Shandilya Upanishad 1.1, which defines satya as सत्यं नाम मनोवाक्कायकर्मभिर्भूतहितयथार्थाभिभाषणम् \|. The definition explicitly brings together मनस् and वाक् in the practice of truth, while भाषणम् corresponds closely to மொழி. The Upanishad includes bodily action as well, thus extending the scope of truthfulness beyond Valluvar's mind–speech formulation, but the correspondence between மனத்தொடு வாய்மை மொழியிற் and मनोवाक् is unmistakable.
+
+Brihdaranyaka Upanishad 3.9.23 provides another connection between truth and the heart, with மனம் understood in its broader sense of the heart or inner consciousness, நெஞ்சம்: सत्ये ह्येव दीक्षा प्रतिष्ठिता \| कस्मिन्नु सत्यं प्रतिष्ठितमिति \| हृदय इति होवाच \| हृदयेन हि सत्यं जानाति \| हृदये ह्येव सत्यं प्रतिष्ठितं भवतीति \|\|. Truth is established in the heart, for it is through the heart that truth is known, and truth itself is established in the heart. This offers an additional Upanishadic dimension to மனத்தொடு வாய்மை: truth is not merely expressed through speech but must be inwardly known and established in the heart.
+
+Mahabharata, Ashramavasika Parva 15.30.16–17 offers a somewhat different thematic corroboration by bringing together the mind, truth, charity, and austerity: भ्राता तव महाराज देवदेवः सनातनः \| धारणान्मनसा ध्यानाद्यं धर्मं कवयो विदुः \|\| सत्येन संवर्धयति यो दमेन शमेन च \| अहिंसया च दानेन तपसा च सनातनः \|\|. The passage connects the understanding of dharma with mental concentration and meditation, and subsequently enumerates truth, self-restraint, tranquility, nonviolence, charity, and austerity as means by which the eternal principle is sustained. Although it does not establish the same hierarchy as the kural, its juxtaposition of mental discipline, truth, dana, and tapas provides a useful thematic connection.
 
 
 ### Verse 6
@@ -122,30 +134,6 @@ Some cross-cutting themes for the chapter summary:
           
 The chapter's movement between truth as speech, truth as inward disposition, and truth as the foundation of dharma may itself be significant. 
 
-
-
-| [5](#verse-5) | மனத்தொடு வாய்மை மொழியிற் றவத்தொடு <br> தானஞ் செய்வாரிற் றலை  |  |
-
-    • Narada Smriti 1.195-196 is the primary parallel corroborating the entire kural. Mahabharata Anushasana parva and Agni Purana cooroborate the part placing satya over dana and tapa. Upansihads give testimony connecting truth to manas and hridaya. Ashramavasika Parva connects manas, tapa and dana, but gives a different reading with dharana of manas (optional).
-    • Narada Smriti 1.195-196
-        ◦ सत्यम् एव परं दानं सत्यम् एव परं तपः । सत्यम् एव परो धर्मो लोकानाम् इति नः श्रुतम् ॥ “Truth itself is the highest gift; truth itself is the highest austerity; truth itself is the highest dharma of the people.” 
-        ◦ सत्यं देवाः समासेन मनुष्यास् त्व् अनृतं स्मृतम् । इहैव तस्य देवत्वं यस्य सत्ये स्थिता मतिः ॥ “The gods, in brief, are truth; human beings are associated with untruth. Even here on earth, divinity belongs to the one whose mind is established in truth.”
-        ◦ Gives us both halves of the kural placign satya over dana and tapa, and also connecting mind and truth
-          
-    • Mahābhārata, Anuśāsana Parva 13.145  corroborates the same message placing satya over dana and tapa
-        ◦ सत्यं स्वर्गस्य सोपानं पारावारस्य नौरिव । नास्ति सत्यात् परं दानं नास्ति सत्यात् परं तपः ॥ “Truth is the stairway to heaven, like a boat across the ocean. There is no charity higher than truth; there is no austerity higher than truth.”
-            ▪ Clearly places truth over dana and tapas 
-    • Agni Purana 29.110 corrobroates the same message  placing jnana (read as ultimate truth)  over dana and tapa
-            ▪ दानाच्छ्रेयांस्तथा यज्ञो यज्ञाच्छ्रेयस्तथा तपः। संन्यासस्तपसः श्रेयांस्तस्माज्ज्ञानं गुरुः स्मृतम् ।। २९.११० ।। This establishes jnana is the greatest among dana, tapas and the rest. We can see jnana as knowledge of Ultimate Truth.
-    • Upanishadic connections of truth to manas, hridaya (manam can be glossed as nenjam also). 
-        ◦ Shandilya Upanishad 1.1
-            ▪ सत्यं नाम मनोवाक्कायकर्मभिर्भूतहितयथार्थाभिभाषणम् । 
-            ▪ सत्यं मनोवाक्कायकर्मभिः यथार्थाभिभाषणम्  and மனத்தொடு வாய்மைமொழியிற்: This is particularly significant. The Upaniṣad explicitly brings मनस् and वाक् together in its definition of satya. Also மொழி closely resonates with भाषणम्. Valluvar's formulation likewise joins மனம் and வாய்மை. The Upaniṣad includes काय as well, so its scope is broader, but the mind–speech correspondence is unmistakable.
-        ◦ Brihadaranyaka मन्त्र २३[III.ix.23]
-            ▪ किन्देवतोऽस्यामुदीच्यां दिश्यसीति । सोमदेवत इति । स सोमः कस्मिन्प्रतिष्ठित इति । दीक्षायामिति । कस्मिन्नु दीक्षा प्रतिष्ठितेति सत्य इति तस्मादपि दीक्षितमाहुः सत्यं वदेति सत्ये ह्येव दीक्षा प्रतिष्ठितेति कस्मिन्नु सत्यं प्रतिष्ठितमिति हृदय इति होवाच हृदयेन हि सत्यं जानाति हृदये ह्येव सत्यं प्रतिष्ठितं भवतीत्येवमेवैतद् याज्ञवल्क्य ॥ २३॥
-    • Mahābhārata, Āśramavāsika Parva 15.30.16–17
-        ◦ भ्राता तव महाराज देवदेवः सनातनः । धारणान्मनसा ध्यानाद्यं धर्मं कवयो विदुः ॥१६॥सत्येन संवर्धयति यो दमेन शमेन च । अहिंसया च दानेन तपसा च सनातनः ॥१७॥
-        ◦ Places satya, dana, tapa together, but also connects to manas.
 
 
 
