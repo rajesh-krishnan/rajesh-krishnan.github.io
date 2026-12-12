@@ -11,7 +11,7 @@ tags: [kuralmatch]
 | [1](#verse-1) | வாய்மை யெனப்படுவ தியாதெனின் யாதொன்றுந் <br> தீமை யிலாத சொலல் | **सत्यं नाम मनोवाक्कायकर्मभिर्भूतहितयथार्थाभिभाषणम्** \| <br>  Shandilya Upanishad 1.1 |
 | [2](#verse-2) | பொய்மையும் வாய்மை யிடத்த புரைதீர்ந்த <br> நன்மை பயக்கு மெனின் | **श्रेयस्तत्रानृतं वक्तुं सत्यादिति विचारितम्** \| <br> **यः पापैः सह संबन्धान्मुच्यते शपथादिति** \|\| <br> Mahabharata, Shanti Parva 12.110.15 (BORI) |
 | [3](#verse-3) | தன்னெஞ் சறிவது பொய்யற்க பொய்த்தபின் <br> றன்னெஞ்சே தன்னைச் சுடும் | **अत्र ते हृदयं वेद सत्यस्यैवानृतस्य च** \| <br> **कल्याण बत साक्षी** त्वं मात्मानमवमन्यथाः \|\| <br> **योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते** \| <br> **किं तेन न कृतं पापं चोरेणात्मापहारिणा** \|\| <br> Mahabharata, Adi Parva 1.68.25–26 (BORI) |
-| [4](#verse-4) | உள்ளத்தாற் பொய்யா தொழுகி னுலகத்தா <br> ருள்ளத்து ளெல்லா முளன் |  |
+| [4](#verse-4) | உள்ளத்தாற் பொய்யா தொழுகி னுலகத்தா <br> ருள்ளத்து ளெல்லா முளன் | **देवापिस्तु** महातेजास्त्वग्दोषी राजसत्तमः \| <br> **धार्मिकः सत्यवादी च** पितुः शुश्रूषणे रतः \|\| <br> **पौरजानपदानां च संमतः साधुसत्कृतः** \| <br> **सर्वेषां बालवृद्धानां देवापिर्हृदयंगम** \|\| <br> Mahabharata, Udyoga Parva 5.149.17–18 (BORI) |
 | [5](#verse-5) | மனத்தொடு வாய்மை மொழியிற் றவத்தொடு <br> தானஞ் செய்வாரிற் றலை  |  |
 | [6](#verse-6) | பொய்யாமை யன்ன புகழில்லை யெய்யாமை <br> யெல்லா வறமுந் தரும் |  |
 | [7](#verse-7) | பொய்யாமை பொய்யாமை யாற்றி னறம்பிற <br> செய்யாமை செய்யாமை நன்று |  |
@@ -49,6 +49,21 @@ The correspondence is particularly close in its treatment of the heart as an ine
 
 ### Verse 4
 
+I propose Mahabharata, Udyoga Parva 5.149.17–18 (BORI) as the primary parallel for this kural. The expression உள்ளத்தாற் பொய்யாது ஒழுகி, describing one who conducts himself without falsehood in his heart, finds its ethical counterpart in देवापि ... र्धार्मिकः सत्यवादी च, describing Devapi as righteous and truthful. The consequence, உலகத்தார் உள்ளத்து உள்ளான், that such a person dwells in the hearts of all the people, is closely reflected in पौरजानपदानां च संमतः साधुसत्कृतः सर्वेषां बालवृद्धानां देवापिर्हृदयङ्गमः, describing him as approved by the people of the towns and countryside, honored by the virtuous, and dear to the hearts of everyone, young and old. The correspondence is not entirely literal: the Mahabharata describes the affection and esteem earned by a truthful person, whereas the kural's expression can also be read as asserting his abiding presence in the hearts of all.
+
+The following verse, Mahabharata, Udyoga Parva 5.149.19 (BORI), further reinforces Devapi's character: प्राज्ञश्च सत्यसंधश्च सर्वभूतहिते रतः \| वर्तमानः पितुः शास्त्रे ब्राह्मणानां तथैव च \|\|. His steadfastness in truth, सत्यसन्धः, and devotion to the welfare of all beings, सर्वभूतहिते रतः, also recall the ethical conception of truth as beneficence in the first kural of this chapter.
+
+A deeper Vedantic reading emerges from Brihadaranyaka Upanishad 3.9.23, which explicitly establishes the heart as the foundation of truth:  किन्देवतोऽस्यामुदीच्यां दिश्यसीति । सोमदेवत इति । स सोमः कस्मिन्प्रतिष्ठित इति । दीक्षायामिति । कस्मिन्नु दीक्षा प्रतिष्ठितेति सत्य इति तस्मादपि दीक्षितमाहुः सत्यं वदेति सत्ये ह्येव दीक्षा प्रतिष्ठितेति **कस्मिन्नु सत्यं प्रतिष्ठितमिति हृदय इति होवाच हृदयेन हि सत्यं जानाति हृदये ह्येव सत्यं प्रतिष्ठितं** भवतीत्येवमेवैतद् याज्ञवल्क्य \|\|. The Upanishad asserts that truth is established in the heart, for it is through the heart that truth is known. This can be read alongside Brihadaranyaka Upanishad 4.1.7: यदेव ते कश्चिदब्रवीत् तच्छृणवामेत्यब्रवीन्मे विदग्धः शाकल्यो हृदयं वै ब्रह्मेति यथा मातृमान्पितृमानाचार्यवान्ब्रूयात् तथा तच्छाकल्योऽब्रवीद् धृदयं वै ब्रह्मेत्यहृदयस्य हि किꣳ स्यादित्यब्रवीत्तु ते तस्याऽऽयतनं प्रतिष्ठां \| न मेऽब्रवीदित्येकपाद्वा एतत् सम्राड् इति \| स वै नो ब्रूहि याज्ञवल्क्य \| हृदयमेवाऽऽयतनमाकाशः प्रतिष्ठा स्थितिरित्येनदुपासीत \| का स्थितिता याज्ञवल्क्य \| हृदयमेव सम्राड् इति होवाच **हृदयं वै सम्राट् सर्वेषां भूतानामायतनꣳ हृदयं वै सम्राट्, सर्वेषां भूतानां प्रतिष्ठा हृदये ह्येव सम्राट् सर्वाणि भूतानि प्रतिष्ठितानि भवन्ति हृदयं वै सम्राट् परमं ब्रह्म** नैनꣳ हृदयं जहाति सर्वाण्येनं भूतान्यभिक्षरन्ति \| देवो भूत्वा देवानप्येति य एवं विद्वानेतदुपास्ते \| हस्त्यृषभꣳ सहस्रं ददामीति होवाच जनको वैदेहः \| स होवाच याज्ञवल्क्यः पिता मेऽमन्यत नाननुशिष्य हरेतेति \|\|. The heart is the abode and foundation of all beings; all beings are established in the heart, which is indeed the Supreme Brahman. Read together, these passages allow உள்ளத்தாற் பொய்யாது to signify more than ethical integrity: truth is known through the heart and is itself established in the heart, while the heart is the foundation in which all beings abide. Thus, உலகத்தார் உள்ளத்து ளெல்லாம் உளன் admits a deeper interpretation in which the truthful person, established in truth, is understood through the ultimate reality that abides in all hearts.
+
+Chandogya Upanishad 8.3.3 provides a particularly elegant corroboration of this Vedantic interpretation: स वा एष आत्मा हृदि तस्यैतदेव निरुक्तꣳ हृद्ययमिति तस्माद्धृदयमहरहर्वा एवंवित्स्वर्गं लोकमेति \|\|. The Self abides in the heart, and the passage explains the word हृदयम् through the expression हृदि अयम्, meaning He who is in the heart. The following verse 8.3.4: अथ य एष सम्प्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसम्पद्य स्वेन रूपेणाभिनिष्पद्यत एष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्मेति तस्य ह वा एतस्य ब्रह्मणो नाम सत्यमिति \|\|. The Self, realized in its true nature upon attaining the supreme light, is immortal, fearless, and Brahman; its name is सत्यं. The identification of the indwelling Self with सत्यं gives the kural's conjunction of heart and truth a particularly compelling Upanishadic resonance. The expression உலகத்தார் உள்ளத்து ளெல்லாம் உளன் can consequently be read in the light of the indwelling Self, whose presence is not confined to any one heart.
+
+A devotional interpretation is also possible through Lakshminarayana Samhita 2.197.25, 30. The former describes the qualifications of one fit to attain the Lord's abode: सत्यवाक् शीलसम्पन्नः सत्रपो ब्रह्मसंस्मरः \| सन्तुष्टः सत्यव्रतवान् मल्लोके गन्तुमर्हति \|\| (2.197.25). The emphasis on सत्यवाक् and सत्यव्रतवान् establishes truthfulness as a defining quality of the devotee. More directly relevant to the kural's heart imagery is the Lord's declaration: व्यवहारेण शुद्धेन हृदये संवसाम्यहम् \| उभाभ्यां सन्निधौ तस्य चागत्य गोचरो यथा \|\| (2.197.30). The Lord declares that He dwells in the heart of one whose conduct is pure, making Himself perceptible through His presence. This provides a devotional reading of உள்ளத்தாற் பொய்யாது ஒழுகின் ... உலகத்தார் உள்ளத்து உள்ளான்: the Lord abides in the hearts of those who are truthful and pure in their conduct.
+
+The parallels bring out three progressively deeper possibilities in the kural:
+  
+  1. **Ethical:** Truthfulness wins the love and esteem of all, as illustrated by Devapi.
+  2. **Vedantic:** Truth is established in the heart; the heart is the foundation of all beings, and the indwelling Self is सत्यं.
+  3. **Devotional:** The Lord Himself dwells in the hearts of those whose conduct is truthful and pure.
 
 
 ### Verse 5
@@ -108,35 +123,6 @@ Some cross-cutting themes for the chapter summary:
 The chapter's movement between truth as speech, truth as inward disposition, and truth as the foundation of dharma may itself be significant. 
 
 
-
-
-
-| [4](#verse-4) | உள்ளத்தாற் பொய்யா தொழுகி னுலகத்தா <br> ருள்ளத்து ளெல்லா முளன் |  |
-
-    • Basically three interpretations: a direct literal/ethical one, a deeper Vedanta/Jnana sense of truth as ultimate reality, and a devotional one in which the Lord resides in the hearts of the truthful ones of the world
-        ◦ Udyoga Parva 5.149.18–19  as the primary parallel. 
-        ◦ Brihadaranyaka 3.5.23 हृदयेन हि सत्यं जानाति । हृदये ह्य् एव सत्यं प्रतिष्ठितं भवतीति । + 4.1.7 हृदये ह्येव सम्राट् सर्वाणि भूतानि प्रतिष्ठितानि भवन्ति । हृदयं वै सम्राट् परमं ब्रह्म ॥ to provide the kural a Vedantic interpretation  . Chandogya 8.3.4-4 स वा एष आत्मा हृदि । तस्यैतद् एव निरुक्तं हृद्य् अयम् इति + तस्य ह वा एतस्य ब्रह्मणो नाम सत्यम् इति ॥ nicely corroborates the same Vedantic message. 
-        ◦ Devotional interpretation that the lord resides in the heart of those who are of a truthful nature with the Lakshminarayana Samhita 2.197.25, 30.
-          
-    • Mahabharata, Udyoga Parva 5.149.18–19
-        ◦ देवापिस्तु महातेजास्त्वग्दोषी राजसत्तमः । धार्मिकः सत्यवादी च पितुः शुश्रूषणे रतः ॥ १८ ॥
-        ◦ पौरजानपदानां च संमतः साधुसत्कृतः । सर्वेषां बालवृद्धानां देवापिर्हृदयङ्गमः ॥ १९ ॥
-        ◦ The passage describes Devapi, the eldest son of King Pratipa: Devapi, possessed of great splendor, was righteous and a speaker of truth, devoted to serving his father. He was approved by the citizens of the towns and countryside and honored by the virtuous; he was dear to the hearts of all, young and old. 
-        ◦ Verse 5.149.20: वदान्यः सत्यसन्धश्च सर्वभूतहिते रतः । वर्तमानः पितुः शास्त्रे ब्राह्मणानां तथैव च ॥ २० ॥ He was generous, steadfast in truth, devoted to the welfare of all beings, and conducted himself in accordance with his father's instructions and those of the Brahmanas.
-            ▪ Further corroborates the truthfulness, but connects to first kural with सर्वभूतहिते
-    • Brihadaranyaka Upanishad 3.5.23
-        ◦ किंदेवतो ऽस्याम् उदीच्यां दिश्य् असीति । सोमदेवत इति । स सोमः कस्मिन् प्रतिष्ठित इति । दीक्षायाम् इति । कस्मिन् नु दिक्षा प्रतिष्ठितेति । सत्य इति । तस्माद् अपि दीक्षितम् आहुः सत्यं वदेति । सत्ये ह्य् एव दीक्षा प्रतिष्ठितेति । कस्मिन् नु सत्यं प्रतिष्ठितम् इति । हृदय इति होवाच ।  हृदयेन हि सत्यं जानाति । हृदये ह्य् एव सत्यं प्रतिष्ठितं भवतीति । एवम् एवैतद् याज्ञवल्क्य ॥
-        ◦ Combine with Bṛhadāraṇyaka Upaniṣad 4.1.7 हृदयं वै सम्राट् सर्वेषां भूतानामायतनम् । हृदयं वै सम्राट् सर्वेषां भूतानां प्रतिष्ठा । हृदये ह्येव सम्राट् सर्वाणि भूतानि प्रतिष्ठितानि भवन्ति । हृदयं वै सम्राट् परमं ब्रह्म ॥ The heart, O King, is the abode of all beings; the heart is their foundation. All beings are established in the heart. The heart is indeed the Supreme Brahman
-
-    • Chāndogya 8.3.3-4
-        ◦ स वा एष आत्मा हृदि । तस्यैतद् एव निरुक्तं हृद्य् अयम् इति तस्माद् धृद् अयम् । अहर् अहर् वा एवंवित् स्वर्गं लोकम् एति ॥
-        ◦ That Self abides in the heart. And this is the etymological explanation. The heart is called hridayam, instead of hridy-ayam, i. e. He who is in the heart. He who knows this, that He is in the heart, goes day by day (when in sushupti, deep sleep) into heaven (svarga), i.e. into the Brahman of the heart.
-        ◦ अथ य एष संप्रसादोऽस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसंपद्य स्वेन रूपेनाभिनिष्पद्यत एष आत्मेति होवाच । एतद् अमृतम् अभयम् एतद् ब्रह्मेति । तस्य ह वा एतस्य ब्रह्मणो नाम सत्यम् इति ॥ Now that serene being which, after having risen from out this earthly body, and having reached the highest light (self-knowledge), appears in its true form, that is the Self, thus he spoke (when asked by his pupils). This is the immortal, the fearless, this is Brahman. And of that Brahman the name is the True, Satyam,
-
-    • Lakshminarayana Samhita 2.197.25, 30 
-        ◦ सत्यवाक् शीलसम्पन्नः सत्रपो ब्रह्मसंस्मरः । सन्तुष्टः सत्यव्रतवान् मल्लोके गन्तुमर्हति ॥ २५ ॥
-        ◦ व्यवहारेण शुद्धेन हृदये संवसाम्यहम् । उभाभ्यां सन्निधौ तस्य चागत्य गोचरो यथा ॥ ३० ॥
- 
 
 | [5](#verse-5) | மனத்தொடு வாய்மை மொழியிற் றவத்தொடு <br> தானஞ் செய்வாரிற் றலை  |  |
 
