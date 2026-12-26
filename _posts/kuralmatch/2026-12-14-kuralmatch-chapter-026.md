@@ -67,3 +67,183 @@ tags: [kuralmatch]
 
 ### Chapter Summary
 
+<!--
+
+|  | [26](#chapter-summary) : அறத்துப்பால் : துறவறவியல் : புலான் மறுத்தல் |  |
+|--|--|--|
+| [1](#verse-1) | தன்னூன் பெருக்கற்குத் தான்பிறி தூனுண்பா <br> னெங்ஙன மாளு மருள் |  |
+| [2](#verse-2) | பொருளாட்சி போற்றாதார்க் கில்லை யருளாட்சி <br> யாங்கில்லை யூன்றின் பவர்க்கு |  | 
+| [3](#verse-3) | படைகொண்டார் நெஞ்சம்போல் நன்றூக்கா தொன்ற <br> னுடற்சுவை யுண்டார் மனம் |  |
+| [4](#verse-4) | அருளல்ல தியாதெனிற் கொல்லாமை கோறல் <br> பொருளல்ல தவ்வூன் றினல் |  |
+| [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு |  |
+| [6](#verse-6) | தினற்பொருட்டாற் கொல்லா துலகெனின் யாரும் <br> விலைப்பொருட்டா லூன்றருவா ரில் |  |
+| [7](#verse-7) | உண்ணாமை வேண்டும் புலாஅல் பிறிதொன்றன் <br> புண்ண துணர்வார்ப் பெறின் |  |
+| [8](#verse-8) | செயிரின் றலைப்பிரிந்த காட்சியா ரு்ண்ணா <br> ருயிரின் றலைப்பிரிந்த வூன் |  |
+| [9](#verse-9) | அவிசொரிந் தாயிரம் வேட்டலி னொன்ற <br> னுயிர்செகுத் துண்ணாமை நன்று |  |
+| [10](#verse-10) | கொல்லான் புலாலை மறுத்தானைக் கைகூப்பி <br> யெல்லா வுயிருந் தொழும் |  |
+
+Manakkudavar order:  7, 2, 1, 3, 6, 4, 8, 9, 10, 5
+
+The strongest corroboration for this chapter, புலான் மறுத்தல், is found in the Mahabharata, Anushasana Parva 13.116 (BORI Critical Edition), in the dialogue between Bhishma and Yudhishthira. Bhishma introduces the discussion by recalling the teachings of the sage Markandeya on the evils of meat-eating (13.116.36): इदं तु खलु कौन्तेय श्रुतमासीत्पुरा मया । मार्कण्डेयस्य वदतो ये दोषा मांसभक्षणे ॥ The same teaching is substantially represented in the Vishmu Dharmottara Purana 3.268, in the Māakandeya–Vajra dialogue, within the Hamsa Gita. The chapter's colophon identifies its subject as the description of the evils of violence: इति श्रीविष्णुधर्मोत्तरे तृतीयखण्डे मार्कण्डेयवज्रसंवादे हंसगीतासु हिंसादोषवर्णनो नामाष्टषष्ट्यधिकद्विशततमोऽध्यायः ॥. The injunction मांसं परिवर्जयेत् (one should abstain from meat) recurs throughout this Puranic chapter, closely resonating with the very title of Valluvar's chapter, புலான் மறுத்தல்.
+
+[Tweak the following summary. Create a table in Manakkudavar order  7, 2, 1, 3, 6, 4, 8, 9, 10, 5 with columns for kural start fragment, primary parallel from MBh/VDP, additional corroborations, remarks. Then summarize the kural chapter through the lens of the parallels by connecting to kural fragments, briefly highlighting how the parallels corroborate the kural’s message, and how the additional selections presented add nuance. ]
+
+In this chapter, Valluvar argues that eating the flesh of another living creature is fundamentally incompatible with compassion. How can one nourish one's own body with the flesh of another and still claim to possess grace (அருள்)? Those who relish flesh lose the tenderness of heart that is the foundation of goodness, whereas compassion finds its proper expression in refraining from killing. Eating flesh obtained through the killing of living creatures is therefore contrary to righteousness (அறம்).
+
+Abstention from flesh is presented as the proper way to sustain one's own life without participating in the destruction of another. The connection between killing and eating is made explicit: if people did not kill animals for food, there would be no market for their flesh. Recognizing that flesh is the body of another living being, whose life has departed through killing, should itself be sufficient reason to abstain.
+
+The chapter culminates in the declaration that refraining from killing and eating even a single creature is superior to performing a thousand sacrifices involving offerings of ghee. Finally, the person who neither kills nor eats flesh earns the reverence of all living beings. Thus, the chapter progresses from the incompatibility of flesh-eating with compassion, through the connection between consumption and killing, to the ultimate superiority of non-killing and meat abstention over ritual sacrifice.
+
+####  Connections between Sage Markandeya and Valluvar’s work
+
+It is particularly remarkable that an entire chapter of the Thirukkural finds substantial corroboration in a Puranic chapter attributed to the sage Markandeya. This is not an isolated observation in our research: a significant portion of Thirukkural Chapter 2 also found corroboration in a chapter of the Kalika Purana attributed to the same sage. The recurrence of Markandeya's teachings in these contexts is a noteworthy feature of the Sanskrit parallels we have identified. The connections to Markandeya go further.  In the chapter on தவம்,  Valluvar says in kural 269: கூற்றம் குதித்தலும் கைகூடும் நோற்றலின் ஆற்றல் தலைப்பட் டவர்க்கு. Those who have attained the power born of ascetic discipline can even overcome Death. Mankkudavar’s commentary makes the Markandeya connection explicit:  இது மார்க்கண்டேயன் தப்பினாற்போல வென்றது. That is, this is like Markandeya, who escaped Death. 
+| [1](#verse-1) | தன்னூன் பெருக்கற்குத் தான்பிறி தூனுண்பா <br> னெங்ஙன மாளு மருள் |  |
+    • Mahabharata, Anushasana Parva 13.116.14 (BORI)
+        ◦ स्वमांसं परमांसेन यो वर्धयितुमिच्छति । नारदः प्राह धर्मात्मा नियतं सोऽवसीदति ॥
+        ◦ One who wishes to increase his own flesh by means of another's flesh inevitably comes to grief, says the righteous Nārada.
+        ◦ Correspondence
+            ▪ தன்னூன் பெருக்கற்கு — स्वमांसं वर्धयितुम्
+            ▪ பிறிதூன் உண்பான் — परमांसेन
+            ▪ னெங்ஙன மாளு மருள் is conveyed by नारदः प्राह धर्मात्मा नियतं सोऽवसीदति, especially dharma for arul
+    • The same is corroborated in Vishnu Dharmottara Purana 3.268.23-24: निर्घृणः स तु मन्तव्यः सर्वधर्मविवर्जितः ।। स्वमांसं परमांसेन यो वर्धयितुमिच्छति ।। १३ ।। उद्विग्नवासे वसति यत्रयत्राभिजायते ।। ...
+    • The phrase repeated in Mahabharata 13.116.34 स्वमांसं परमांसेन यो वर्धयितुमिच्छति । उद्विग्नवासे वसति यत्रयत्राभिजायते ।। 
+    • The phrase is also seen in Manusmriti 5.52
+            ▪ स्वमांसं परमांसेन यो वर्धयितुमिच्छति । अनभ्यर्च्य पितॄन् देवांस्ततोऽन्यो नास्त्यपुण्यकृत् ॥
+
+
+| [2](#verse-2) | பொருளாட்சி போற்றாதார்க் கில்லை யருளாட்சி <br> யாங்கில்லை யூன்றின் பவர்க்கு |  | 
+
+    • Vishnu Dharmottara Purana 3.268.4-5 attests the message of 
+        ◦ राज्यं भोगाँश्च विपुलान्ब्राह्मण्यमपि चेप्सितम् ।। अष्टौ चैव गुणान्वापि दीर्घं जीवितमेव च ।। अहिंसकाः प्रपद्यंते यदन्यदपि दुर्लभम्।। अहिंसकस्तथा जन्तुर्मांसवर्जयिता भवेत।।५।।
+        ◦ Correspondence
+            ▪ राज्यं भोगाँश्च corresponds to பொருளாட்சி and  विपुलान्ब्राह्मण्यम् ... अष्टौ चैव गुणान्वापि दीर्घं जीवितमेव च corresponds to அருளாட்சி. राज्यं is also suggestive of ஆட்சி
+            ▪ The Purana says that those who follow Ahimsa obtain both अहिंसकाः प्रपद्यंते, where it specifically mentions abstention from meat in this context: अहिंसकस्तथा जन्तुर्मांसवर्जयिता भवेत.  While the Purana affirmatively associates the material and spiritual benefits with abstention from meat, Valluvar expresses in the negative as loss of spiritual benefits from meat consumption: அருளாட்சி யாங்கில்லை யூன்றின் பவர்க்கு. Also Valluvar’s rhyminc construcion பொருளாட்சி போற்றாதார்க் கில்லை, states that those who do not protect their wealth lose it, while this element of proetection is not expressed in the Purana.  The two match on the core message strongly, despite differences in poetic expression.
+    • Mahabharata Anushasana Parva  13.116.35 provides a similar corroboration
+        ◦ धन्यं यशस्यमायुष्यं स्वर्ग्यं स्वस्त्ययनं महत् । मांसस्याभक्षणं प्राहुर्नियताः परमर्षयः ॥ The great sages declare abstention from meat to be auspicious, conducive to fame and longevity, and a great source of well-being.
+        ◦ Correspondence
+            ▪ The Mabharata states positively that non-consumption of meat (मांसस्याभक्षणं) leads to auspiciousness, fame, heaven, and health (धन्यं यशस्यमायुष्यं स्वर्ग्यं स्वस्त्ययनं महत् that are all suggestiveve of அருளாட்சி);  Valluvar states it negatively that such blessings are not there for those who eat meat: அருளாட்சி யாங்கில்லை யூன்றின் பவர்க்கு. Valluvar’s rhyme பொருளாட்சி போற்றாதார்க் கில்லை, that those who do not protect their wealth lose it, is not expressed in the Mahbharata verse. The word यशस्यम् has lexical resonance with போற்றல், though the Mahabharata and Kural use them in different contexts.
+        ◦ Mahabharata Anushasana Parva  13.116.24 further reinforces this message: तस्माद्विद्धि महाराज मांसस्य परिवर्जनम् । धर्मस्यायतनं श्रेष्ठं स्वर्गस्य च सुखस्य च ॥ "Know that abstention from meat is an excellent foundation of dharma, heaven and happiness."
+
+| [3](#verse-3) | படைகொண்டார் நெஞ்சம்போல் நன்றூக்கா தொன்ற <br> னுடற்சுவை யுண்டார் மனம் | |
+    • The Kural likens the mental state of one who has relished the taste of flesh to that of a person associated with weapons and violence—whether one who wields a weapon or one who faces an armed attack. The comparison encompasses the fear and anxiety associated with violence, both as experienced by the person and as inspired in others.
+    • The primary parallel for this kural is found in the words of Markandeya in Vishnu Dharmottara Purana in 3.268; broader textual corroboration for this kural and the overall chapter is found in the Vishnu Dharmottara Purana, Third Khanda, Chapter 268, the Hiṃsādoṣavarṇana of the Haṃsa Gītā, in the Mārkaṇḍeya–Vajra dialogue. Verses 8–10 connect the attraction of meat's taste with the difficulty of renunciation and the fear of living beings; verses 13–14 associate meat-eating with an anxious condition; and verse 20 states that one who abstains from meat has no fear from weapons and other dangers. The Mahābhārata, Anuśāsana Parva 13.116, provides an important attestation. At 13.116.36, Bhīṣma explicitly identifies Mārkaṇḍeya as the source of the teaching on the faults of meat-eating, and the chapter reproduces the teaching on anxiety at 13.116.34.
+    • Vishnu Dharmottara Purana 3.268.9 along with 3.268.20 connects the relishing of meat to fear
+        ◦ 3.268.9 दुष्करं हि रसज्ञेन मांसस्य परिवर्जनम ।। चतुर्व्रतमिदं श्रेष्ठं प्राणिनां मृत्युभीरुणाम् ।। For one who is sensitive to taste, abstaining from meat is indeed difficult; yet this vow is excellent to undertake, for it grants all living beings security from fear of death. 
+        ◦ 3.268.20 शस्त्राग्निनृपचौरेभ्यः सलिलाच्च तथा विषात् । भयं न विद्यते तस्य तथान्यदपि किञ्चन ॥ This says that the person who abstains from meat has no fear from weapons, fire, kings, thieves, water, poison, and other dangers.
+        ◦ These form the priamry parallel. The context further reinforces the idea of the kural
+            ▪ 3.268.8: सर्ववेदा न तत्कुर्युः सर्वदानानि चैव हि । यो मांसरसमास्वाद्य सर्वमांसानि वर्जयेत् ॥ -- explains that for one who has experienced its taste, meat is hard to relinquish 
+            ▪ 3.268.23-24  … स्वमांसं परमांसेन यो वर्धयितुमिच्छति ।। उद्विग्नवासे वसति यत्रयत्राभिजायते । … connects flesh eating to anxiety
+    • Mahbharata Anushasana Parva 13.116 (BORI) conversation between Bhishma and Yudhishthira attests the words of Markandeya
+        ◦ 13.116.19-20  सर्वे वेदा न तत्कुर्युः सर्वयज्ञाश्च भारत । यो भक्षयित्वा मांसानि पश्चादपि निवर्तते ।। दुष्करं हि रसज्ञेन मांसस्य परिवर्जनम् । चर्तुं व्रतमिदं श्रेष्ठं सर्वप्राण्यभयप्रदम् ।। 
+is similar to VDP 3.268.8-9 on difficulty of relinquish meat having tasted it, and the greatness of doing so, and the removal of fear  in all beings 
+        ◦ Mahabharata Anushasana Parva  13.116.34  (BORI) स्वमांसं परमांसेन यो वर्धयितुमिच्छति । उद्विग्नवासे वसति यत्रतत्राभिजायते  ।। One who wishes to nourish his own flesh with another's flesh lives in an anxious and disturbed condition, wherever he may be born.  Identical to VDP 2.268.23-24
+    • Hemacandra, Yogashastra 3.2.47:
+        ◦ मांसास्वादनलुब्धस्य देहिनां देहिनां प्रति । हन्तुं प्रवर्तते बुद्धिः शाकिन्या इव दुर्धियः ॥
+            ▪ The mind of one addicted to the enjoyment of meat turns toward killing each and every living being, like that of an evil-minded spirit.
+| [4](#verse-4) | அருளல்ல தியாதெனிற் கொல்லாமை கோறல் <br> பொருளல்ல தவ்வூன் றினல் |  |
+
+    • Mahabharata Anushasana Parva 13.116.39 (BORI)
+        ◦ अखादन्ननुमोदंश्च भावदोषेण मानवः । योऽनुमन्येत हन्तव्यं सोऽपि दोषेण लिप्यते ।।
+        ◦ Correspondence
+            ▪ கொல்லாமை கோறல் -- योऽनुमन्येत हन्तव्यम्; Violating non-killing through consent to the killing. The person need not physically kill; approving the killing itself constitutes participation in the wrongdoing.
+            ▪ அருளல்ல -- दोषेण लिप्यते; Such consent is contrary to compassion and taints the person with moral fault.
+            ▪ பொருளல்லது அவ்வூன் தினல் -- अखादन् … दोषेण लिप्यते ;  I interpret this expression as “the matter is not whether you eat (it is the killing, which is the loss of grace/mercy)”. The Sanskrit explicitly distinguishes eating from approving the killing: even one who does not eat can incur fault. The passage emphasizes that abstaining from eating does not make the consent to killing morally innocent.
+        ◦ We depart from the traditional commentary, for example. Manakkudavar:மணக்குடவர் உரை: அருளல்லது யாதெனின், கொல்லாமையைச் சிதைத்தல்; பொருளல்லது யாதெனின் அவ்வூனைத் தின்றல். இஃது அதனை யுண்டதால் அருள் கெடுதலேயன்றிப் பெறுவதொரு பயனுமில்லை என்றது.  The traditional commentary says, there is no benefit from eating the meat other than the loss of grace (incurrence of sin).
+| [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு |  |
+
+    • Mahabharata Anushasasana Parva 13.117.32-33 (BORI)
+        ◦ सर्वमांसानि यो राजन्यावज्जीवं न भक्षयेत् । स्वर्गे स विपुलं स्थानं प्राप्नुयान्नात्र संशयः ॥ 32 -- O King, one who does not eat any kind of meat throughout life would attain a vast station in heaven—of this there is no doubt. 
+            ▪ सर्वमांसानि यो .. न भक्षयेत् ..  स्वर्गे स विपुलं स्थानं प्राप्नुयान्नात्र corresponds directly to  உண்ணாமை யுள்ள துயிர்நிலை
+            ▪ Mahabharata Anushasana Parva  13.116.24 further reinforces உண்ணாமை யுள்ள துயிர்நிலை: तस्माद्विद्धि महाराज मांसस्य परिवर्जनम् । धर्मस्यायतनं श्रेष्ठं स्वर्गस्य च सुखस्य च ॥ "Know that abstention from meat is an excellent foundation of dharma, heaven and happiness." मांसस्य परिवर्जनम् … धर्मस्यायतनं श्रेष्ठं स्वर्गस्य च सुखस्य च strongly corresponds to உண்ணாமை யுள்ள துயிர்நிலை where multiple senses of higher state (dharma, excellence, heaven, and happiness) are explicit in the Sanskrit that Valluvar states concisely. 
+
+        ◦ ये भक्षयन्ति मांसानि भूतानां जीवितैषिणाम् । भक्ष्यन्ते तेऽपि तैर्भूतैरिति मे नास्ति संशयः ॥ 33 -- Those who eat the flesh of beings that seek to live will, in turn, be consumed by those beings—of this, in my view, there is no doubt.
+            ▪ ये भक्षयन्ति मांसानि … भक्ष्यन्ते तेऽपि तैर्भूतैरिति corresponds to யூனுண்ண வண்ணாத்தல் செய்யா தளறு
+            ▪ Mankkudavar’s commentary on the kural is: உயிர் நிலையைப் பெறுதல் ஊனையுண்ணாமையினால் உள்ளது. ஊனை உண்ண, உண்டாரை எல்லா உலகத்தினும் இழிந்த நரகம் விழுங்கிக் கொண்டு அங்காவாது என்றவாறு. Manakkudavar explains Valluvar’s யூனுண்ண வண்ணாத்தல் செய்யா தளறு as a reference to meat-eaters being condemned to hell. 
+            ▪ In the Mahabharata verse, meat-eaters in turn being eaten by animals, can be understood to refer ti a specific punishment in hell for meat-eating. For example,  Skanda Purana 6.1.29.231 makes this expression clear: यो भक्षयति मांसानि सत्त्वानां जीवितैषिणाम् । स याति नरकं घोरं तत्रस्थो भक्ष्यते च तैः ॥ He who eats the flesh of beings that desire to live goes to a dreadful hell; dwelling there, he is himself devoured by them.  Note that the Mahbharata and Purana verses have matching first half.
+            ▪ The mention of Kumbhipaka in this context in Mahbharata 13.117.30 is noteworthy: कुम्भीपाके च पच्यन्ते तां तां योनिमुपागताः । आक्रम्य मार्यमाणाश्च भ्राम्यन्ते वै पुनः पुनः ॥ Having entered one womb after another, they are said to be ‘cooked’ in Kumbhipaka, and—being assailed and brought to death—they wander again and again. Now Kumbhipaka is explained in the Devi Bhagavaa Purana 8.22.14–15:  यातनां प्राप्यमाणो हि यः परं देहसम्भवः । क्रव्यादा नाम रुरवस्तं क्रव्ये घातयन्ति च ॥कुम्भीपाके तप्ततैले उपर्यपि च नारद । यावन्ति पशुरोमाणि तावद्वर्षसहस्रकम् ॥The cruel man who cooks animals and birds is himself cooked by Yama's attendants. In Kumbhipaka, in boiling oil, he suffers for thousands of years corresponding to the number of hairs on the animal's body. 
+            ▪ The Mahabharata and Puranas convey in more graphic detail the result of meat consumption that Valluvar’s concisely conveys using a single word அளறு which means hell (நரகம், சேறு, புதைகுழி). 
+            ▪ The புதைகுழி meaning of அளறு allows an ethical interpretation that the body grown using meat will ultimately be eaten by worms when buried, an imagery intended to dissuade enlightened humans from behaving like those worms.  Note that this is not the traditional commentarial interpreation, which favors the explanation using Heaven and Hell, which is also the position of the Sanskrit parallels.
+
+| [6](#verse-6) | தினற்பொருட்டாற் கொல்லா துலகெனின் யாரும் <br> விலைப்பொருட்டா லூன்றருவா ரில் |  |
+    • Mahabharata, Anushasana Parva 13.116.29
+        ◦ यदि चेत्खादको न स्यान्न तदा घातको भवेत् । घातकः खादकार्थाय तं घातयति वै नरः ॥ If there were no eater, there would be no killer. The killer kills the creature for the sake of the eater. The verse makes the eater the purpose for which the animal is killed. This is an important corroboration of Valluvar's refusal to separate the act of eating from the killing that makes it possible: தினற்பொருட்டாற் கொல்லா துலகெனின். 
+    • Mahabharata, Anushasana Parva 13.116.47:
+        ◦ आहर्ता चानुमन्ता च विशस्ता क्रयविक्रयी । संस्कर्ता चोपभोक्ता च घातकाः सर्व एव ते ॥
+The one who procures, approves, slaughters, buys and sells, prepares, and consumes flesh—all of them are participants in the killing.
+        ◦ This verse does two things: 1. Connects the selling (and other steps) with the killing of anumals for eating, by placing them together. 2. The eater's causal role does not, however, absolve the other participants. 
+        ◦ While Valluvar’s emphasis in this kural is on the message that the killing and selling is due to the eating, and not on absolving the seller or any of the other participants for that matter, the Sanskrit is explicitly lists the other participants and asserts their role in the killing explicit, and also lists all the vart in more details.
+    • Together these two form the primary parallel, but the Mahabharata is broader in its ethical treatment. 
+    • Manusmriti 5.51:
+        ◦ अनुमन्ता विशसिता निहन्ता क्रयविक्रयी । संस्कर्ता चोपहर्ता च खादकश्चेति घातकाः ॥ 
+It identifies the approver, butcher, killer, buyer and seller, cook, server, and eater as participants in killing.  
+        ◦ Bharuci’s commentary:
+            ▪ किं पुनः खादकस्य यदर्थः पशुवधः । How much more so the eater, for whose sake the animal is killed! The preceding discussion identifies the cutting, buying, selling, preparation, and serving of flesh as activities associated with the killing. It then singles out the eater because the animal is killed for that eater's sake.
+            ▪ It further reasons that the use of the other participants' activities depends on the eater: एतेषाम् अन्यतमवैक्लव्येऽपि उपयोगाभावात् The sense is that if any one of these necessary links is absent, the process loses its utility.
+        ◦ Manusmriti 5.51 makes the same point as the Mahabharata, enumerating the approver, the one who cuts up the animal, the killer, the buyer and seller, the preparer, the server, and the eater as ghatakah. Bharuci's commentary adds a useful nuance: the eater is especially implicated because the animal is killed यदर्थः पशुवधः—for whose sake the animal is killed. At the same time, the other participants form necessary links in the chain of procurement, slaughter, sale, preparation, and consumption. The absence of any one of these links frustrates the intended use. The point, therefore, is not that the eater alone is responsible, but that the eater cannot evade responsibility by delegating the killing to another. The other participants remain implicated, yet the demand for consumption supplies the purpose that sustains the entire chain. Bharuci’ s commentary of Manusmriti is closest to my reading of Valluvar’s kural.
+| [7](#verse-7) | உண்ணாமை வேண்டும் புலாஅல் பிறிதொன்றன் <br> புண்ண துணர்வார்ப் பெறின் |  |
+
+    • Mahbharata Anushasana Parva, 13.233.7-8 (Kumbhakonam edition)
+        ◦ संछेदनं स्वमांसस्य यथा सञ्जनयेद्रुजम्। तथैव परमांसेऽपि वेदितव्यं विजानता॥ यस्तु सर्वाणि मांसानि यावज्जीवं न भक्षयेत्। स स्वर्गे विपुलं स्थानं लभते नात्र संशयः॥ 
+        ◦ Note: this verse is included in an appendix in the BORI critical edition
+        ◦ Correspondence
+            ▪ संछेदनं … सञ्जनयेद्रुजम् … परमांसे -- புலாஅல் பிறிதொன்றன் புண்ண து
+            ▪ वेदितव्यं विजानता -- உணர்வார்ப் பெறின்
+            ▪ मांसानि … न भक्षयेत् -- உண்ணாமை வேண்டும்
+
+
+| [8](#verse-8) | செயிரின் றலைப்பிரிந்த காட்சியா ரு்ண்ணா <br> ருயிரின் றலைப்பிரிந்த வூன் |  |
+
+    • Hitpadesha 1.67:
+        ◦ योऽत्ति यस्य यदा मांसमुभयोः पश्यतान्तरम् । एकस्य क्षणिका प्रीतिरन्यः प्राणैर्विमुच्यते ॥ “When one eats the flesh of another, consider the difference between the two: one experiences momentary pleasure, while the other is deprived of life.”
+        ◦ मांसम् … प्राणैर्विमुच्यते matches உயிரின் றலைப்பிரிந்த வூன், अत्ति is உண்ணுதல், and पश्यतान्तरम् midly resonates with செயிரின் றலைப்பிரிந்த காட்சியார்.  While Valluvar makes a declaration that discerning seers free of ethical flaws will not eat the body separated from a life by killing, the Hitopadesha pleads for such a discernment, comparing the cruelty of a taking a life to the momentary pleasure of eating flesh. 
+    • Manusmriti 5.49 
+        ◦ समुत्पत्तिं च मांसस्य वधबन्धौ च देहिनाम् । प्रसमीक्ष्य निवर्तेत सर्वमांसस्य भक्षणात् ॥ 
+        ◦ Correspondence
+            ▪ मांसस्य वधबन्धौ च देहिनाम् -- உயிரின் றலைப்பிரிந்த வூன்
+            ▪ निवर्तेत भक्षणात् -- உண்ணார்
+            ▪ समुत्पत्तिं … प्रसमीक्ष्य -- செயிரின் றலைப்பிரிந்த காட்சியார்; not a direct match as classical commentary glosses this as: குற்றத்தின் நீங்கிய அறிவினையுடையார்
+    • Mahabharata Anushasana Parva 13.116.35
+        ◦ धन्यं यशस्यमायुष्यं स्वर्ग्यं स्वस्त्ययनं महत् । मांसस्याभक्षणं प्राहुर्नियताः परमर्षयः ॥ 
+        ◦ मांसस्याभक्षणं प्राहुर्नियताः परमर्षयः gets closer to the செயிரின் றலைப்பிரிந்த காட்சியார் + ஊன் உண்ணார்
+    • The three are complementary. The Hitopadesha gives us the ethical insight; Manusmriti gives us the reflective reasoning; and the Mahābhārata gives us the authority of the sages.
+
+
+| [9](#verse-9) | அவிசொரிந் தாயிரம் வேட்டலி னொன்ற <br> னுயிர்செகுத் துண்ணாமை நன்று |  |
+
+    • Mahabharata Anushasana Parva 13.116.16 (BORI)
+        ◦ मासि मास्यश्वमेधेन यो यजेत शतं समाः । न खादति च यो मांसं सममेतन्मतं मम ॥ 
+        ◦ We propose Mahabharata Anushasana Parva 13.116.16 (BORI) as the primary parallel to the kural.  Just as Valluvar contrasts அவிசொரிந் தாயிரம் வேட்டலி (a thousand sacrifices involving the offering of ghee) with ஒன்றன் உயிர்செகுத் துண்ணாமை (abstaining from killing and eating even one living creature), the Mahabharata compares मासि मास्यश्वमेधेन यो यजेत शतं समाः (one who performs an Ashvamedha sacrifice every month for a hundred years) with न खादति च यो मांसं (one who abstains from eating meat), declaring their merit equal through सममेतन्मतं मम. Both poets thus invoke the extraordinary merit associated with Vedic sacrificial observance as a contextual measure against which to elevate abstention from killing and eating living creatures. 
+        ◦ There is a difference in their poetic expression: Valluvar speaks of a thousand ghee offerings and explicitly declares abstention superior through நன்று, whereas the Mahabharata invokes twelve hundred Ashvamedha sacrifices over a hundred years and expresses the comparison in terms of equal merit. The numbers—one thousand and twelve hundred—are best understood as representing an exceptionally large accumulation of sacrificial observances, rather than as literal quantification. Despite this difference, the underlying message is the same: the ethical merit of non-killing and meat abstention is elevated through comparison with even the most exalted forms of Vedic sacrifice. For example, Mahabharata Anushasana Parva 3.116.18: सर्वे वेदा न तत्कुर्युः सर्वयज्ञाश्च भारत । यो भक्षयित्वा मांसानि पश्चादपि निवर्तते ॥ declares that neither all the Vedas nor all sacrifices can accomplish what is accomplished by a person who, having previously eaten meat, subsequently renounces it. Thus, the Mahabharata itself moves beyond the language of equivalence in verse 16 and explicitly elevates the renunciation of meat above the merit of the entire body of Vedic learning and sacrificial observance.
+    • The same elevation of meat abstention over sacrificial observance is found in the Dharmashastra literature. Yajnavalkya Smriti 1.181 states: सर्वान् कामानवाप्नोति हयमेधफलं तथा । गृहेऽपि निवसन् विप्रो मुनिर्मांसविवर्जनात् ॥ Yajnavalkya declares that a Brahmin who abstains from meat acquires the merit of the Ashvamedha sacrifice and becomes like a sage, even while continuing to live in his own household. The verse is particularly significant because it makes the merit of the great Vedic sacrifice accessible through the simple act of abstaining from meat. The practitioner need not perform the sacrifice itself; meat abstention confers its fruit. This closely parallels Valluvar’s expression of meat abstention being superior to a thousand Vedic ritual sacrifices. Manu Smriti 5.53: वर्षे वर्षेऽश्वमेधेन यो यजेत शतं समाः । मांसानि च न खादेद् यस्तयोः पुण्यफलं समम् ॥ presents a comparison remarkably close to that of the Mahabharata 13.116.16. One who performs the Ashvamedha sacrifice every year for a hundred years and one who abstains from eating meat are declared to obtain equal religious merit.  While not central to the message, the duration and frequency of the sacrifice differ from those in the Mahabharata.
+    • Beyond comparing the merit of meat abstention with that of Vedic sacrifices, the Sanskrit sources also preserve an important alternative to the actual killing of animals in ritual contexts: the use of substitutes fashioned from ghee, flour, or rice. This provides a further and particularly interesting connection with Valluvar's reference to the pouring of ghee in sacrifice.
+        ◦ Manu Smṛti 5.37: कुर्याद् घृतपशुं सङ्गे कुर्यात् पिष्टपशुं तथा । न त्वेव तु वृथा हन्तुं पशुमिच्छेत् कदा चन ॥.  Manu instructs that, on an occasion involving animal sacrifice, one should fashion an animal out of ghee or, alternatively, one out of flour, and should never wish to kill an animal needlessly. This verse is particularly noteworthy in relation to Kural 26:9 because it explicitly mentions ghee in the context of sacrificial practice, just as Valluvar does. There is, however, an interesting difference in how ghee is employed. In Valluvar's verse, ghee is poured as an oblation into the sacrificial fire, whereas Manu prescribes fashioning an animal representation out of ghee itself as a substitute for the living sacrificial animal. Flour is offered as another possible material for such a substitute.
+        ◦ The Mahabharata Anushasana Parva 13.116.53 provides an additional and striking example of this practice: श्रूयते हि पुराकल्पे नृणां व्रीहिमयः पशुः । येनायजन्त यज्वानः पुण्यलोकपरायणाः ॥ The verse recounts that, in an ancient age, there existed an animal fashioned out of rice, with which those devoted to sacrificial worship performed their sacrifices in pursuit of the heavenly worlds. This reference is particularly valuable because it establishes a  scriptural precedent for performing sacrifice without killing a living animal. 
+Mahabharata, Anushasana Parva 13.116.45 then makes its position on killing animals under the pretext of religious sacrifice particularly explicit: इज्यायज्ञश्रुतिकृतैर्यो मार्गैरबुधो जनः ।\
+हन्याज्जन्तुं मांसगृद्ध्री स वै नरकभाङ्नरः ॥ The verse condemns the ignorant person who, following the paths of worship and sacrifice prescribed in the Vedic tradition, kills a living creature out of greed for its flesh. Such a person, it declares, becomes liable to suffer in hell. Finally, the Mahabharata Anushasana Parva 13.116.58 makes an unqualified statement about the benefits of abstaining from meat: इदं तु शृणु राजेन्द्र कीर्त्यमानं मयानघ ।\
+अभक्षणे सर्वसुखं मांसस्य मनुजाधिप ॥ Listen, O king," Bhīṣma declares, "to what I am about to proclaim: all happiness lies in abstaining from the eating of meat. This categorical statement reinforces the overall message of the chapter. The Mahabharata does not merely recognize meat abstention as an alternative means of acquiring sacrificial merit; it ultimately presents abstention itself as the source of happiness.  In conjunction with 13.116.45, it leaves little room for justifying the killing of animals out of a desire to eat flesh by appealing to religious sacrifice. 
+
+
+Taken together, these passages establish three complementary dimensions of the argument in Kural 26:9. First, the Mahabharata, Yajmavalkya Smriti, and Manu Smriti compare abstention from meat with the merit of performing the Ashvamedha sacrifice, thereby elevating the renunciation of flesh to the level of an exalted Vedic ritual observance. The Mahabharata's 13.116.18 goes further, declaring that the renunciation of meat, even after having previously eaten it, accomplishes what the Vedas and sacrifices cannot.
+
+Second, Manu Smriti and the Mahabharata preserve precedents for replacing living sacrificial animals with representations fashioned from ghee, flour, or rice. These passages demonstrate that sacrificial observance need not invariably entail the killing of living creatures.
+
+Third, the Mahabharata explicitly condemns killing an animal out of a craving for its flesh, even when the act is undertaken under the pretext of Vedic sacrifice. Its categorical declaration that happiness lies in abstaining from meat reinforces the ethical priority accorded to non-violence.
+
+Valluvar's formulation is particularly elegant in bringing these ideas together in a single couplet. He invokes the familiar Vedic practice of pouring ghee into sacrificial fire, but declares that abstaining from killing and eating even one living creature is better than performing a thousand such sacrifices. 
+
+| [10](#verse-10) | கொல்லான் புலாலை மறுத்தானைக் கைகூப்பி <br> யெல்லா வுயிருந் தொழும் |  |
+
+    • Mahabharata, Anushasana Parva 13.116.12
+        ◦ न भक्षयति यो मांसं न हन्यान्न च घातयेत् । तं मित्रं सर्वभूतानां मनुः स्वायंभुवोऽब्रवीत् ॥
+        ◦ The person who neither eats flesh, kills, nor causes killing. Manu calls him a friend of all beings
+        ◦ Correspondence:
+            ▪ கொல்லான் புலாலை மறுத்தானை — न भक्षयति यो मांसं न हन्यान्न च घातयेत् 
+                • Sanskrit explicitly states does not kill or cause to be killed, while the indirect killing is implicit in Valluvar’s கொல்லான் 
+            ▪ எல்லா உயிரும் — सर्वभूतानाम्
+            ▪ கைகூப்பி தொழும் — तं मित्रं सर्वभूतानां : Same overall message but the Sanskrit says friend of all creatures vs. Valluvar’s “all creatures joining their hands in worship.”
+        ◦ Mahabharata, Anushasana Parva 13.116.13 further reinforces the message
+            ▪ अधृष्यः सर्वभूतानां विश्वास्यः सर्वजन्तुषु । साधूनां संमतो नित्यं भवेन्मांसस्य वर्जनात् ॥
+            ▪ He becomes trusted by all creatures and is continually approved by the virtuous.
+            ▪ विश्वास्यः ... साधूनां संमतः (trust of all creatures and esteem of the saintly persons).
+
+-->
