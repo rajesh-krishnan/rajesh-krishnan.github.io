@@ -9,8 +9,8 @@ tags: [kuralmatch]
 
 |  | [26](#chapter-summary) : அறத்துப்பால் : துறவறவியல் : புலான் மறுத்தல் |  |
 |--|--|--|
-| [1](#verse-1) | தன்னூன் பெருக்கற்குத் தான்பிறி தூனுண்பா <br> னெங்ஙன மாளு மருள் |  |
-| [2](#verse-2) | பொருளாட்சி போற்றாதார்க் கில்லை யருளாட்சி <br> யாங்கில்லை யூன்றின் பவர்க்கு |  | 
+| [1](#verse-1) | தன்னூன் பெருக்கற்குத் தான்பிறி தூனுண்பா <br> னெங்ஙன மாளு மருள் | **स्वमांसं परमांसेन यो वर्धयितुमिच्छति** \| <br> नारदः प्राह धर्मात्मा **नियतं सोऽवसीदति** \|\| <br> Mahabharata, Anushasana Parva 13.116.14 (BORI) |
+| [2](#verse-2) | பொருளாட்சி போற்றாதார்க் கில்லை யருளாட்சி <br> யாங்கில்லை யூன்றின் பவர்க்கு | **राज्यं भोगाँश्च विपुलान्ब्राह्मण्यमपि** चेप्सितम् \| <br> **अष्टौ चैव गुणान्वापि** दीर्घं जीवितमेव च \|\| <br> अहिंसकाः प्रपद्यंते यदन्यदपि दुर्लभम् \| <br> **अहिंसकस्तथा जन्तुर्मांसवर्जयिता** भवेत \|\| <br> Vishnu Dharmottara Purana 3.268.4-5 | 
 | [3](#verse-3) | படைகொண்டார் நெஞ்சம்போல் நன்றூக்கா தொன்ற <br> னுடற்சுவை யுண்டார் மனம் |  |
 | [4](#verse-4) | அருளல்ல தியாதெனிற் கொல்லாமை கோறல் <br> பொருளல்ல தவ்வூன் றினல் |  |
 | [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு |  |
@@ -27,10 +27,18 @@ tags: [kuralmatch]
 
 ### Verse 1
 
+I propose Mahabharata, Anushasana Parva 13.116.14 (BORI) as the primary parallel for this kural. The correspondence is remarkably close: தன்னூன் பெருக்கற்கு (to increase one's own flesh) finds an almost exact counterpart in स्वमांसं वर्धयितुम्, while பிறிதூன் உண்பான் (one who eats another's flesh) is conveyed by परमांसेन (by means of another's flesh). Valluvar's rhetorical question எங்ஙனம் ஆளும் அருள் (how can compassion prevail?) finds its counterpart in नारदः प्राह धर्मात्मा नियतं सोऽवसीदति, which declares that such a person inevitably comes to grief, as stated by the righteous Narada. The correspondence is conceptual rather than strictly literal in its final clause: the Mahabharata emphasizes the inevitable downfall of the person who seeks to nourish himself through another's flesh, whereas Valluvar specifically frames the contradiction in terms of அருள்.
+
+The same expression is corroborated in Vishnu Dharmottara Purana 3.268.23–24: ... निर्घृणः स तु मन्तव्यः सर्वधर्मविवर्जितः \| स्वमांसं परमांसेन यो वर्धयितुमिच्छति \|\| उद्विग्नवासे वसति यत्रयत्राभिजायते \| ... The expression निर्घृणः स तु मन्तव्यः सर्वधर्मविवर्जितः (he is to be regarded as merciless and devoid of all dharma), further strengthens the connection between flesh-eating and the absence of compassion, and adds that such a person lives in distress wherever he is born. The verse is repeated in Mahabharata, Anushasana Parva 13.116.34 (BORI): स्वमांसं परमांसेन यो वर्धयितुमिच्छति \| उद्विग्नवासे वसति यत्रयत्राभिजायते \|\|.  Its occurrence in Manusmriti 5.52 is particularly noteworthy: स्वमांसं परमांसेन यो वर्धयितुमिच्छति \| अनभ्यर्च्य पितॄन् देवांस्ततोऽन्यो नास्त्यपुण्यकृत् \|\|. Here, the same condemnation is extended to one who seeks to increase his own flesh through another's flesh without first honoring the ancestors and gods, declaring that there is no greater perpetrator of sin than such a person. These parallel occurrences establish that the distinctive formulation वमांसं परमांसेन यो वर्धयितुमिच्छति that closely parallels தன்னூன் பெருக்கற்குத் தான்பிறி தூனுண்பான் is seen widely in the Sanskrit ethical tradition.
 
 
 ### Verse 2
 
+I propose Vishnu Dharmottara Purana 3.268.4–5 as the primary parallel for this kural. The correspondence is twofold: பொருளாட்சி finds a suggestive counterpart in राज्यं भोगांश्च (kingdom and enjoyments), with राज्यं also resonating with the sense of ஆட்சி, while அருளாட்சி is reflected in विपुलान्ब्राह्मण्यम् ... अष्टौ चैव गुणान्वापि दीर्घं जीवितमेव च (abundant spiritual merit, the eight qualities, and long life). The Purana associates these benefits with ahimsa, specifically identifying abstention from flesh as its expression here: अहिंसकस्तथा जन्तुर्मांसवर्जयिता भवेत. While the Purana positively describes the benefits attained through nonviolence and abstention from meat, Valluvar expresses the converse: அருளாட்சி யாங்கில்லை யூன்றின் பவர்க்கு, denying these spiritual benefits to those who consume flesh. There is also a difference in the construction of the analogy: பொருளாட்சி போற்றாதார்க் கில்லை explicitly states that those who fail to protect their wealth lose it, whereas the Purana does not articulate this element of protection. Nevertheless, the two passages strongly correspond in associating material and spiritual well-being with abstention from flesh.
+
+Mahabharata, Anushasana Parva 13.116.35 (BORI) provides a further corroboration: धन्यं यशस्यमायुष्यं स्वर्ग्यं स्वस्त्ययनं महत् \| मांसस्याभक्षणं प्राहुर्नियताः परमर्षयः \|\| (The great sages declare abstention from meat to be auspicious, conducive to fame and longevity, heavenly, and a great source of well-being). Here, मांसस्याभक्षणं (abstention from meat) is explicitly associated with धन्यम्, यशस्यम्, आयुष्यम्, स्वर्ग्यम्, and स्वस्त्ययनम्, corresponding broadly to the benefits encompassed by அருளாட்சி. As with the Purana, the Mahabharata states the positive attainment of these benefits through abstention, whereas Valluvar expresses their absence among those who eat flesh. The lexical resonance between यशस्यम् (conducive to fame or praise) and போற்றல் is also noteworthy, although the words occur in different syntactic and semantic contexts and should not be treated as a direct correspondence.
+
+Mahabharata, Anushasana Parva 13.116.24 (BORI) further reinforces the association: तस्माद्विद्धि महाराज मांसस्य परिवर्जनम् \| धर्मस्यायतनं श्रेष्ठं स्वर्गस्य च सुखस्य च \|\| (Know, O great king, that abstention from meat is an excellent foundation of dharma, heaven, and happiness). The expression धर्मस्यायतनं श्रेष्ठम् is particularly relevant to அருளாட்சி, presenting abstention from meat (मांसस्य परिवर्जनम्) as a foundation of dharma itself. The महाराज also resonates with the sense of ஆட்சி, although used in a different semantic context. 
 
 
 ### Verse 3
@@ -97,32 +105,8 @@ The chapter culminates in the declaration that refraining from killing and eatin
 ####  Connections between Sage Markandeya and Valluvar’s work
 
 It is particularly remarkable that an entire chapter of the Thirukkural finds substantial corroboration in a Puranic chapter attributed to the sage Markandeya. This is not an isolated observation in our research: a significant portion of Thirukkural Chapter 2 also found corroboration in a chapter of the Kalika Purana attributed to the same sage. The recurrence of Markandeya's teachings in these contexts is a noteworthy feature of the Sanskrit parallels we have identified. The connections to Markandeya go further.  In the chapter on தவம்,  Valluvar says in kural 269: கூற்றம் குதித்தலும் கைகூடும் நோற்றலின் ஆற்றல் தலைப்பட் டவர்க்கு. Those who have attained the power born of ascetic discipline can even overcome Death. Mankkudavar’s commentary makes the Markandeya connection explicit:  இது மார்க்கண்டேயன் தப்பினாற்போல வென்றது. That is, this is like Markandeya, who escaped Death. 
-| [1](#verse-1) | தன்னூன் பெருக்கற்குத் தான்பிறி தூனுண்பா <br> னெங்ஙன மாளு மருள் |  |
-    • Mahabharata, Anushasana Parva 13.116.14 (BORI)
-        ◦ स्वमांसं परमांसेन यो वर्धयितुमिच्छति । नारदः प्राह धर्मात्मा नियतं सोऽवसीदति ॥
-        ◦ One who wishes to increase his own flesh by means of another's flesh inevitably comes to grief, says the righteous Nārada.
-        ◦ Correspondence
-            ▪ தன்னூன் பெருக்கற்கு — स्वमांसं वर्धयितुम्
-            ▪ பிறிதூன் உண்பான் — परमांसेन
-            ▪ னெங்ஙன மாளு மருள் is conveyed by नारदः प्राह धर्मात्मा नियतं सोऽवसीदति, especially dharma for arul
-    • The same is corroborated in Vishnu Dharmottara Purana 3.268.23-24: निर्घृणः स तु मन्तव्यः सर्वधर्मविवर्जितः ।। स्वमांसं परमांसेन यो वर्धयितुमिच्छति ।। १३ ।। उद्विग्नवासे वसति यत्रयत्राभिजायते ।। ...
-    • The phrase repeated in Mahabharata 13.116.34 स्वमांसं परमांसेन यो वर्धयितुमिच्छति । उद्विग्नवासे वसति यत्रयत्राभिजायते ।। 
-    • The phrase is also seen in Manusmriti 5.52
-            ▪ स्वमांसं परमांसेन यो वर्धयितुमिच्छति । अनभ्यर्च्य पितॄन् देवांस्ततोऽन्यो नास्त्यपुण्यकृत् ॥
 
 
-| [2](#verse-2) | பொருளாட்சி போற்றாதார்க் கில்லை யருளாட்சி <br> யாங்கில்லை யூன்றின் பவர்க்கு |  | 
-
-    • Vishnu Dharmottara Purana 3.268.4-5 attests the message of 
-        ◦ राज्यं भोगाँश्च विपुलान्ब्राह्मण्यमपि चेप्सितम् ।। अष्टौ चैव गुणान्वापि दीर्घं जीवितमेव च ।। अहिंसकाः प्रपद्यंते यदन्यदपि दुर्लभम्।। अहिंसकस्तथा जन्तुर्मांसवर्जयिता भवेत।।५।।
-        ◦ Correspondence
-            ▪ राज्यं भोगाँश्च corresponds to பொருளாட்சி and  विपुलान्ब्राह्मण्यम् ... अष्टौ चैव गुणान्वापि दीर्घं जीवितमेव च corresponds to அருளாட்சி. राज्यं is also suggestive of ஆட்சி
-            ▪ The Purana says that those who follow Ahimsa obtain both अहिंसकाः प्रपद्यंते, where it specifically mentions abstention from meat in this context: अहिंसकस्तथा जन्तुर्मांसवर्जयिता भवेत.  While the Purana affirmatively associates the material and spiritual benefits with abstention from meat, Valluvar expresses in the negative as loss of spiritual benefits from meat consumption: அருளாட்சி யாங்கில்லை யூன்றின் பவர்க்கு. Also Valluvar’s rhyminc construcion பொருளாட்சி போற்றாதார்க் கில்லை, states that those who do not protect their wealth lose it, while this element of proetection is not expressed in the Purana.  The two match on the core message strongly, despite differences in poetic expression.
-    • Mahabharata Anushasana Parva  13.116.35 provides a similar corroboration
-        ◦ धन्यं यशस्यमायुष्यं स्वर्ग्यं स्वस्त्ययनं महत् । मांसस्याभक्षणं प्राहुर्नियताः परमर्षयः ॥ The great sages declare abstention from meat to be auspicious, conducive to fame and longevity, and a great source of well-being.
-        ◦ Correspondence
-            ▪ The Mabharata states positively that non-consumption of meat (मांसस्याभक्षणं) leads to auspiciousness, fame, heaven, and health (धन्यं यशस्यमायुष्यं स्वर्ग्यं स्वस्त्ययनं महत् that are all suggestiveve of அருளாட்சி);  Valluvar states it negatively that such blessings are not there for those who eat meat: அருளாட்சி யாங்கில்லை யூன்றின் பவர்க்கு. Valluvar’s rhyme பொருளாட்சி போற்றாதார்க் கில்லை, that those who do not protect their wealth lose it, is not expressed in the Mahbharata verse. The word यशस्यम् has lexical resonance with போற்றல், though the Mahabharata and Kural use them in different contexts.
-        ◦ Mahabharata Anushasana Parva  13.116.24 further reinforces this message: तस्माद्विद्धि महाराज मांसस्य परिवर्जनम् । धर्मस्यायतनं श्रेष्ठं स्वर्गस्य च सुखस्य च ॥ "Know that abstention from meat is an excellent foundation of dharma, heaven and happiness."
 
 | [3](#verse-3) | படைகொண்டார் நெஞ்சம்போல் நன்றூக்கா தொன்ற <br> னுடற்சுவை யுண்டார் மனம் | |
     • The Kural likens the mental state of one who has relished the taste of flesh to that of a person associated with weapons and violence—whether one who wields a weapon or one who faces an armed attack. The comparison encompasses the fear and anxiety associated with violence, both as experienced by the person and as inspired in others.
