@@ -12,7 +12,7 @@ tags: [kuralmatch]
 | [1](#verse-1) | தன்னூன் பெருக்கற்குத் தான்பிறி தூனுண்பா <br> னெங்ஙன மாளு மருள் | **स्वमांसं परमांसेन यो वर्धयितुमिच्छति** \| <br> नारदः प्राह धर्मात्मा **नियतं सोऽवसीदति** \|\| <br> Mahabharata, Anushasana Parva 13.116.14 (BORI) |
 | [2](#verse-2) | பொருளாட்சி போற்றாதார்க் கில்லை யருளாட்சி <br> யாங்கில்லை யூன்றின் பவர்க்கு | **राज्यं भोगाँश्च विपुलान्ब्राह्मण्यमपि** चेप्सितम् \| <br> **अष्टौ चैव गुणान्वापि** दीर्घं जीवितमेव च \|\| <br> अहिंसकाः प्रपद्यंते यदन्यदपि दुर्लभम् \| <br> **अहिंसकस्तथा जन्तुर्मांसवर्जयिता** भवेत् \|\| <br> Vishnu Dharmottara Purana 3.268.4-5 | 
 | [3](#verse-3) | படைகொண்டார் நெஞ்சம்போல் நன்றூக்கா தொன்ற <br> னுடற்சுவை யுண்டார் மனம் | **दुष्करं हि रसज्ञेन मांसस्य परिवर्जनम** \| <br> चतुर्व्रतमिदं **श्रेष्ठं प्राणिनां मृत्युभीरुणाम्** \|\| <br> **शस्त्राग्निनृपचौरेभ्यः सलिलाच्च तथा विषात्** \| <br> **भयं न विद्यते तस्य तथान्यदपि किञ्चन** \|\| <br> Vishnu Dharmottara Purana 3.268.9,20 |
-| [4](#verse-4) | அருளல்ல தியாதெனிற் கொல்லாமை கோறல் <br> பொருளல்ல தவ்வூன் றினல் |  |
+| [4](#verse-4) | அருளல்ல தியாதெனிற் கொல்லாமை கோறல் <br> பொருளல்ல தவ்வூன் றினல் | **अखादन्ननुमोदंश्च भावदोषेण मानवः** \| <br> **योऽनुमन्येत हन्तव्यं सोऽपि दोषेण लिप्यते** \|\| <br> Mahabharata Anushasana Parva 13.116.39 (BORI) |
 | [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு |  |
 | [6](#verse-6) | தினற்பொருட்டாற் கொல்லா துலகெனின் யாரும் <br> விலைப்பொருட்டா லூன்றருவா ரில் |  |
 | [7](#verse-7) | உண்ணாமை வேண்டும் புலாஅல் பிறிதொன்றன் <br> புண்ண துணர்வார்ப் பெறின் |  |
@@ -56,6 +56,11 @@ Taken together, these parallels illuminate the reciprocal causal connection unde
 
 ### Verse 4
 
+I propose Mahabharata, Anushasana Parva 13.116.39 (BORI) as the primary parallel for this kural. The expression கொல்லாமை கோறல் corresponds to योऽनुमन्येत हन्तव्यम्, identifying consent to another's killing as itself a violation of non-killing; one need not physically wield the weapon to participate in the wrongdoing. This transgression is அருளல்ல, for the consenting person becomes tainted with moral fault (दोषेण लिप्यते). We interpret பொருளல்லது as “it does not matter whether,” so that பொருளல்லது அவ்வூன் தினல் conveys that it does not matter whether one eats the flesh: the moral fault already arises from consenting to the killing. The Sanskrit makes this distinction explicit through अखादन्: even one who abstains from eating flesh is culpable if he approves the killing.
+
+This reading departs from the traditional commentary. Manakkudavar explains: அருளல்லது யாதெனின், கொல்லாமையைச் சிதைத்தல்; பொருளல்லது யாதெனின் அவ்வூனைத் தின்றல். இஃது அதனை யுண்டதால் அருள் கெடுதலேயன்றிப் பெறுவதொரு பயனுமில்லை என்றது. That is, the destruction of non-killing is the absence of grace, while eating flesh is likewise devoid of any real benefit, bringing only the loss of grace through the resulting sin. In other words, the traditional commentary reads பொருளல்லது as "devoid of any real benefit". Our proposed correspondence instead reads it as “it does not matter whether,” distinguishing the killing (and complicity in it) from the subsequent eating: the decisive moral fault lies in consenting to the killing, even when the consenting person does not partake of the flesh.
+
+This reading can also be understood as an application of the broader principle of ahimsa articulated in Patanjali's Yogasutra 2.34: वितर्का हिंसादयः कृतकारितानुमोदिता लोभक्रोधमोहपूर्वका मृदुमध्याधिमात्रा दुःखाज्ञानानन्तफला इति प्रतिपक्षभावनम् \|\|. Violence (हिंसा) is the violation of non-killing (கொல்லாமை கோறல்). It may be committed directly (कृत), caused through others (कारित), or approved of (अनुमोदित). Thus, whether one personally slaughters the animal and eats it, procures its slaughter, or merely consents to the killing, the moral transgression remains; this illuminates our reading of பொருளல்லது அவ்வூன் தினல் as “it does not matter whether one eats the flesh.” Patanjali further identifies greed (लोभ), anger (क्रोध), and delusion (मोह) as the underlying causes of such violent dispositions, whose consequences are endless suffering and spiritual ignorance (दुःखाज्ञानानन्तफला), corresponding to அருளல்ல. These mental afflictions, together with the resulting suffering, may also be related to the state of mind Valluvar alludes to in the preceding kural: படைகொண்டார் நெஞ்சம்போல் நன்றூக்காத—the mind of one who consumes flesh, like that of one bearing a weapon, does not weigh what is good.
 
 
 ### Verse 5
@@ -119,15 +124,7 @@ It is particularly remarkable that an entire chapter of the Thirukkural finds su
 
 
 
-| [4](#verse-4) | அருளல்ல தியாதெனிற் கொல்லாமை கோறல் <br> பொருளல்ல தவ்வூன் றினல் |  |
 
-    • Mahabharata Anushasana Parva 13.116.39 (BORI)
-        ◦ अखादन्ननुमोदंश्च भावदोषेण मानवः । योऽनुमन्येत हन्तव्यं सोऽपि दोषेण लिप्यते ।।
-        ◦ Correspondence
-            ▪ கொல்லாமை கோறல் -- योऽनुमन्येत हन्तव्यम्; Violating non-killing through consent to the killing. The person need not physically kill; approving the killing itself constitutes participation in the wrongdoing.
-            ▪ அருளல்ல -- दोषेण लिप्यते; Such consent is contrary to compassion and taints the person with moral fault.
-            ▪ பொருளல்லது அவ்வூன் தினல் -- अखादन् … दोषेण लिप्यते ;  I interpret this expression as “the matter is not whether you eat (it is the killing, which is the loss of grace/mercy)”. The Sanskrit explicitly distinguishes eating from approving the killing: even one who does not eat can incur fault. The passage emphasizes that abstaining from eating does not make the consent to killing morally innocent.
-        ◦ We depart from the traditional commentary, for example. Manakkudavar:மணக்குடவர் உரை: அருளல்லது யாதெனின், கொல்லாமையைச் சிதைத்தல்; பொருளல்லது யாதெனின் அவ்வூனைத் தின்றல். இஃது அதனை யுண்டதால் அருள் கெடுதலேயன்றிப் பெறுவதொரு பயனுமில்லை என்றது.  The traditional commentary says, there is no benefit from eating the meat other than the loss of grace (incurrence of sin).
 
 | [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு |  |
 
