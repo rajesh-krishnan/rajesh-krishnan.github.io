@@ -18,7 +18,7 @@ tags: [kuralmatch]
 | [7](#verse-7) | உண்ணாமை வேண்டும் புலாஅல் பிறிதொன்றன் <br> புண்ண துணர்வார்ப் பெறின் | **संछेदनं स्वमांसस्य यथा** सञ्जनयेद्रुजम् \| <br> **तथैव परमांसेऽपि वेदितव्यं विजानता** \|\| <br> **यस्तु सर्वाणि मांसानि यावज्जीवं न भक्षयेत्** \| <br> स स्वर्गे विपुलं स्थानं लभते नात्र संशयः \|\| <br> Mahbharata Anushasana Parva, 13.233.7-8 (Kumbhakonam edition) |
 | [8](#verse-8) | செயிரின் றலைப்பிரிந்த காட்சியா ரு்ண்ணா <br> ருயிரின் றலைப்பிரிந்த வூன் |  |
 | [9](#verse-9) | அவிசொரிந் தாயிரம் வேட்டலி னொன்ற <br> னுயிர்செகுத் துண்ணாமை நன்று |  |
-| [10](#verse-10) | கொல்லான் புலாலை மறுத்தானைக் கைகூப்பி <br> யெல்லா வுயிருந் தொழும் |  |
+| [10](#verse-10) | கொல்லான் புலாலை மறுத்தானைக் கைகூப்பி <br> யெல்லா வுயிருந் தொழும் | **न भक्षयति यो मांसं न हन्यान्न च घातयेत्** । <br> **तं मित्रं सर्वभूतानां** मनुः स्वायंभुवोऽब्रवीत् \|\| <br> Mahabharata, Anushasana Parva 13.116.12 (BORI) |
 
 <!-- Manakkudavar order:  7, 2, 1, 3, 6, 4, 8, 9, 10, 5 -->
 
@@ -96,7 +96,12 @@ The correspondence is particularly close in its progression from recognizing ano
 
 
 ### Verse 10
-        
+
+I propose Mahabharata, Anushasana Parva 13.116.12 as the primary parallel for this kural. The expression கொல்லான் புலாலை மறுத்தானை corresponds closely to न भक्षयति यो मांसं न हन्यान्न च घातयेत्, describing one who neither eats flesh, kills, nor causes killing. The correspondence is particularly strong because the Sanskrit explicitly includes both direct killing (न हन्यात्) and causing another to kill (न घातयेत्), the latter being implicit in Valluvar's கொல்லான். The expression எல்லா உயிரும் corresponds to सर्वभूतानाम्, while கைகூப்பி யெல்லா உயிருந் தொழும் finds its conceptual counterpart in तं मित्रं सर्वभूतानां (a friend of all beings). Valluvar expresses this universal goodwill through the poetic metaphor of all living beings joining their hands in worship, conveying the reverence that such a person commands from all creatures rather than suggesting a literal act of worship.
+
+The following verse in the same passage further reinforces this characterization. Mahabharata, Anushasana Parva 13.116.13 (BORI) states: अधृष्यः सर्वभूतानां विश्वास्यः सर्वजन्तुषु \| साधूनां संमतो नित्यं भवेन्मांसस्य वर्जनात् \|\|. (By abstaining from flesh, one becomes inviolable to all beings, trusted by all creatures, and continually esteemed by the virtuous.) The expressions विश्वास्यः सर्वजन्तुषु (trusted by all creatures) and साधूनां संमतः (esteemed by the virtuous) further elaborate the elevated moral standing of the person who abstains from flesh, complementing Valluvar's portrayal of universal reverence.
+
+The following verse in the same passage further reinforces this characterization. Mahabharata, Anushasana Parva 13.116.13 states: अधृष्यः सर्वभूतानां विश्वास्यः सर्वजन्तुषु । साधूनां संमतो नित्यं भवेन्मांसस्य वर्जनात् ॥ (By abstaining from flesh, one becomes inviolable to all beings, trusted by all creatures, and continually esteemed by the virtuous.) The expressions विश्वास्यः सर्वजन्तुषु (trusted by all creatures) and साधूनां संमतः (esteemed by the virtuous) further elaborate the universal goodwill and reverence earned through abstention from meat. The reference to the virtuous is especially significant, since they too are encompassed within Valluvar's எல்லா உயிரும்; the Sanskrit thus illuminates the breadth of the kural's expression.
 
 
 ### Chapter Summary
@@ -195,20 +200,5 @@ Second, Manu Smriti and the Mahabharata preserve precedents for replacing living
 Third, the Mahabharata explicitly condemns killing an animal out of a craving for its flesh, even when the act is undertaken under the pretext of Vedic sacrifice. Its categorical declaration that happiness lies in abstaining from meat reinforces the ethical priority accorded to non-violence.
 
 Valluvar's formulation is particularly elegant in bringing these ideas together in a single couplet. He invokes the familiar Vedic practice of pouring ghee into sacrificial fire, but declares that abstaining from killing and eating even one living creature is better than performing a thousand such sacrifices. 
-
-| [10](#verse-10) | கொல்லான் புலாலை மறுத்தானைக் கைகூப்பி <br> யெல்லா வுயிருந் தொழும் |  |
-
-    • Mahabharata, Anushasana Parva 13.116.12
-        ◦ न भक्षयति यो मांसं न हन्यान्न च घातयेत् । तं मित्रं सर्वभूतानां मनुः स्वायंभुवोऽब्रवीत् ॥
-        ◦ The person who neither eats flesh, kills, nor causes killing. Manu calls him a friend of all beings
-        ◦ Correspondence:
-            ▪ கொல்லான் புலாலை மறுத்தானை — न भक्षयति यो मांसं न हन्यान्न च घातयेत् 
-                • Sanskrit explicitly states does not kill or cause to be killed, while the indirect killing is implicit in Valluvar’s கொல்லான் 
-            ▪ எல்லா உயிரும் — सर्वभूतानाम्
-            ▪ கைகூப்பி தொழும் — तं मित्रं सर्वभूतानां : Same overall message but the Sanskrit says friend of all creatures vs. Valluvar’s “all creatures joining their hands in worship.”
-        ◦ Mahabharata, Anushasana Parva 13.116.13 further reinforces the message
-            ▪ अधृष्यः सर्वभूतानां विश्वास्यः सर्वजन्तुषु । साधूनां संमतो नित्यं भवेन्मांसस्य वर्जनात् ॥
-            ▪ He becomes trusted by all creatures and is continually approved by the virtuous.
-            ▪ विश्वास्यः ... साधूनां संमतः (trust of all creatures and esteem of the saintly persons).
 
 -->
