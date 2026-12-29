@@ -16,7 +16,7 @@ tags: [kuralmatch]
 | [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு | **सर्वमांसानि** यो राजन्यावज्जीवं **न भक्षयेत्** \| <br> **स्वर्गे स विपुलं स्थानं प्राप्नुयान्नात्र संशयः** \|\| <br> **ये भक्षयन्ति मांसानि भूतानां जीवितैषिणाम्** \| <br> **भक्ष्यन्ते तेऽपि तैर्भूतैरिति मे नास्ति संशयः** \|\| <br> Mahabharata Anushasasana Parva 13.117.32-33 (BORI) |
 | [6](#verse-6) | தினற்பொருட்டாற் கொல்லா துலகெனின் யாரும் <br> விலைப்பொருட்டா லூன்றருவா ரில் |  |
 | [7](#verse-7) | உண்ணாமை வேண்டும் புலாஅல் பிறிதொன்றன் <br> புண்ண துணர்வார்ப் பெறின் | **संछेदनं स्वमांसस्य यथा** सञ्जनयेद्रुजम् \| <br> **तथैव परमांसेऽपि वेदितव्यं विजानता** \|\| <br> **यस्तु सर्वाणि मांसानि यावज्जीवं न भक्षयेत्** \| <br> स स्वर्गे विपुलं स्थानं लभते नात्र संशयः \|\| <br> Mahbharata Anushasana Parva, 13.233.7-8 (Kumbhakonam edition) |
-| [8](#verse-8) | செயிரின் றலைப்பிரிந்த காட்சியா ரு்ண்ணா <br> ருயிரின் றலைப்பிரிந்த வூன் |  |
+| [8](#verse-8) | செயிரின் றலைப்பிரிந்த காட்சியா ரு்ண்ணா <br> ருயிரின் றலைப்பிரிந்த வூன் | **योऽत्ति यस्य यदा मांसमुभयोः पश्यतान्तरम्** । <br> **एकस्य क्षणिका प्रीतिरन्यः प्राणैर्विमुच्यते** \|\| <br> Hitopadesha 1.67 |
 | [9](#verse-9) | அவிசொரிந் தாயிரம் வேட்டலி னொன்ற <br> னுயிர்செகுத் துண்ணாமை நன்று |  |
 | [10](#verse-10) | கொல்லான் புலாலை மறுத்தானைக் கைகூப்பி <br> யெல்லா வுயிருந் தொழும் | **न भक्षयति यो मांसं न हन्यान्न च घातयेत्** । <br> **तं मित्रं सर्वभूतानां** मनुः स्वायंभुवोऽब्रवीत् \|\| <br> Mahabharata, Anushasana Parva 13.116.12 (BORI) |
 
@@ -89,6 +89,13 @@ The correspondence is particularly close in its progression from recognizing ano
 
 ### Verse 8
 
+I propose Hitopadesha 1.67 as the primary parallel for this kural. The expression ஊயிரின் றலைப்பிரிந்த வூன் corresponds to मांसम् … प्राणैर्विमुच्यते, describing flesh obtained from a being deprived of life, while अत्ति (eats) directly corresponds to உண்ணார். The expression पश्यतान्तरम् (consider the difference between the two) also resonates with செயிரின் றலைப்பிரிந்த காட்சியார், invoking the discernment needed to recognize the ethical distinction between the two acts. While Valluvar declares that those whose perception is free from ethical blemish will not eat flesh separated from a living being through killing, the Hitopadesha makes an appeal to such discernment through a pointed comparison: एकस्य क्षणिका प्रीतिरन्यः प्राणैर्विमुच्यते (one experiences momentary pleasure, while the other is deprived of life). The Hitopadesha thus makes explicit the moral asymmetry underlying Valluvar's succinct declaration.
+
+Manusmriti 5.49 provides a complementary parallel through the reflective reasoning underlying abstention from flesh: समुत्पत्तिं च मांसस्य वधबन्धौ च देहिनाम् \| प्रसमीक्ष्य निवर्तेत सर्वमांसस्य भक्षणात् \|\| (Having carefully considered the origin of flesh and the killing and binding of living beings, one should abstain from eating all flesh.) The expression मांसस्य वधबन्धौ च देहिनाम् corresponds to உயிரின் றலைப்பிரிந்த வூன், while निवर्तेत … भक्षणात् conveys the abstention expressed by உண்ணார். Further, समुत्पत्तिं … प्रसमीक्ष्य (having carefully considered the origin) provides a conceptual connection to செயிரின் றலைப்பிரிந்த காட்சியார், though not a direct lexical correspondence. The kural's expression, as understood in the classical commentary, refers more specifically to those whose discernment is free from ethical blemish (Parimelazhakar: குற்றத்தின் நீங்கிய அறிவினையுடையார்).
+
+Mahabharata, Anushasana Parva 13.116.35 (BORI) provides a further corroboration, particularly for the association between the discernment of the wise and abstention from flesh: धन्यं यशस्यमायुष्यं स्वर्ग्यं स्वस्त्ययनं महत् \| मांसस्याभक्षणं प्राहुर्नियताः परमर्षयः \|\| (The great sages, who are disciplined, declare abstention from flesh to be blessed, conducive to fame and longevity, heavenly, and a great source of well-being.) The expression नियताः परमर्षयः (the disciplined great sages) resonates with செயிரின் றலைப்பிரிந்த காட்சியார், while मांसस्याभक्षणम् directly corresponds to ஊன் உண்ணார். Although the Mahabharata emphasizes the authority of the great sages rather than explicitly defining the nature of their discernment, it reinforces the same ethical position.
+
+Taken together, the three parallels illuminate complementary dimensions of the kural: the Hitopadesha presents the ethical insight through the contrast between momentary pleasure and the loss of another being's life; the Manusmriti supplies the reflective reasoning through consideration of the origin of flesh and the killing of living beings; and the Mahabharata establishes abstention from flesh as the teaching of the disciplined great sages.
 
 
 ### Verse 9
@@ -139,9 +146,6 @@ It is particularly remarkable that an entire chapter of the Thirukkural finds su
 
 
 
-
-
-
 | [6](#verse-6) | தினற்பொருட்டாற் கொல்லா துலகெனின் யாரும் <br> விலைப்பொருட்டா லூன்றருவா ரில் |  |
     • Mahabharata, Anushasana Parva 13.116.29
         ◦ यदि चेत्खादको न स्यान्न तदा घातको भवेत् । घातकः खादकार्थाय तं घातयति वै नरः ॥ If there were no eater, there would be no killer. The killer kills the creature for the sake of the eater. The verse makes the eater the purpose for which the animal is killed. This is an important corroboration of Valluvar's refusal to separate the act of eating from the killing that makes it possible: தினற்பொருட்டாற் கொல்லா துலகெனின். 
@@ -160,22 +164,6 @@ It identifies the approver, butcher, killer, buyer and seller, cook, server, and
         ◦ Manusmriti 5.51 makes the same point as the Mahabharata, enumerating the approver, the one who cuts up the animal, the killer, the buyer and seller, the preparer, the server, and the eater as ghatakah. Bharuci's commentary adds a useful nuance: the eater is especially implicated because the animal is killed यदर्थः पशुवधः—for whose sake the animal is killed. At the same time, the other participants form necessary links in the chain of procurement, slaughter, sale, preparation, and consumption. The absence of any one of these links frustrates the intended use. The point, therefore, is not that the eater alone is responsible, but that the eater cannot evade responsibility by delegating the killing to another. The other participants remain implicated, yet the demand for consumption supplies the purpose that sustains the entire chain. Bharuci’ s commentary of Manusmriti is closest to my reading of Valluvar’s kural.
         
 
-
-| [8](#verse-8) | செயிரின் றலைப்பிரிந்த காட்சியா ரு்ண்ணா <br> ருயிரின் றலைப்பிரிந்த வூன் |  |
-
-    • Hitpadesha 1.67:
-        ◦ योऽत्ति यस्य यदा मांसमुभयोः पश्यतान्तरम् । एकस्य क्षणिका प्रीतिरन्यः प्राणैर्विमुच्यते ॥ “When one eats the flesh of another, consider the difference between the two: one experiences momentary pleasure, while the other is deprived of life.”
-        ◦ मांसम् … प्राणैर्विमुच्यते matches உயிரின் றலைப்பிரிந்த வூன், अत्ति is உண்ணுதல், and पश्यतान्तरम् midly resonates with செயிரின் றலைப்பிரிந்த காட்சியார்.  While Valluvar makes a declaration that discerning seers free of ethical flaws will not eat the body separated from a life by killing, the Hitopadesha pleads for such a discernment, comparing the cruelty of a taking a life to the momentary pleasure of eating flesh. 
-    • Manusmriti 5.49 
-        ◦ समुत्पत्तिं च मांसस्य वधबन्धौ च देहिनाम् । प्रसमीक्ष्य निवर्तेत सर्वमांसस्य भक्षणात् ॥ 
-        ◦ Correspondence
-            ▪ मांसस्य वधबन्धौ च देहिनाम् -- உயிரின் றலைப்பிரிந்த வூன்
-            ▪ निवर्तेत भक्षणात् -- உண்ணார்
-            ▪ समुत्पत्तिं … प्रसमीक्ष्य -- செயிரின் றலைப்பிரிந்த காட்சியார்; not a direct match as classical commentary glosses this as: குற்றத்தின் நீங்கிய அறிவினையுடையார்
-    • Mahabharata Anushasana Parva 13.116.35
-        ◦ धन्यं यशस्यमायुष्यं स्वर्ग्यं स्वस्त्ययनं महत् । मांसस्याभक्षणं प्राहुर्नियताः परमर्षयः ॥ 
-        ◦ मांसस्याभक्षणं प्राहुर्नियताः परमर्षयः gets closer to the செயிரின் றலைப்பிரிந்த காட்சியார் + ஊன் உண்ணார்
-    • The three are complementary. The Hitopadesha gives us the ethical insight; Manusmriti gives us the reflective reasoning; and the Mahābhārata gives us the authority of the sages.
 
 
 | [9](#verse-9) | அவிசொரிந் தாயிரம் வேட்டலி னொன்ற <br> னுயிர்செகுத் துண்ணாமை நன்று |  |
