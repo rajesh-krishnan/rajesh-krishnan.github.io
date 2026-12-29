@@ -15,7 +15,7 @@ tags: [kuralmatch]
 | [4](#verse-4) | அருளல்ல தியாதெனிற் கொல்லாமை கோறல் <br> பொருளல்ல தவ்வூன் றினல் | **अखादन्ननुमोदंश्च भावदोषेण मानवः** \| <br> **योऽनुमन्येत हन्तव्यं सोऽपि दोषेण लिप्यते** \|\| <br> Mahabharata Anushasana Parva 13.116.39 (BORI) |
 | [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு | **सर्वमांसानि** यो राजन्यावज्जीवं **न भक्षयेत्** \| <br> **स्वर्गे स विपुलं स्थानं प्राप्नुयान्नात्र संशयः** \|\| <br> **ये भक्षयन्ति मांसानि भूतानां जीवितैषिणाम्** \| <br> **भक्ष्यन्ते तेऽपि तैर्भूतैरिति मे नास्ति संशयः** \|\| <br> Mahabharata Anushasasana Parva 13.117.32-33 (BORI) |
 | [6](#verse-6) | தினற்பொருட்டாற் கொல்லா துலகெனின் யாரும் <br> விலைப்பொருட்டா லூன்றருவா ரில் |  |
-| [7](#verse-7) | உண்ணாமை வேண்டும் புலாஅல் பிறிதொன்றன் <br> புண்ண துணர்வார்ப் பெறின் |  |
+| [7](#verse-7) | உண்ணாமை வேண்டும் புலாஅல் பிறிதொன்றன் <br> புண்ண துணர்வார்ப் பெறின் | **संछेदनं स्वमांसस्य यथा** सञ्जनयेद्रुजम् \| <br> **तथैव परमांसेऽपि वेदितव्यं विजानता** \|\| <br> **यस्तु सर्वाणि मांसानि यावज्जीवं न भक्षयेत्** \| <br> स स्वर्गे विपुलं स्थानं लभते नात्र संशयः \|\| <br> Mahbharata Anushasana Parva, 13.233.7-8 (Kumbhakonam edition) |
 | [8](#verse-8) | செயிரின் றலைப்பிரிந்த காட்சியா ரு்ண்ணா <br> ருயிரின் றலைப்பிரிந்த வூன் |  |
 | [9](#verse-9) | அவிசொரிந் தாயிரம் வேட்டலி னொன்ற <br> னுயிர்செகுத் துண்ணாமை நன்று |  |
 | [10](#verse-10) | கொல்லான் புலாலை மறுத்தானைக் கைகூப்பி <br> யெல்லா வுயிருந் தொழும் |  |
@@ -82,6 +82,9 @@ The alternative meaning of அளறு as a pit or mire also permits an additio
 
 ### Verse 7
 
+I propose Mahabharata, Anushasana Parva 13.233.7–8 as the primary parallel for this kural. The first verse declares that a discerning person should understand that cutting another's flesh causes the same pain as cutting one's own, where the expression संछेदनं स्वमांसस्य यथा ... तथैव परमांसेऽपि वेदितव्यं विजानता directly corresponds to பிறிதொன்றன் புண்ண து உணர்வார்ப் பெறின். The Mahabharata explicitly appeals to empathy for the suffering of the living being killed for food, which Valluvar leaves implicit. The concluding verse prescribes lifelong abstention from all kinds of meat, with मांसानि ... न भक्षयेत् corresponding to உண்ணாமை வேண்டும். The subsequent expression स्वर्गे विपुलं स्थानं लभते reinforces the message of Valluvar's உண்ணாமை யுள்ள துயிர்நிலை in kural 5 of this chapter.
+
+The correspondence is particularly close in its progression from recognizing another creature's suffering to the ethical imperative of abstention. Note that this passage appears in an appendix to the BORI Critical Edition, whereas it is included in the Kumbhakonam edition.
 
 
 ### Verse 8
@@ -150,15 +153,7 @@ It identifies the approver, butcher, killer, buyer and seller, cook, server, and
             ▪ किं पुनः खादकस्य यदर्थः पशुवधः । How much more so the eater, for whose sake the animal is killed! The preceding discussion identifies the cutting, buying, selling, preparation, and serving of flesh as activities associated with the killing. It then singles out the eater because the animal is killed for that eater's sake.
             ▪ It further reasons that the use of the other participants' activities depends on the eater: एतेषाम् अन्यतमवैक्लव्येऽपि उपयोगाभावात् The sense is that if any one of these necessary links is absent, the process loses its utility.
         ◦ Manusmriti 5.51 makes the same point as the Mahabharata, enumerating the approver, the one who cuts up the animal, the killer, the buyer and seller, the preparer, the server, and the eater as ghatakah. Bharuci's commentary adds a useful nuance: the eater is especially implicated because the animal is killed यदर्थः पशुवधः—for whose sake the animal is killed. At the same time, the other participants form necessary links in the chain of procurement, slaughter, sale, preparation, and consumption. The absence of any one of these links frustrates the intended use. The point, therefore, is not that the eater alone is responsible, but that the eater cannot evade responsibility by delegating the killing to another. The other participants remain implicated, yet the demand for consumption supplies the purpose that sustains the entire chain. Bharuci’ s commentary of Manusmriti is closest to my reading of Valluvar’s kural.
-| [7](#verse-7) | உண்ணாமை வேண்டும் புலாஅல் பிறிதொன்றன் <br> புண்ண துணர்வார்ப் பெறின் |  |
-
-    • Mahbharata Anushasana Parva, 13.233.7-8 (Kumbhakonam edition)
-        ◦ संछेदनं स्वमांसस्य यथा सञ्जनयेद्रुजम्। तथैव परमांसेऽपि वेदितव्यं विजानता॥ यस्तु सर्वाणि मांसानि यावज्जीवं न भक्षयेत्। स स्वर्गे विपुलं स्थानं लभते नात्र संशयः॥ 
-        ◦ Note: this verse is included in an appendix in the BORI critical edition
-        ◦ Correspondence
-            ▪ संछेदनं … सञ्जनयेद्रुजम् … परमांसे -- புலாஅல் பிறிதொன்றன் புண்ண து
-            ▪ वेदितव्यं विजानता -- உணர்வார்ப் பெறின்
-            ▪ मांसानि … न भक्षयेत् -- உண்ணாமை வேண்டும்
+        
 
 
 | [8](#verse-8) | செயிரின் றலைப்பிரிந்த காட்சியா ரு்ண்ணா <br> ருயிரின் றலைப்பிரிந்த வூன் |  |
