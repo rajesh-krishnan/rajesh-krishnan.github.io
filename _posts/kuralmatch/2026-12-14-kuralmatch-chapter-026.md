@@ -13,7 +13,7 @@ tags: [kuralmatch]
 | [2](#verse-2) | பொருளாட்சி போற்றாதார்க் கில்லை யருளாட்சி <br> யாங்கில்லை யூன்றின் பவர்க்கு | **राज्यं भोगाँश्च विपुलान्ब्राह्मण्यमपि** चेप्सितम् \| <br> **अष्टौ चैव गुणान्वापि** दीर्घं जीवितमेव च \|\| <br> अहिंसकाः प्रपद्यंते यदन्यदपि दुर्लभम् \| <br> **अहिंसकस्तथा जन्तुर्मांसवर्जयिता** भवेत् \|\| <br> Vishnu Dharmottara Purana 3.268.4-5 | 
 | [3](#verse-3) | படைகொண்டார் நெஞ்சம்போல் நன்றூக்கா தொன்ற <br> னுடற்சுவை யுண்டார் மனம் | **दुष्करं हि रसज्ञेन मांसस्य परिवर्जनम** \| <br> चतुर्व्रतमिदं **श्रेष्ठं प्राणिनां मृत्युभीरुणाम्** \|\| <br> **शस्त्राग्निनृपचौरेभ्यः सलिलाच्च तथा विषात्** \| <br> **भयं न विद्यते तस्य तथान्यदपि किञ्चन** \|\| <br> Vishnu Dharmottara Purana 3.268.9,20 |
 | [4](#verse-4) | அருளல்ல தியாதெனிற் கொல்லாமை கோறல் <br> பொருளல்ல தவ்வூன் றினல் | **अखादन्ननुमोदंश्च भावदोषेण मानवः** \| <br> **योऽनुमन्येत हन्तव्यं सोऽपि दोषेण लिप्यते** \|\| <br> Mahabharata Anushasana Parva 13.116.39 (BORI) |
-| [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு |  |
+| [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு | **सर्वमांसानि** यो राजन्यावज्जीवं **न भक्षयेत्** \| <br> **स्वर्गे स विपुलं स्थानं प्राप्नुयान्नात्र संशयः** \|\| <br> **ये भक्षयन्ति मांसानि भूतानां जीवितैषिणाम्** \| <br> **भक्ष्यन्ते तेऽपि तैर्भूतैरिति मे नास्ति संशयः** \|\| <br> Mahabharata Anushasasana Parva 13.117.32-33 (BORI) |
 | [6](#verse-6) | தினற்பொருட்டாற் கொல்லா துலகெனின் யாரும் <br> விலைப்பொருட்டா லூன்றருவா ரில் |  |
 | [7](#verse-7) | உண்ணாமை வேண்டும் புலாஅல் பிறிதொன்றன் <br> புண்ண துணர்வார்ப் பெறின் |  |
 | [8](#verse-8) | செயிரின் றலைப்பிரிந்த காட்சியா ரு்ண்ணா <br> ருயிரின் றலைப்பிரிந்த வூன் |  |
@@ -65,6 +65,15 @@ This reading can also be understood as an application of the broader principle o
 
 ### Verse 5
 
+I propose Mahabharata, Anushasana Parva 13.117.32–33 as the primary parallel for this kural. The first verse, सर्वमांसानि ... न भक्षयेत् .. स्वर्गे स विपुलं स्थानं प्राप्नुयान्नात्र संशयः, declares that one who abstains from eating all kinds of meat throughout life attains an exalted station in heaven, directly corresponding to உண்ணாமை யுள்ள துயிர்நிலை. The next verse, ये भक्षयन्ति मांसानि भूतानां ... भक्ष्यन्ते तेऽपि तैर्भूतैरिति, declares that those who eat the flesh of living beings who desire to live will themselves be eaten by those beings, corresponding to ஊனுண்ண வண்ணாத்தல் செய்யா தளறு. While Valluvar compresses the consequence into the single word அளறு, the Mahabharata elaborates it as reciprocal consumption by the very beings whose flesh was eaten.
+
+The correspondence of the first half is further reinforced by Mahabharata, Anushasana Parva 13.116.24: तस्माद्विद्धि महाराज मांसस्य परिवर्जनम् \| धर्मस्यायतनं श्रेष्ठं स्वर्गस्य च सुखस्य च \|\|, which declares that abstention from meat is an excellent foundation of dharma, heaven, and happiness. The verse expands the higher state conveyed by உண்ணாமை யுள்ள துயிர்நிலை, making explicit its associations with dharma, excellence, heaven, and happiness.
+
+Manakkudavar's commentary interprets ஊனுண்ண வண்ணாத்தல் செய்யா தளறு as a reference to the meat-eater being swallowed by hell: உயிர் நிலையைப் பெறுதல் ஊனையுண்ணாமையினால் உள்ளது. ஊனை உண்ண, உண்டாரை எல்லா உலகத்தினும் இழிந்த நரகம் விழுங்கிக் கொண்டு அங்காவாது என்றவாறு. The Mahabharata's description of meat-eaters themselves being consumed by the creatures whose flesh they have eaten can accordingly be understood as referring to a specific punishment in hell. This interpretation is made explicit in Skanda Purana 6.1.29.231: यो भक्षयति मांसानि सत्त्वानां जीवितैषिणाम् \| स याति नरकं घोरं तत्रस्थो भक्ष्यते च तैः \|\|, which declares that one who eats the flesh of beings that desire to live goes to a dreadful hell, where he is himself devoured by them. The matching first halves of the Mahabharata and Skanda Purana verses are particularly noteworthy, while the latter explicitly locates the reciprocal devouring in नरकम्.
+
+The mention of Kumbhipaka in the same Mahabharata passage, 13.117.30, is also significant: कुम्भीपाके च पच्यन्ते तां तां योनिमुपागताः \| आक्रम्य मार्यमाणाश्च भ्राम्यन्ते वै पुनः पुनः \|\|, describing beings who, having entered one womb after another, are cooked in Kumbhipaka and repeatedly assailed and brought to death. The nature of this punishment is elaborated in Devi Bhagavata Purana 8.22.14–15: यातनां प्राप्यमाणो हि यः परं देहसम्भवः \| क्रव्यादा नाम रुरवस्तं क्रव्ये घातयन्ति च \|\| कुम्भीपाके तप्ततैले उपर्यपि च नारद \| यावन्ति पशुरोमाणि तावद्वर्षसहस्रकम् \|\|, which describes the cruel person who cooks animals and birds being himself cooked by the attendants of Yama. In Kumbhipaka, he suffers in boiling oil for thousands of years, corresponding to the number of hairs on the animal's body. These passages provide a more graphic elaboration of the consequences of flesh consumption than Valluvar's concise use of அளறு, which denotes hell (நரகம்), mud (சேறு), or a pit into which one sinks (புதைகுழி).
+
+The alternative meaning of அளறு as a pit or mire also permits an additional ethical reading: the body sustained and grown through the consumption of flesh will itself eventually be consumed by worms when buried. This imagery offers a further reason for enlightened human beings not to behave like the very creatures that consume the bodies of the dead. This is an interpretive extension rather than the traditional commentarial understanding, which favors the heaven-and-hell reading and is also the interpretation most directly supported by the Sanskrit parallels.
 
 
 ### Verse 6
@@ -124,22 +133,6 @@ It is particularly remarkable that an entire chapter of the Thirukkural finds su
 
 
 
-
-
-| [5](#verse-5) | உண்ணாமை யுள்ள துயிர்நிலை யூனுண்ண <br> வண்ணாத்தல் செய்யா தளறு |  |
-
-    • Mahabharata Anushasasana Parva 13.117.32-33 (BORI)
-        ◦ सर्वमांसानि यो राजन्यावज्जीवं न भक्षयेत् । स्वर्गे स विपुलं स्थानं प्राप्नुयान्नात्र संशयः ॥ 32 -- O King, one who does not eat any kind of meat throughout life would attain a vast station in heaven—of this there is no doubt. 
-            ▪ सर्वमांसानि यो .. न भक्षयेत् ..  स्वर्गे स विपुलं स्थानं प्राप्नुयान्नात्र corresponds directly to  உண்ணாமை யுள்ள துயிர்நிலை
-            ▪ Mahabharata Anushasana Parva  13.116.24 further reinforces உண்ணாமை யுள்ள துயிர்நிலை: तस्माद्विद्धि महाराज मांसस्य परिवर्जनम् । धर्मस्यायतनं श्रेष्ठं स्वर्गस्य च सुखस्य च ॥ "Know that abstention from meat is an excellent foundation of dharma, heaven and happiness." मांसस्य परिवर्जनम् … धर्मस्यायतनं श्रेष्ठं स्वर्गस्य च सुखस्य च strongly corresponds to உண்ணாமை யுள்ள துயிர்நிலை where multiple senses of higher state (dharma, excellence, heaven, and happiness) are explicit in the Sanskrit that Valluvar states concisely. 
-
-        ◦ ये भक्षयन्ति मांसानि भूतानां जीवितैषिणाम् । भक्ष्यन्ते तेऽपि तैर्भूतैरिति मे नास्ति संशयः ॥ 33 -- Those who eat the flesh of beings that seek to live will, in turn, be consumed by those beings—of this, in my view, there is no doubt.
-            ▪ ये भक्षयन्ति मांसानि … भक्ष्यन्ते तेऽपि तैर्भूतैरिति corresponds to யூனுண்ண வண்ணாத்தல் செய்யா தளறு
-            ▪ Mankkudavar’s commentary on the kural is: உயிர் நிலையைப் பெறுதல் ஊனையுண்ணாமையினால் உள்ளது. ஊனை உண்ண, உண்டாரை எல்லா உலகத்தினும் இழிந்த நரகம் விழுங்கிக் கொண்டு அங்காவாது என்றவாறு. Manakkudavar explains Valluvar’s யூனுண்ண வண்ணாத்தல் செய்யா தளறு as a reference to meat-eaters being condemned to hell. 
-            ▪ In the Mahabharata verse, meat-eaters in turn being eaten by animals, can be understood to refer ti a specific punishment in hell for meat-eating. For example,  Skanda Purana 6.1.29.231 makes this expression clear: यो भक्षयति मांसानि सत्त्वानां जीवितैषिणाम् । स याति नरकं घोरं तत्रस्थो भक्ष्यते च तैः ॥ He who eats the flesh of beings that desire to live goes to a dreadful hell; dwelling there, he is himself devoured by them.  Note that the Mahbharata and Purana verses have matching first half.
-            ▪ The mention of Kumbhipaka in this context in Mahbharata 13.117.30 is noteworthy: कुम्भीपाके च पच्यन्ते तां तां योनिमुपागताः । आक्रम्य मार्यमाणाश्च भ्राम्यन्ते वै पुनः पुनः ॥ Having entered one womb after another, they are said to be ‘cooked’ in Kumbhipaka, and—being assailed and brought to death—they wander again and again. Now Kumbhipaka is explained in the Devi Bhagavaa Purana 8.22.14–15:  यातनां प्राप्यमाणो हि यः परं देहसम्भवः । क्रव्यादा नाम रुरवस्तं क्रव्ये घातयन्ति च ॥कुम्भीपाके तप्ततैले उपर्यपि च नारद । यावन्ति पशुरोमाणि तावद्वर्षसहस्रकम् ॥The cruel man who cooks animals and birds is himself cooked by Yama's attendants. In Kumbhipaka, in boiling oil, he suffers for thousands of years corresponding to the number of hairs on the animal's body. 
-            ▪ The Mahabharata and Puranas convey in more graphic detail the result of meat consumption that Valluvar’s concisely conveys using a single word அளறு which means hell (நரகம், சேறு, புதைகுழி). 
-            ▪ The புதைகுழி meaning of அளறு allows an ethical interpretation that the body grown using meat will ultimately be eaten by worms when buried, an imagery intended to dissuade enlightened humans from behaving like those worms.  Note that this is not the traditional commentarial interpreation, which favors the explanation using Heaven and Hell, which is also the position of the Sanskrit parallels.
 
 | [6](#verse-6) | தினற்பொருட்டாற் கொல்லா துலகெனின் யாரும் <br> விலைப்பொருட்டா லூன்றருவா ரில் |  |
     • Mahabharata, Anushasana Parva 13.116.29
