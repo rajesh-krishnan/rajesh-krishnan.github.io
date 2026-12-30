@@ -130,14 +130,16 @@ Valluvar's formulation is particularly elegant in bringing these ideas together 
 
 I propose Mahabharata, Anushasana Parva 13.116.12 as the primary parallel for this kural. The expression கொல்லான் புலாலை மறுத்தானை corresponds closely to न भक्षयति यो मांसं न हन्यान्न च घातयेत्, describing one who neither eats flesh, kills, nor causes killing. The correspondence is particularly strong because the Sanskrit explicitly includes both direct killing (न हन्यात्) and causing another to kill (न घातयेत्), the latter being implicit in Valluvar's கொல்லான். The expression எல்லா உயிரும் corresponds to सर्वभूतानाम्, while கைகூப்பி யெல்லா உயிருந் தொழும் finds its conceptual counterpart in तं मित्रं सर्वभूतानां (a friend of all beings). Valluvar expresses this universal goodwill through the poetic metaphor of all living beings joining their hands in worship, conveying the reverence that such a person commands from all creatures rather than suggesting a literal act of worship.
 
-The following verse in the same passage further reinforces this characterization. Mahabharata, Anushasana Parva 13.116.13 (BORI) states: अधृष्यः सर्वभूतानां विश्वास्यः सर्वजन्तुषु \| साधूनां संमतो नित्यं भवेन्मांसस्य वर्जनात् \|\|. (By abstaining from flesh, one becomes inviolable to all beings, trusted by all creatures, and continually esteemed by the virtuous.) The expressions विश्वास्यः सर्वजन्तुषु (trusted by all creatures) and साधूनां संमतः (esteemed by the virtuous) further elaborate the elevated moral standing of the person who abstains from flesh, complementing Valluvar's portrayal of universal reverence.
-
-The following verse in the same passage further reinforces this characterization. Mahabharata, Anushasana Parva 13.116.13 states: अधृष्यः सर्वभूतानां विश्वास्यः सर्वजन्तुषु । साधूनां संमतो नित्यं भवेन्मांसस्य वर्जनात् ॥ (By abstaining from flesh, one becomes inviolable to all beings, trusted by all creatures, and continually esteemed by the virtuous.) The expressions विश्वास्यः सर्वजन्तुषु (trusted by all creatures) and साधूनां संमतः (esteemed by the virtuous) further elaborate the universal goodwill and reverence earned through abstention from meat. The reference to the virtuous is especially significant, since they too are encompassed within Valluvar's எல்லா உயிரும்; the Sanskrit thus illuminates the breadth of the kural's expression.
+The following verse in the same passage further reinforces this characterization. Mahabharata, Anushasana Parva 13.116.13 (BORI) states: अधृष्यः सर्वभूतानां विश्वास्यः सर्वजन्तुषु \| साधूनां संमतो नित्यं भवेन्मांसस्य वर्जनात् \|\|. (By abstaining from flesh, one becomes inviolable to all beings, trusted by all creatures, and continually esteemed by the virtuous.) The expressions विश्वास्यः सर्वजन्तुषु (trusted by all creatures) and साधूनां संमतः (esteemed by the virtuous) further elaborate the universal goodwill and reverence earned through abstention from meat. The reference to the virtuous is especially significant, since they too are encompassed within Valluvar's எல்லா உயிரும்; the Sanskrit thus illuminates the breadth of the kural's expression.
 
 
 ### Chapter Summary
 
 <!--
+
+The strongest corroboration for this chapter, புலான் மறுத்தல், is found in the Mahabharata, Anushasana Parva 13.116 (BORI Critical Edition), in the dialogue between Bhishma and Yudhishthira. Bhishma introduces the discussion by recalling the teachings of the sage Markandeya on the evils of meat-eating (13.116.36): इदं तु खलु कौन्तेय श्रुतमासीत्पुरा मया । मार्कण्डेयस्य वदतो ये दोषा मांसभक्षणे ॥ The same teaching is substantially represented in the Vishmu Dharmottara Purana 3.268, in the Māakandeya–Vajra dialogue, within the Hamsa Gita. The chapter's colophon identifies its subject as the description of the evils of violence: इति श्रीविष्णुधर्मोत्तरे तृतीयखण्डे मार्कण्डेयवज्रसंवादे हंसगीतासु हिंसादोषवर्णनो नामाष्टषष्ट्यधिकद्विशततमोऽध्यायः ॥. The injunction मांसं परिवर्जयेत् (one should abstain from meat) recurs throughout this Puranic chapter, closely resonating with the very title of Valluvar's chapter, புலான் மறுத்தல்.
+
+[Tweak the following summary. Create a table in Manakkudavar order  7, 2, 1, 3, 6, 4, 8, 9, 10, 5 with columns for kural start fragment, primary parallel from MBh/VDP, additional corroborations, remarks. Then summarize the kural chapter through the lens of the parallels by connecting to kural fragments, briefly highlighting how the parallels corroborate the kural’s message, and how the additional selections presented add nuance. ]
 
 |  | [26](#chapter-summary) : அறத்துப்பால் : துறவறவியல் : புலான் மறுத்தல் |  |
 |--|--|--|
@@ -153,11 +155,6 @@ The following verse in the same passage further reinforces this characterization
 | [10](#verse-10) | கொல்லான் புலாலை மறுத்தானைக் கைகூப்பி <br> யெல்லா வுயிருந் தொழும் |  |
 
 Manakkudavar order:  7, 2, 1, 3, 6, 4, 8, 9, 10, 5
-
-The strongest corroboration for this chapter, புலான் மறுத்தல், is found in the Mahabharata, Anushasana Parva 13.116 (BORI Critical Edition), in the dialogue between Bhishma and Yudhishthira. Bhishma introduces the discussion by recalling the teachings of the sage Markandeya on the evils of meat-eating (13.116.36): इदं तु खलु कौन्तेय श्रुतमासीत्पुरा मया । मार्कण्डेयस्य वदतो ये दोषा मांसभक्षणे ॥ The same teaching is substantially represented in the Vishmu Dharmottara Purana 3.268, in the Māakandeya–Vajra dialogue, within the Hamsa Gita. The chapter's colophon identifies its subject as the description of the evils of violence: इति श्रीविष्णुधर्मोत्तरे तृतीयखण्डे मार्कण्डेयवज्रसंवादे हंसगीतासु हिंसादोषवर्णनो नामाष्टषष्ट्यधिकद्विशततमोऽध्यायः ॥. The injunction मांसं परिवर्जयेत् (one should abstain from meat) recurs throughout this Puranic chapter, closely resonating with the very title of Valluvar's chapter, புலான் மறுத்தல்.
-
-[Tweak the following summary. Create a table in Manakkudavar order  7, 2, 1, 3, 6, 4, 8, 9, 10, 5 with columns for kural start fragment, primary parallel from MBh/VDP, additional corroborations, remarks. Then summarize the kural chapter through the lens of the parallels by connecting to kural fragments, briefly highlighting how the parallels corroborate the kural’s message, and how the additional selections presented add nuance. ]
-
 In this chapter, Valluvar argues that eating the flesh of another living creature is fundamentally incompatible with compassion. How can one nourish one's own body with the flesh of another and still claim to possess grace (அருள்)? Those who relish flesh lose the tenderness of heart that is the foundation of goodness, whereas compassion finds its proper expression in refraining from killing. Eating flesh obtained through the killing of living creatures is therefore contrary to righteousness (அறம்).
 
 Abstention from flesh is presented as the proper way to sustain one's own life without participating in the destruction of another. The connection between killing and eating is made explicit: if people did not kill animals for food, there would be no market for their flesh. Recognizing that flesh is the body of another living being, whose life has departed through killing, should itself be sufficient reason to abstain.
@@ -167,10 +164,5 @@ The chapter culminates in the declaration that refraining from killing and eatin
 ####  Connections between Sage Markandeya and Valluvar’s work
 
 It is particularly remarkable that an entire chapter of the Thirukkural finds substantial corroboration in a Puranic chapter attributed to the sage Markandeya. This is not an isolated observation in our research: a significant portion of Thirukkural Chapter 2 also found corroboration in a chapter of the Kalika Purana attributed to the same sage. The recurrence of Markandeya's teachings in these contexts is a noteworthy feature of the Sanskrit parallels we have identified. The connections to Markandeya go further.  In the chapter on தவம்,  Valluvar says in kural 269: கூற்றம் குதித்தலும் கைகூடும் நோற்றலின் ஆற்றல் தலைப்பட் டவர்க்கு. Those who have attained the power born of ascetic discipline can even overcome Death. Mankkudavar’s commentary makes the Markandeya connection explicit:  இது மார்க்கண்டேயன் தப்பினாற்போல வென்றது. That is, this is like Markandeya, who escaped Death. 
-
-
-
-
-
 
 -->
